@@ -21,6 +21,8 @@ Canal dark de TikTok e Instagram (Reels) sobre mistérios e curiosidades **reais
      calendario, pessoas, barril, numero_grande, interrogacao...). Crie funções novas em `cenas.py`
      quando o tema pedir, e reutilize-as depois.
    - Área do desenho: y 230 a 1250. Nada claro atrás das legendas (y 1300 a 1500).
+   - **Texto sem cara de IA**: leia e siga `.claude/skills/unslop-ptbr/SKILL.md` já no primeiro
+     rascunho (roteiro e descrição do post) e rode a conferência final dela em cada roteiro.
 5. **Conferir antes de renderizar**: gere as imagens das cenas (`fazer_video.desenhar`) e veja uma
    grade com todas. Corrija sobreposição de textos, cortes e baixo contraste.
 6. **Gerar**: `python3 fazer_video.py roteiros/NNN-....json` (cerca de 2 min por vídeo).
