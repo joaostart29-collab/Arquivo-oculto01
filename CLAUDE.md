@@ -1,6 +1,6 @@
 # Arquivo Oculto: rotina diária
 
-Canal dark de TikTok sobre mistérios e curiosidades **reais**. O dono posta 3 vídeos por dia
+Canal dark de TikTok e Instagram (Reels) sobre mistérios e curiosidades **reais**. O dono posta 3 vídeos por dia
 (12h, 18h e 21h, horário de Brasília). Toda conversa com ele é em português do Brasil.
 
 ## Rotina diária (3 vídeos)
@@ -29,13 +29,16 @@ Canal dark de TikTok sobre mistérios e curiosidades **reais**. O dono posta 3 v
    público), deixe só os 3 .mp4 do dia e dê push com força:
    `git checkout --orphan videos-novo && git rm -rq --cached . && git clean -fdq` → copiar os .mp4 +
    README → commit → `git push -f origin videos-novo:videos` → voltar para `main`.
-   Link: `https://raw.githubusercontent.com/joaostart29-collab/Arquivo-oculto01/videos/<arquivo>.mp4`
-   (confira com `curl -sI` que responde 200).
+   Link: use o SHA do commit (o link pelo nome do branch fica em cache e dá 404 logo após o push):
+   `https://raw.githubusercontent.com/joaostart29-collab/Arquivo-oculto01/<sha>/<arquivo>.mp4`
+   (`git rev-parse videos-novo`; confira com `curl -sI` que responde 200).
 8. **Agendar no Metricool** (conector Metricool, `createScheduledPost`, blogId `8624100`,
-   TikTok @arquivo.oculto012, fuso `America/Sao_Paulo`): um post por vídeo às 12:00, 18:00 e 21:00
-   do dia (o melhor às 21h). Em `info`: providers `[{"network":"tiktok"}]`, media com o link acima,
-   text = descrição + hashtags, autoPublish true, e `tiktokData` com `title` (obrigatório, o título
-   do vídeo) e `isAigc: true` (marcação de conteúdo de IA, obrigatória). Se um horário já passou,
+   TikTok e Instagram @arquivo.oculto012, fuso `America/Sao_Paulo`): um post por vídeo às 12:00,
+   18:00 e 21:00 do dia (o melhor às 21h), publicado nas DUAS redes. Em `info`: providers
+   `[{"network":"tiktok"},{"network":"instagram"}]`, media com o link acima, text = descrição +
+   hashtags, autoPublish true, `tiktokData` com `title` (obrigatório, o título do vídeo) e
+   `isAigc: true`, e `instagramData` `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`
+   (as duas marcações de conteúdo de IA são obrigatórias). Se um horário já passou,
    pule-o e avise. Se o Metricool falhar, entregue os vídeos para postagem manual.
 9. **Avisar o dono** com SendUserFile (os 3 .mp4, display render) e uma mensagem curta: o que foi
    agendado em cada horário, com o título de cada vídeo. Ele pode pedir para trocar ou cancelar.
