@@ -25,10 +25,21 @@ Canal dark de TikTok sobre mistérios e curiosidades **reais**. O dono posta 3 v
    grade com todas. Corrija sobreposição de textos, cortes e baixo contraste.
 6. **Gerar**: `python3 fazer_video.py roteiros/NNN-....json` (cerca de 2 min por vídeo).
    Confira a duração (75 a 95 s) e um quadro do meio do vídeo.
-7. **Entregar** ao dono com SendUserFile (os 3 .mp4 de uma vez, display render), e na mensagem:
-   ordem e horário de cada um (o melhor às 21h), e a descrição + hashtags de cada vídeo,
-   prontas para copiar. Lembre de marcar "Conteúdo gerado por IA" ao postar.
-8. **Registrar** os temas em `temas.md` (Já publicados), commitar e dar push na `main`.
+7. **Publicar os vídeos num link público**: no branch órfão `videos` deste repositório (que é
+   público), deixe só os 3 .mp4 do dia e dê push com força:
+   `git checkout --orphan videos-novo && git rm -rq --cached . && git clean -fdq` → copiar os .mp4 +
+   README → commit → `git push -f origin videos-novo:videos` → voltar para `main`.
+   Link: `https://raw.githubusercontent.com/joaostart29-collab/Arquivo-oculto01/videos/<arquivo>.mp4`
+   (confira com `curl -sI` que responde 200).
+8. **Agendar no Metricool** (conector Metricool, `createScheduledPost`, blogId `8624100`,
+   TikTok @arquivo.oculto012, fuso `America/Sao_Paulo`): um post por vídeo às 12:00, 18:00 e 21:00
+   do dia (o melhor às 21h). Em `info`: providers `[{"network":"tiktok"}]`, media com o link acima,
+   text = descrição + hashtags, autoPublish true, e `tiktokData` com `title` (obrigatório, o título
+   do vídeo) e `isAigc: true` (marcação de conteúdo de IA, obrigatória). Se um horário já passou,
+   pule-o e avise. Se o Metricool falhar, entregue os vídeos para postagem manual.
+9. **Avisar o dono** com SendUserFile (os 3 .mp4, display render) e uma mensagem curta: o que foi
+   agendado em cada horário, com o título de cada vídeo. Ele pode pedir para trocar ou cancelar.
+10. **Registrar** os temas em `temas.md` (Já publicados), commitar e dar push na `main`.
 
 ## Regras fixas
 - Voz: Faber (piper `pt_BR-faber-medium`), velocidade 0.9. O dono aprovou: não mudar.
