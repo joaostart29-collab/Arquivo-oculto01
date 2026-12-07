@@ -168,3 +168,65 @@ def mapa_ponto(rotulo, x=540, y=700):
     s += brilho(x, y, 90, "#e8423a", .45) + f'<circle cx="{x}" cy="{y}" r="16" fill="#e8423a"/>'
     s += texto(x, y - 40, rotulo, 46, "#fff", 900)
     return s
+
+
+def arvore(x, y, esc=1.0, ang=0, galhos=True, cor="#1f3a2c"):
+    """Pinheiro; ang gira em torno da base (90 = derrubado para a direita). galhos=False: tronco pelado."""
+    g = f'<g transform="translate({x} {y}) rotate({ang}) scale({esc})"><rect x="-9" y="-260" width="18" height="260" fill="#4a3424"/>'
+    if galhos:
+        for k in range(4):
+            yy, w = -270 + k * 55, 50 + k * 26
+            g += f'<path d="M0 {yy-50} L{w} {yy+30} L{-w} {yy+30}z" fill="{cor}"/>'
+    else:
+        g += '<path d="M0 -190 l-30 -26 M0 -140 l28 -22 M0 -90 l-24 -18" stroke="#4a3424" stroke-width="6"/>'
+    return g + "</g>"
+
+
+def floresta_caida(cx=540, cy=900, n=26, raio=420):
+    """Arvores deitadas em leque, apontando para fora do centro (Tunguska)."""
+    import math
+    s = brilho(cx, cy, 160, "#ffb347", .25)
+    for i in range(n):
+        a = 360 * i / n + R.randint(-5, 5)
+        d = R.randint(raio // 3, raio)
+        x, y = cx + d * math.cos(math.radians(a)), cy + d * math.sin(math.radians(a)) * .55
+        s += arvore(x, y, .6, a + 90, False)
+    for dx in (-30, 25):
+        s += arvore(cx + dx, cy + 40, .5, 0, False)
+    return s
+
+
+def cobra(x, y, esc=1.0, cor="#b89a4a"):
+    g = f'<g transform="translate({x} {y}) scale({esc})">'
+    g += f'<path d="M-200 40 Q-130 -40 -60 40 T80 40 T200 -10" stroke="{cor}" stroke-width="34" fill="none" stroke-linecap="round"/>'
+    g += '<path d="M-200 40 Q-130 -40 -60 40 T80 40 T200 -10" stroke="#5c4a22" stroke-width="34" fill="none" stroke-dasharray="6 30"/>'
+    g += f'<ellipse cx="222" cy="-20" rx="38" ry="26" fill="{cor}" transform="rotate(-25 222 -20)"/>'
+    g += '<circle cx="236" cy="-30" r="5" fill="#05070b"/><path d="M256 -32 l26 -6 m-26 6 l24 8" stroke="#e8423a" stroke-width="4"/>'
+    return g + "</g>"
+
+
+def ilha(x=540, y=1080, larg=620):
+    return (f'<path d="M{x-larg/2} {y} Q{x-larg*.32} {y-260} {x-larg*.05} {y-300} Q{x+larg*.2} {y-330} {x+larg*.36} {y-150} Q{x+larg*.46} {y-60} {x+larg/2} {y}z" fill="#1f3a2c"/>'
+            f'<path d="M{x-larg/2} {y} Q{x-larg*.3} {y-120} {x-larg*.1} {y-150} Q{x+larg*.15} {y-160} {x+larg/2} {y}z" fill="#2b4d38"/>')
+
+
+def farol(x, y, esc=1.0, aceso=True):
+    g = f'<g transform="translate({x} {y}) scale({esc})">'
+    if aceso:
+        g += '<path d="M0 -250 L-420 -330 L-420 -170z" fill="#ffd73b" opacity=".18"/>' + brilho(0, -250, 70, "#ffd73b", .5)
+    g += '<path d="M-40 0 L-26 -220 L26 -220 L40 0z" fill="#efe9d8"/><rect x="-30" y="-150" width="60" height="26" fill="#e8423a"/><rect x="-33" y="-70" width="66" height="26" fill="#e8423a"/>'
+    g += '<rect x="-30" y="-270" width="60" height="50" fill="#2a2a2a"/><rect x="-22" y="-262" width="44" height="34" fill="#ffd73b"/><path d="M-36 -270 L0 -300 L36 -270z" fill="#e8423a"/>'
+    return g + "</g>"
+
+
+def palicada(x=540, y=1180, n=9, entalhe="CROATOAN", idx=4):
+    s = ""
+    larg = 96
+    x0 = x - n * larg / 2
+    for i in range(n):
+        h = 520 + (i * 37) % 60
+        xx = x0 + i * larg
+        s += f'<path d="M{xx+6} {y} L{xx+6} {y-h} L{xx+larg/2} {y-h-50} L{xx+larg-6} {y-h} L{xx+larg-6} {y}z" fill="{"#6b4a2e" if i!=idx else "#7d5634"}" stroke="#3a2718" stroke-width="4"/>'
+    xi = x0 + idx * larg + larg / 2
+    s += f'<text x="{xi}" y="{y-300}" {SERIF} font-size="42" font-weight="700" fill="#e8d9b0" text-anchor="middle" transform="rotate(-90 {xi} {y-300})" letter-spacing="4">{entalhe}</text>'
+    return s

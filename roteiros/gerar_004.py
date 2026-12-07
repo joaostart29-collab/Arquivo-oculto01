@@ -1,0 +1,40 @@
+import json, sys; sys.path.insert(0, "..")
+from cenas import *
+semente(4)
+cenas = [
+ {"fala": "Em mil quinhentos e noventa, um homem voltou para a vila que tinha fundado na América e não encontrou ninguém. Nem as casas estavam mais lá.",
+  "destaque": ["ninguém.", "casas"],
+  "svg": ceu(80, 200, 900) + lua(820, 360) + arvore(140, 1180, 1.2) + arvore(960, 1190, 1.1) + palicada(540, 1200, 7, "", 3)},
+ {"fala": "O nome dele era John White. Três anos antes, ele tinha deixado cerca de cento e quinze colonos ingleses na ilha de Roanoke, onde hoje fica a Carolina do Norte.",
+  "destaque": ["john white.", "roanoke,"],
+  "svg": ceu(40) + mapa_ponto("Roanoke", 600, 640) + texto(540, 1200, "cerca de 115 colonos", 58, "#fff", 900)},
+ {"fala": "Entre eles estava a neta dele, Virginia Dare, a primeira criança inglesa nascida nas Américas. White foi para a Inglaterra buscar mantimentos e prometeu voltar logo.",
+  "destaque": ["virginia dare,", "mantimentos"],
+  "svg": ceu(40) + pessoas(7, 200, 1050, 113, "#9fc4ff", (3,)) + texto(540, 620, "Virginia Dare", 72, "#ffd73b", 900) + texto(540, 690, "nascida em agosto de 1587", 44)},
+ {"fala": "Não conseguiu. A Inglaterra entrou em guerra com a Espanha, e a volta atrasou três anos.",
+  "destaque": ["guerra", "três anos."],
+  "svg": ceu(40, 200, 700) + mar(1100) + navio(540, 1100, .8) + numero_grande("3 anos", "de atraso", "#fff", 560, 170)},
+ {"fala": "No dia dezoito de agosto de mil quinhentos e noventa, White finalmente desembarcou. Era o aniversário de três anos da neta.",
+  "destaque": ["dezoito de agosto", "aniversário"],
+  "svg": ceu(40) + calendario(18, "ago", 1590, 540, 800)},
+ {"fala": "A vila estava vazia. As casas tinham sido desmontadas, e não havia corpos nem sinal de luta. Numa árvore, alguém tinha entalhado três letras: C, R, O.",
+  "destaque": ["vazia.", "sinal de luta.", "c, r, o."],
+  "svg": ceu(30, 200, 600) + arvore(540, 1220, 3.4) + f'<rect x="490" y="900" width="100" height="200" fill="#5a3d26"/>' + texto(540, 1030, "CRO", 64, "#e8d9b0", 900)},
+ {"fala": "E num dos postes da cerca de madeira que protegia a vila estava a palavra inteira: Croatoan.",
+  "destaque": ["croatoan."],
+  "svg": ceu(40, 200, 600) + palicada(540, 1220, 9, "CROATOAN", 4) + brilho(540, 900, 160, "#ffd73b", .15)},
+ {"fala": "Os colonos tinham combinado um sinal: se saíssem fugindo de algum perigo, entalhariam uma cruz junto do nome. Não havia cruz.",
+  "destaque": ["uma cruz", "não havia cruz."],
+  "svg": papel(200, 340, 680, 620, ["COMBINADO:", "", "partida segura:", "  so o nome", "", "partida em perigo:", "  nome + cruz"], -3, 46, "#efe9d8", False) + carimbo("SEM CRUZ", 540, 1150)},
+ {"fala": "Croatoan era uma ilha ao sul, onde vivia um povo indígena aliado dos ingleses. White quis ir até lá, mas uma tempestade forçou o navio a voltar para a Inglaterra. Ele nunca mais pisou em Roanoke.",
+  "destaque": ["aliado", "tempestade", "nunca mais"],
+  "svg": ceu(60, 200, 900) + mar(1080) + navio(560, 1080, .9, True)},
+ {"fala": "Uma das teorias mais aceitas é que os colonos foram viver com os croatoan. Nada foi provado. E você, acha que eles se juntaram aos indígenas? Comenta aí.",
+  "destaque": ["teorias", "nada foi provado", "comenta"],
+  "svg": ceu(80, 200, 1000) + interrogacao(880)},
+]
+rot = {"id": "004-colonia-roanoke", "numero": 4, "titulo": "A colônia que sumiu em Roanoke",
+ "descricao": "1590: John White volta à vila que deixou na América e não acha ninguém. Só uma palavra entalhada num poste: CROATOAN. 🪵 Para onde foram os 115 colonos?",
+ "hashtags": ["#misterio", "#roanoke", "#croatoan", "#colonia", "#casosreais", "#historia", "#arquivooculto", "#fy", "#foryou"],
+ "cenas": cenas}
+json.dump(rot, open("004-colonia-roanoke.json", "w"), ensure_ascii=False, indent=1); print("004", sum(len(c["fala"].split()) for c in cenas), "palavras")

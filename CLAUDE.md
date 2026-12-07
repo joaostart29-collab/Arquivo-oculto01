@@ -29,8 +29,9 @@ Canal dark de TikTok e Instagram (Reels) sobre mistérios e curiosidades **reais
    Confira a duração (75 a 95 s) e um quadro do meio do vídeo.
 7. **Publicar os vídeos num link público**: no branch órfão `videos` deste repositório (que é
    público), deixe só os 3 .mp4 do dia e dê push com força:
-   `git checkout --orphan videos-novo && git rm -rq --cached . && git clean -fdq` → copiar os .mp4 +
-   README → commit → `git push -f origin videos-novo:videos` → voltar para `main`.
+   faça isso numa pasta separada, fora do repositório (assim nada da `main` é apagado): copie os .mp4 +
+   README para uma pasta nova no scratchpad, `git init -b videos`, commit e
+   `git push -f https://github.com/joaostart29-collab/Arquivo-oculto01 videos:videos`.
    Link: use o SHA do commit (o link pelo nome do branch fica em cache e dá 404 logo após o push):
    `https://raw.githubusercontent.com/joaostart29-collab/Arquivo-oculto01/<sha>/<arquivo>.mp4`
    (`git rev-parse videos-novo`; confira com `curl -sI` que responde 200).
