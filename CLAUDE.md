@@ -37,12 +37,17 @@ Canal dark de TikTok e Instagram (Reels) sobre mistérios e curiosidades **reais
    (`git rev-parse videos-novo`; confira com `curl -sI` que responde 200).
 8. **Agendar no Metricool** (conector Metricool, `createScheduledPost`, blogId `8624100`,
    TikTok e Instagram @arquivo.oculto012, fuso `America/Sao_Paulo`): um post por vídeo às 12:00,
-   18:00 e 21:00 do dia (o melhor às 21h), publicado nas DUAS redes. Em `info`: providers
-   `[{"network":"tiktok"},{"network":"instagram"}]`, media com o link acima, text = descrição +
-   hashtags, autoPublish true, `tiktokData` com `title` (obrigatório, o título do vídeo) e
-   `isAigc: true`, e `instagramData` `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`
-   (as duas marcações de conteúdo de IA são obrigatórias). Se um horário já passou,
-   pule-o e avise. Se o Metricool falhar, entregue os vídeos para postagem manual.
+   18:00 e 21:00 do dia (o melhor às 21h), publicado nas DUAS redes.
+   **Um post SEPARADO por rede** (6 posts por dia): em 07/12 os posts com TikTok e Instagram juntos
+   ficaram travados em "PUBLISHING"; separados, funcionam.
+   - TikTok: providers `[{"network":"tiktok"}]`, `tiktokData` com `title` (obrigatório, o título do
+     vídeo) e `isAigc: true`, hashtags terminando em `#fy #foryou`.
+   - Instagram: providers `[{"network":"instagram"}]`, `instagramData`
+     `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, hashtags terminando em `#reels #explore`.
+   - media com o link acima, text = descrição + hashtags, autoPublish true. As marcações de IA são obrigatórias.
+   Se um horário já passou, pule-o e avise. Se o Metricool falhar, entregue os vídeos para postagem manual.
+   Depois de agendar, marque com send_later uma conferência 15 min após cada horário (getScheduledPosts):
+   se algum post não estiver PUBLISHED, reenvie como post novo daquela rede para dali a 5 min e avise o dono.
 9. **Avisar o dono** com SendUserFile (os 3 .mp4, display render) e uma mensagem curta: o que foi
    agendado em cada horário, com o título de cada vídeo. Ele pode pedir para trocar ou cancelar.
 10. **Registrar** os temas em `temas.md` (Já publicados), commitar e dar push na `main`.
