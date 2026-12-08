@@ -1,0 +1,16 @@
+<?svml using="@hypit/recipe@1"?>
+<sheet version="1">
+  film.main { background: #0b0a09; }
+  caption.main {
+    stack-order: 80;
+    x: 0.48; y: 0.735; width: 0.82; height: 0.11;
+    anchor-x: center; anchor-y: center; align: center; block-align: center; inline-size: fixed;
+    wrap: word; size: 86; line-height: 1.04; letter-spacing: 1; text-transform: uppercase;
+    fill: #F4EFE6; stroke-color: #000000; stroke-width: 11;
+    shadow-color: #000000; shadow-opacity: 0.9; shadow-x: 0; shadow-y: 7; shadow-blur: 16; shadow-spread: 0;
+    background: #00000000; padding: "0"; radius: 0;
+    karaoke: current; karaoke-transition: step; active-fill: #FFD23F; active-scale: 1.1;
+    cue-enter: pop; cue-enter-frames: 4; cue-enter-start-scale: 0.82; cue-exit: none;
+    lead-frames: 1; tail-frames: 4; handoff: cut;
+  }
+</sheet>

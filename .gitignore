@@ -1,7 +1,11 @@
-voz/
+voz/*.onnx
+voz/*.onnx.json
+voz/kokoro/
+voz/testes/
 saida/
 __pycache__/
 hypit/node_modules/
 hypit/.hypit/
 hypit/productions/*/drafts/
 hypit/productions/*/assets/som/
+hypit/packages/dossie/sons/

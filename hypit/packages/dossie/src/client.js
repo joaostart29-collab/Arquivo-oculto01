@@ -4,7 +4,14 @@
 //   data-anim="..."    fade | rise | drop | pop | stamp | slideL | slideR | type | draw | grow | none
 //   data-out="beat"    element leaves at that beat; data-outmode="dim" keeps it at 35%
 //   data-r="deg"       resting rotation, kept through every animation
-export function client(root, data) {
+// Generic moving parts (no beat needed unless noted):
+//   [data-count="a:b"] data-from/data-to beats   number counts a -> b between the two beats
+//   [data-split=beat]  .half.l / .half.r inside fly apart at that beat
+//   [data-spin=beat]   rotates out and back (a phone dial) at that beat
+//   .scan[data-in]     red scan line sweeping down from its beat
+//   .helix > i         DNA rungs turning;  .wave  water lines drifting;  .blink  slow pulse
+// data.clues advance the badge "PISTA n DE N"; data.hits shake like stamps.
+export function client(root, data, tick) {
   const fam = (sel) => getComputedStyle(root.querySelector(sel)).fontFamily;
   root.style.setProperty("--display", fam(".fr-font>*"));
   root.style.setProperty("--mono", fam(".fr-mono>*"));
@@ -54,8 +61,18 @@ export function client(root, data) {
 
   const cam = q(".cam"), flash = q(".flash"), grain = q(".grain"), light = q(".light");
   const badge = q(".badge"), badgeN = q(".badge b");
-  const year = q(".year-num"), helix = q(".helix"), waves = qa(".wave"), dial = q(".dial-rot");
-  const scan = q(".scan"), halfL = q(".half.l"), halfR = q(".half.r");
+  const counters = qa("[data-count]").map((el) => {
+    const [a, b] = el.dataset.count.split(":").map(Number);
+    return { el, a, b, t0: at(el.dataset.from), t1: at(el.dataset.to) };
+  });
+  const splits = qa("[data-split]").map((el) => ({ t: at(el.dataset.split), l: el.querySelector(".half.l"), r: el.querySelector(".half.r") }));
+  const spins = qa("[data-spin]").map((el) => ({ el, t: at(el.dataset.spin) }));
+  const scans = qa(".scan[data-in]").map((el) => ({ el, t: at(el.dataset.in) }));
+  const helices = qa(".helix"), waves = qa(".wave"), blinks = qa(".blink");
+  const lastScene = scenes[scenes.length - 1].start;
+  const clueTotal = clueFrames.length;
+  const badgeT = q(".badge i");
+  if (badgeT) badgeT.textContent = String(clueTotal);
 
   function drawItem(it, f) {
     const el = it.el, age = f - it.t0;
@@ -147,7 +164,7 @@ export function client(root, data) {
 
     // Clue counter.
     const n = clueFrames.filter((c) => f >= c).length;
-    const end = B.s12 !== undefined ? B.s12 - LEAD : 1e9;
+    const end = lastScene;
     if (n === 0 || f >= end + 6) badge.style.opacity = "0";
     else {
       const last = clueFrames[n - 1], a = f - last;
@@ -157,14 +174,12 @@ export function client(root, data) {
       badge.classList.toggle("hot", a < 18);
     }
 
-    // Year counter 1948 -> 2021.
-    if (year) {
-      const t = clamp((f - at("anos")) / Math.max(1, at("ano2021") - at("anos")));
-      year.textContent = String(Math.round(1948 + 73 * (t * t * (3 - 2 * t))));
+    for (const c of counters) {
+      const t = clamp((f - c.t0) / Math.max(1, c.t1 - c.t0));
+      c.el.textContent = String(Math.round(c.a + (c.b - c.a) * (t * t * (3 - 2 * t))));
     }
-    // DNA helix.
-    if (helix && f >= at("s10") - LEAD) {
-      const rungs = helix.children;
+    for (const h of helices) {
+      const rungs = h.children;
       for (let i = 0; i < rungs.length; i++) {
         const ph = f * 0.12 + i * 0.55, w = 70 * Math.sin(ph), z = Math.cos(ph);
         const r = rungs[i];
@@ -175,16 +190,18 @@ export function client(root, data) {
       }
     }
     waves.forEach((w, i) => (w.style.transform = `translateX(${((f * (1.6 + i * 0.5)) % 120) - 120}px)`));
-    if (scan) scan.style.top = `${40 + ((Math.max(0, f - at("codigo")) * 14) % 600)}px`;
-    if (halfL) {
-      const c = out3((f - at("cortadas") - 5) / 10);
-      halfL.style.transform = `translate(${-46 * c}px, ${10 * c}px) rotate(${-9 * c}deg)`;
-      halfR.style.transform = `translate(${52 * c}px, ${44 * c}px) rotate(${13 * c}deg)`;
+    blinks.forEach((b) => (b.style.opacity = String(0.55 + 0.45 * Math.abs(Math.sin(f * 0.11)))));
+    for (const sc of scans) sc.el.style.top = `${40 + ((Math.max(0, f - sc.t) * 14) % 600)}px`;
+    for (const sp of splits) {
+      const c = out3((f - sp.t - 5) / 10);
+      sp.l.style.transform = `translate(${-46 * c}px, ${10 * c}px) rotate(${-9 * c}deg)`;
+      sp.r.style.transform = `translate(${52 * c}px, ${44 * c}px) rotate(${13 * c}deg)`;
     }
-    if (dial) {
-      const a = f - at("telefone");
+    for (const sp of spins) {
+      const a = f - sp.t;
       const turn = a < 0 ? 0 : a < 14 ? 70 * out3(a / 14) : a < 34 ? 70 * (1 - out3((a - 14) / 20)) : 0;
-      dial.style.transform = `rotate(${turn}deg)`;
+      sp.el.style.transform = `rotate(${turn}deg)`;
     }
+    if (tick) tick(root, f, at, { clamp, out3, back });
   };
 }

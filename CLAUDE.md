@@ -4,29 +4,43 @@ Canal dark de TikTok e Instagram (Reels) sobre mistérios e curiosidades **reais
 (12h, 18h e 21h, horário de Brasília). Toda conversa com ele é em português do Brasil.
 
 ## Rotina diária (3 vídeos)
-1. **Preparar a máquina** (se for nova): `./preparar.sh`. O Chromium do Playwright já vem instalado.
+1. **Preparar a máquina** (se for nova): `./preparar.sh`. Antes de começar, rode getScheduledPosts do
+   dia: se os horários já tiverem posts, não produza de novo (evita vídeo repetido). O Chromium do Playwright já vem instalado.
 2. **Escolher 3 temas** em `temas.md` (fila de ideias), sem repetir nada de "Já publicados".
    Varie: um caso histórico, um da natureza/ciência e um brasileiro ou recente, quando possível.
    Se a fila tiver menos de 10 ideias, complete com novas.
 3. **Pesquisar e conferir os fatos** de cada tema (WebSearch, pelo menos 2 fontes confiáveis).
    Datas, números e nomes precisam bater. Teorias são apresentadas como teorias.
    Nada de inventar falas, testemunhas ou detalhes. Evite descrições gráficas de mortes.
-4. **Escrever** `roteiros/gerar_NNN.py` para cada um, no mesmo formato dos anteriores:
-   - 8 a 10 cenas, 220 a 250 palavras, o que dá de 75 a 95 s (o mínimo para monetizar é 1 min).
-   - Primeira frase = gancho forte. Última = pergunta + "Comenta aí."
-   - Números por extenso na fala (a voz lê melhor); datas também ("mil novecentos e...").
-   - `destaque`: 2 ou 3 palavras-chave por cena, copiadas exatamente como estão na fala
-     (com a pontuação colada, como nos exemplos).
-   - Desenhos com `cenas.py` (ceu, lua, montanhas, mar, navio, papel, carimbo, mapa_ponto,
-     calendario, pessoas, barril, numero_grande, interrogacao...). Crie funções novas em `cenas.py`
-     quando o tema pedir, e reutilize-as depois.
-   - Área do desenho: y 230 a 1250. Nada claro atrás das legendas (y 1300 a 1500).
-   - **Texto sem cara de IA**: leia e siga `.claude/skills/unslop-ptbr/SKILL.md` já no primeiro
-     rascunho (roteiro e descrição do post) e rode a conferência final dela em cada roteiro.
-5. **Conferir antes de renderizar**: gere as imagens das cenas (`fazer_video.desenhar`) e veja uma
-   grade com todas. Corrija sobreposição de textos, cortes e baixo contraste.
-6. **Gerar**: `python3 fazer_video.py roteiros/NNN-....json` (cerca de 2 min por vídeo).
-   Confira a duração (75 a 95 s) e um quadro do meio do vídeo.
+4. **Escrever o roteiro** em `hypit/productions/NNN-tema/authors/script.svml` (copie o formato do 008/009).
+   **Desde 08/12/2026 todo vídeo sai no estilo dossiê do Hypit** (o dono aprovou; o formato antigo
+   de `fazer_video.py` não é mais usado).
+   - 12 linhas = 12 cenas, 220 a 260 palavras (75 a 95 s). Cada linha começa com `@{sNN!}`;
+     `||` separa as legendas curtas (2 a 4 palavras) e também fecha cada linha.
+   - Primeira frase = gancho forte (fato, não promessa). Última = pergunta + "Comenta aí."
+   - Números e nomes difíceis em texto duplo: `<1997,|mil novecentos e noventa e sete,>` (exibido|falado).
+   - Batidas `@{nome!}` nas palavras em que algo aparece na tela; o Moment vai no lado falado.
+     Evite batida na ÚLTIMA palavra de uma linha (o alinhamento erra ali): ponha na palavra anterior
+     e use `data-delay` no visual.
+   - **Texto sem cara de IA**: siga `.claude/skills/unslop-ptbr/SKILL.md` e rode a conferência final.
+5. **Narrar e montar** (pasta `hypit`):
+   - `python3 tools/tts.py productions/NNN-tema` (identidade vocal do canal, ver `voz/IDENTIDADE.md`).
+   - Visual: `packages/dossie/src/casos/NNN.js` (registre em `casos/index.js`) com 12 `<section class="sc"
+     id="sNN">` usando as classes e `data-*` do README do pacote; `clues`, `hits`, `badge` opcionais.
+     Efeitos extras em `productions/NNN-tema/sons.json`.
+   - `python3 tools/montar.py productions/NNN-tema NNN` e, na pasta da produção,
+     `npx hypit build runs/align.svrun --follow` (alinhamento local, ~1 min). Exporte com
+     `npx hypit get <build> --output voz.alignment --to drafts/alignment`, veja as batidas com
+     `python3 ../../tools/beats.py authors/script.svml drafts/alignment/value.json` e rode o montar de
+     novo passando o build: `python3 ../../tools/montar.py . NNN <build>`.
+   - Se o WhisperX não responder: `HF_HUB_DISABLE_XET=1 npx hypit programs up` (na pasta hypit).
+     Se reclamar de NLTK punkt_tab, copie o punkt_tab para o nltk_data do ambiente do programa.
+6. **Conferir e renderizar**: `npx hypit studio --run runs/render.svrun --port 5191` e
+   `npx hypit snapshot --studio http://localhost:5191 --at-frame <um quadro no fim de cada cena> --grid 4x3
+   --cell 300 --to drafts/frames/v1`. Olhe a grade: nada cortado na borda, nada sobreposto, carimbos
+   dentro da tela. O Studio guarda o componente na memória: reinicie depois de editar o caso.
+   Render: `npx hypit build runs/render.svrun --follow` (~8 min), depois
+   `npx hypit get <build> --output final.video --to drafts/final` e copie o mp4 para `saida/`.
 7. **Publicar os vídeos num link público**: no branch órfão `videos` deste repositório (que é
    público), deixe só os 3 .mp4 do dia e dê push com força:
    faça isso numa pasta separada, fora do repositório (assim nada da `main` é apagado): copie os .mp4 +
@@ -55,6 +69,7 @@ Canal dark de TikTok e Instagram (Reels) sobre mistérios e curiosidades **reais
 10. **Registrar** os temas em `temas.md` (Já publicados), commitar e dar push na `main`.
 
 ## Regras fixas
-- Voz: Faber (piper `pt_BR-faber-medium`), velocidade 0.9. O dono aprovou: não mudar.
+- Voz: identidade "Faber Cinema" (`voz/narrador.py`, ver `voz/IDENTIDADE.md`), gratuita e local.
+  Não trocar a voz nem o tratamento sem o dono ouvir uma amostra antes.
 - Nunca usar trechos de vídeos, filmes ou músicas de terceiros (o TikTok só paga conteúdo original).
 - Sem promessas de ganho; sem conteúdo sensacionalista sobre vítimas reais recentes.

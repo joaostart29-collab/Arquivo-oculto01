@@ -1,0 +1,3 @@
+[{"som": "bars", "at": "presos", "gain": 0.45},
+ {"som": "gavel", "at": "anulou", "offset": -6, "gain": 0.5},
+ {"som": "gavel", "at": "condenou", "gain": 0.55}]

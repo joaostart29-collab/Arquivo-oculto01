@@ -1,0 +1,12 @@
+// Registry of case files. Each case module exports:
+//   html   twelve-ish <section class="sc" id="sNN"> blocks (ids are Script Moments)
+//   clues  beats that advance the "PISTA n DE N" badge (optional)
+//   hits   beats that shake and flash like a stamp (optional)
+//   badge  word used on the badge, default "PISTA" (optional)
+//   css    extra CSS for this case (optional)
+//   tick   optional (root, frame, at, {clamp,out3,back}) for case-only motion; must be self-contained
+import * as c007 from "./007.js";
+import * as c008 from "./008.js";
+import * as c009 from "./009.js";
+
+export const casos = { "007": c007, "008": c008, "009": c009 };

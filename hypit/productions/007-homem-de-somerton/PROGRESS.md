@@ -8,7 +8,7 @@
 - [x] Revisão de quadros (drafts/frames/v1 a v4): sobreposições corrigidas.
 - [x] Render final: build `bld_20261208T111538476Z_E9E24E1C57` (7,5 min). Arquivo
       `saida/007-homem-de-somerton-hypit.mp4`: 1080x1920, 30 fps, 86,2 s, -16,5 LUFS, pico -0,4 dB.
-- [ ] Dono assistir e decidir: postar como está, ajustar, ou levar o formato para a rotina diária.
+- [x] Postado em 08/12 às 12h (TikTok e Instagram).
 - Texto do post pronto em `POST.md`.
 
 Observação: o Studio guarda o componente na memória. Depois de editar `packages/dossie`, reinicie o

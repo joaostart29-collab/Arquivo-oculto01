@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1997,|@{ano!}mil novecentos e noventa e sete,> || microfones no fundo || do Pacífico || gravaram um som || @{alto!}tão alto || que @{nenhum!}nenhum animal conhecido || poderia ter feito. ||
+      @{s02!}Os aparelhos || eram da <NOAA,|@{noaa!}Noá,> || a agência americana || que estuda os oceanos. || Eram @{hidrofones!}hidrofones: || microfones feitos || para escutar || debaixo d'água. ||
+      @{s03!}A rede tinha ligação || com um sistema || da @{marinha!}Marinha americana, || criado na @{guerrafria!}Guerra Fria || para ouvir || @{submarinos!}submarinos soviéticos. ||
+      @{s04!}Naquele ano, || o mesmo ruído || apareceu @{varias!}várias vezes. || Um som grave, || que @{subia!}subia rápido de tom. || Ganhou o apelido || @{bloop!}de <Bloop.|Blup.> ||
+      @{s05!}E tinha || um detalhe estranho: || sensores a mais de || <5 mil quilômetros|@{cincomil!}cinco mil quilômetros> || de distância || captaram o @{mesmo!}mesmo som. ||
+      @{s06!}Cruzando os dados, || a origem ficava || num ponto @{isolado!}isolado || do Pacífico Sul, || a oeste da ponta || da @{america!}América do Sul. ||
+      @{s07!}O formato || lembrava som de animal. || Só que era || @{maisforte!}mais forte || que o de qualquer @{baleia!}baleia. || Surgiu a teoria || de um @{bicho!}bicho gigante || e desconhecido. ||
+      @{s08!}Fãs do escritor || <H. P. Lovecraft|@{lovecraft!}agá pê Lóvcraft> || foram mais longe: || o ponto não ficava || tão longe || de onde ele colocou, || na ficção, || a cidade afundada || do @{cthulhu!}monstro <Cthulhu.|Ctúlu.> ||
+      @{s09!}A pista || veio do gelo. || Em <2008,|@{ano2008!}dois mil e oito,> || hidrofones perto da @{antartida!}Antártida || gravaram um iceberg gigante || se @{partindo!}partindo. || O som era || muito @{parecido!}parecido || com o <Bloop.|Blup.> ||
+      @{s10!}Hoje a <NOAA|Noá> || diz que o <Bloop|Blup> || foi um @{tremor!}tremor de gelo: || um iceberg @{rachando!}rachando || e se soltando || de uma @{geleira!}geleira || da Antártida. ||
+      @{s11!}Mas nunca apontaram || @{qual!}qual iceberg foi. || A conclusão || veio por @{comparacao!}comparação: || @{ninguem!}ninguém viu || o gelo quebrar || em <97.|noventa e sete.> ||
+      @{s12!}Pra você, || foi só @{gelo!}gelo mesmo, || ou o fundo do mar || ainda esconde || algum @{bichoq!}bicho || que a gente || nunca ouviu? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>

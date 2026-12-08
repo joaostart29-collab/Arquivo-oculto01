@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Dois irmãos || @{confessaram!}confessaram || um assassinato || em Minas Gerais. || @{quinze!}Quinze anos depois, || o morto || @{vivo!}apareceu vivo. ||
+      @{s02!}Araguari, || <novembro de 1937.|@{data!}novembro de mil novecentos e trinta e sete.> || Benedito Pereira Caetano || @{sumiu!}sumiu || sem avisar ninguém, || levando uma boa quantia || em @{dinheiro!}dinheiro. ||
+      @{s03!}Ele era @{primo!}primo e sócio || de dois irmãos: || @{sebastiao!}Sebastião || e @{joaquim!}Joaquim Naves. ||
+      @{s04!}Não havia @{corpo!}corpo, || nem @{testemunha!}testemunha, || nem @{prova!}prova. || Mesmo assim, || a polícia tratou o caso || como @{assassinato!}assassinato. ||
+      @{s05!}A investigação || ficou com um @{tenente!}tenente, || Francisco Vieira dos Santos. || Para ele, || os irmãos || eram os @{culpados!}culpados. ||
+      @{s06!}Os dois foram @{presos!}presos || e @{torturados!}torturados || até @{confessar!}confessar || um crime || que @{nunca!}nunca aconteceu. ||
+      @{s07!}No primeiro júri, || foram @{absolvidos!}absolvidos || por <6 votos a 1.|@{seis!}seis votos a um.> || O tribunal @{anulou!}anulou. || No segundo júri, || outra @{absolvicao!}absolvição. ||
+      @{s08!}Era a ditadura || do @{estadonovo!}Estado Novo, || e o júri || não tinha a palavra final. || Em <1939,|mil novecentos e trinta e nove,> || o tribunal @{condenou!}condenou os dois || a <25 anos e 6 meses|@{pena!}vinte e cinco anos e seis meses> || de prisão. ||
+      @{s09!}A pena caiu depois || para <16 anos.|@{dezesseis!}dezesseis anos.> || Em <1946,|@{ano46!}mil novecentos e quarenta e seis,> || eles saíram || em @{condicional!}liberdade condicional, || depois de mais de || <8 anos|@{oito!}oito anos> presos. ||
+      @{s10!}Em <1952,|@{ano52!}mil novecentos e cinquenta e dois,> || Benedito foi encontrado || @{vivo2!}vivo, || na fazenda do pai, || em @{novaponte!}Nova Ponte. || Ele tinha @{fugido!}fugido || com o dinheiro. ||
+      @{s11!}Em <1953,|@{ano53!}mil novecentos e cinquenta e três,> || a Justiça reconheceu || a @{inocencia!}inocência || dos irmãos. || A @{indenizacao!}indenização || só saiu || em <1960.|@{ano60!}mil novecentos e sessenta.> ||
+      @{s12!}É lembrado || como um dos maiores || @{erros!}erros || da Justiça brasileira. || Pra você, || uma @{confissao!}confissão || deveria bastar || para condenar alguém? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>

@@ -1,0 +1,6 @@
+[{"som": "bloop", "at": "alto", "gain": 0.75},
+ {"som": "sonar", "at": "hidrofones", "offset": 4, "gain": 0.22},
+ {"som": "bloop", "at": "bloop", "offset": 0, "gain": 0.6},
+ {"som": "sonar", "at": "mesmo", "gain": 0.18},
+ {"som": "crack", "at": "partindo", "gain": 0.5},
+ {"som": "crack", "at": "rachando", "gain": 0.3}]

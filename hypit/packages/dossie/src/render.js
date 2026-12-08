@@ -2,7 +2,7 @@ import { sealVisualTrack } from "@hypit/composition";
 import { htmlVisual } from "@hypit/html-program";
 import { assertTemporalWindowFor } from "@hypit/temporal";
 import { noisePng } from "./art.js";
-import { scenesHtml } from "./scenes.js";
+import { casos } from "./casos/index.js";
 import { client } from "./client.js";
 
 const GRAIN = noisePng(256, 7, 90);
@@ -29,7 +29,7 @@ const css = `
 .logo i{width:22px;height:22px;background:#d01a2e;box-shadow:0 0 18px rgba(208,26,46,.7)}
 .case{font-family:var(--mono);font-size:32px;letter-spacing:2px;opacity:.85}
 .badge{position:absolute;right:60px;top:276px;padding:6px 18px 8px;background:#c8102e;color:#fff;font-size:32px;letter-spacing:4px;transform-origin:right center;opacity:0}
-.badge b{font-weight:inherit}
+.badge b,.badge i{font-weight:inherit;font-style:normal}
 .badge.hot{box-shadow:0 0 34px rgba(255,40,60,.75)}
 .red{color:#e3283d}
 .headline{left:0;right:0;top:10px;text-align:center;font-size:108px;line-height:1.02;letter-spacing:2px;text-shadow:0 8px 30px rgba(0,0,0,.8)}
@@ -141,19 +141,21 @@ export function renderDossie(timeline, within, window, fonts, o, events) {
   const start = window.span.startFrame;
   const total = window.span.endFrameExclusive - start;
   const beats = Object.fromEntries(events.map((e) => [e.name, e.at.frame - start]));
+  const caso = casos[o.caso];
+  if (!caso) throw Error(`Dossie has no case file for caso="${o.caso}" (add it to src/casos/index.js)`);
   const html = `
 <div class="desk"></div><div class="light"></div>
-<div class="cam">${scenesHtml}</div>
+<div class="cam">${caso.html}</div>
 <div class="cap-bed"></div>
 <div class="hdr"><div class="logo"><i></i>ARQUIVO OCULTO</div><div class="case">CASO Nº ${esc(o.caso)}</div></div>
-<div class="badge">PISTA <b>0</b> DE 5</div>
+<div class="badge">${esc(caso.badge || "PISTA")} <b>0</b> DE <i>0</i></div>
 <div class="vig"></div><div class="flash"></div><div class="grain"></div>
 <div class="fr fr-font">{{font}}</div><div class="fr fr-mono">{{mono}}</div><div class="fr fr-serif">{{serif}}</div>`;
   const program = htmlVisual({
     html,
-    css,
-    setup: `return (${client.toString()})(root, data);`,
-    data: { beats, total, hits: ["nome"], clues: ["tamam", "rubaiyat", "codigo", "telefone", "cabelo"] },
+    css: css + (caso.css || ""),
+    setup: `return (${client.toString()})(root, data, ${caso.tick ? caso.tick.toString() : "null"});`,
+    data: { beats, total, hits: caso.hits || [], clues: caso.clues || [] },
   });
   const sample = "ABCDEFGHIJKLMNOPQRSTUVWXYZ ÁÃÂÇÉÊÍÓÔÕÚ abcdefghijklmnopqrstuvwxyz áãâçéêíóôõú 0123456789 ·?!=—“”.,:@Nº▌▇";
   const fontText = (id, order, font) => ({ id, parent: "scene", kind: "text", order, text: sample, fonts: [font], style: sty({ "font-size": "12px" }) });

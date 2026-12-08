@@ -1,4 +1,4 @@
-import { australiaPath, adelaide } from "./art.js";
+import { australiaPath, adelaide } from "../art.js";
 
 // Twelve scenes of the Somerton file. Beat names come from the Script's Moments.
 // Stage coordinates: 1080 x 960, placed at canvas y = 300 (captions live below y = 1290).
@@ -40,7 +40,7 @@ const bust = `<svg viewBox="0 0 320 400" width="320" height="400">
 
 const rungs = Array.from({ length: 13 }, (_, i) => `<i style="top:${i * 30}px"></i>`).join("");
 
-export const scenesHtml = `
+export const html = `
 <section class="sc" id="s01">
   <div class="headline"><span>O BILHETE</span><span class="red">DO HOMEM SEM NOME</span></div>
   <div class="scrap big" style="left:150px;top:330px" data-r="-3"><span>Tamám Shud</span></div>
@@ -79,7 +79,7 @@ export const scenesHtml = `
     <div class="row"><span>DOCUMENTOS</span><em class="red" data-in="documento" data-anim="type" data-dur="10">NENHUM</em></div>
     <div class="row"><span>ETIQUETAS</span><em class="red" data-in="cortadas" data-anim="type" data-dur="12" data-delay="6">CORTADAS</em></div>
   </div>
-  <div class="label-tag" style="left:330px;top:560px" data-in="etiquetas" data-anim="drop" data-r="-4">
+  <div class="label-tag" data-split="cortadas" style="left:330px;top:560px" data-in="etiquetas" data-anim="drop" data-r="-4">
     <div class="half l"><span>TAILORED</span></div><div class="half r"><span>BY ▇▇▇▇</span></div>
     <div class="cut" data-in="cortadas" data-anim="fade" data-dur="3"></div>
   </div>
@@ -143,7 +143,7 @@ export const scenesHtml = `
 
 <section class="sc" id="s08">
   <div class="dial" style="left:110px;top:40px" data-in="s08" data-anim="pop">
-    <svg viewBox="0 0 300 300" width="300" height="300"><circle cx="150" cy="150" r="146" fill="#1b1b1f" stroke="#e9dfc8" stroke-width="4"/><g class="dial-rot" style="transform-origin:150px 150px">${dialHoles}</g><circle cx="150" cy="150" r="52" fill="#e9dfc8"/></svg>
+    <svg viewBox="0 0 300 300" width="300" height="300"><circle cx="150" cy="150" r="146" fill="#1b1b1f" stroke="#e9dfc8" stroke-width="4"/><g class="dial-rot" data-spin="telefone" style="transform-origin:150px 150px">${dialHoles}</g><circle cx="150" cy="150" r="52" fill="#e9dfc8"/></svg>
   </div>
   <div class="paper phone-card" style="left:460px;top:90px" data-in="telefone" data-anim="slideR" data-r="3">
     <div class="small-label">TELEFONE ANOTADO</div><div class="redact"></div>
@@ -156,7 +156,7 @@ export const scenesHtml = `
 </section>
 
 <section class="sc" id="s09">
-  <div class="year"><span class="year-num">1948</span></div>
+  <div class="year"><span class="year-num" data-count="1948:2021" data-from="anos" data-to="ano2021">1948</span></div>
   <div class="note center" style="top:380px" data-in="anos" data-anim="rise">MAIS DE 70 ANOS SEM NOME</div>
   <div class="folder" style="left:130px;top:480px" data-in="homem" data-anim="drop" data-r="-2">
     <div class="folder-tab">CASO SOMERTON</div>
@@ -196,3 +196,7 @@ export const scenesHtml = `
   <div class="cta" data-in="comenta" data-anim="pop"><b>COMENTA AÍ</b><span>SIGA @ARQUIVO.OCULTO012 · TEM CASO NOVO TODO DIA</span></div>
 </section>
 `;
+
+// Beats that reveal a clue (drive the "PISTA n DE N" badge) and the big hits that shake the camera.
+export const clues = ["tamam", "rubaiyat", "codigo", "telefone", "cabelo"];
+export const hits = ["nome"];
