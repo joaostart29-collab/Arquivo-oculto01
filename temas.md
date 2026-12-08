@@ -9,12 +9,12 @@
 | 004 | Colonia perdida de Roanoke (1590) | roteiros/gerar_004.py |
 | 005 | Explosao de Tunguska (1908) | roteiros/gerar_005.py |
 | 006 | Ilha da Queimada Grande (SP) | roteiros/gerar_006.py |
+| 007 | Homem de Somerton / Tamam Shud (1948), feito no Hypit, aguardando o dono decidir a postagem | hypit/productions/007-homem-de-somerton |
 
 ## Ideias na fila
 - Voo MH370 (2014)
 - Mapa de Piri Reis (1513)
 - Manuscrito Voynich
-- Caso Tamam Shud / Homem de Somerton (1948)
 - Luzes de Hessdalen (Noruega)
 - O som "Bloop" (1997)
 - Os irmaos Naves (Brasil, 1937)

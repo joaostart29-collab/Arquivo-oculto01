@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narration already recorded with the approved Faber voice (assets/narracao.wav).
+       Display side feeds the captions; spoken side matches what the voice says. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Um homem apareceu morto || numa praia da Austrália || com um @{bilhete!}bilhete escondido || no bolso. || O bilhete dizia: || @{acabou1!}acabou. ||
+      @{s02!}Foi no dia @{data!}primeiro || de dezembro || de <1948,|mil novecentos e quarenta e oito,> || na praia de <Somerton,|@{local!}Sômerton,> || em Adelaide. || @{corpo!}Estava deitado || na areia, || de @{paleto!}paletó e gravata, || @{muro!}encostado no muro. ||
+      @{s03!}Não tinha || @{documento!}nenhum documento. || E as @{etiquetas!}etiquetas || das roupas || tinham sido @{cortadas!}cortadas. ||
+      @{s04!}A autópsia || não achou a @{causa!}causa || da morte. || Suspeitaram de @{veneno!}veneno, || mas @{nenhum!}nenhum veneno || apareceu. ||
+      @{s05!}Meses depois, || num bolsinho escondido || da calça, || acharam um @{rolo!}papel enrolado: || <Tamám Shud.|@{tamam!}Tamám Chud.> || Em @{persa!}persa, || quer dizer @{acabou2!}acabou. ||
+      @{s06!}O papel tinha sido arrancado || da @{ultima!}última página || de um livro de poemas, || o <Rubaiyat.|@{rubaiyat!}Rubaiát.> || E o @{livro!}livro apareceu, || jogado dentro || de um @{carro!}carro || perto da praia. ||
+      @{s07!}Na contracapa || havia <5|@{letras!}cinco> linhas || de letras sem sentido. || @{codigo!}Parece um código. || Até hoje @{ninguem!}ninguém || conseguiu decifrar. ||
+      @{s08!}Tinha também || um número de @{telefone!}telefone. || Era de uma @{enfermeira!}enfermeira || que morava ali perto. || Ela disse à polícia || que @{negou!}não conhecia || o homem. ||
+      @{s09!}Por mais de <70|@{anos!}setenta> anos, || ele foi só || o @{homem!}Homem de <Somerton.|Sômerton.> || Em <2021,|@{ano2021!}dois mil e vinte e um,> || @{exumaram!}exumaram o corpo. ||
+      @{s10!}No ano seguinte, || um @{cientistas!}professor || e uma genealogista || usaram @{cabelo!}fios de cabelo || presos na @{mascara!}máscara mortuária || e chegaram a um nome: || <Carl Webb,|@{nome!}Carl Uébe,> || @{engenheiro!}engenheiro eletricista || de <Melbourne,|Mélbôrne,> || que escrevia @{poemas!}poemas. ||
+      @{s11!}A polícia || ainda @{naoconfirmou!}não confirmou. || E mesmo com um nome, || ninguém sabe || do que ele @{morreu!}morreu || nem o que o @{codigo2!}código diz. ||
+      @{s12!}Pra você, || o bilhete era || uma @{despedida!}despedida || ou um @{recado!}recado || para alguém? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>

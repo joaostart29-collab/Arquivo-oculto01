@@ -1,0 +1,13 @@
+{
+  "format": "hypit.runtime-local@1",
+  "dataRoot": ".hypit/runtimes/local",
+  "endpoints": {
+    "media.local": { "use": "@hypit/media-local", "config": { "defaultConcurrency": 2 } },
+    "html.local": { "use": "@hypit/provider-html-local", "config": { "workers": 4, "defaultConcurrency": 1 } },
+    "whisperx.local": {
+      "use": "@hypit/provider-whisperx-local",
+      "config": { "expectedModel": "small", "expectedDevice": "cpu", "expectedCompute": "int8", "alignmentLanguages": ["pt"] }
+    }
+  },
+  "bindings": { "@hypit/whisperx@1#whisperx-alignment": "whisperx.local" }
+}

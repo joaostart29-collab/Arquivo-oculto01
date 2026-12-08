@@ -1,0 +1,10 @@
+{
+  "name": "@arquivo/dossie",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cena de dossiê do Arquivo Oculto: mesa escura, papéis, carimbos e máquina de escrever, com batidas presas às palavras da narração.",
+  "hypit": { "activation": "./src/activation.js" },
+  "exports": { ".": "./src/render.js" },
+  "files": ["src", "README.md"]
+}

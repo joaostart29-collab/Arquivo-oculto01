@@ -1,0 +1,22 @@
+{
+  "name": "arquivo-oculto-hypit",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "hypit": {
+    "project": true
+  },
+  "devDependencies": {
+    "@fontsource-variable/eb-garamond": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/oswald": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1",
+    "@fontsource/oswald": "^5.3.1",
+    "@fontsource/special-elite": "^5.3.1",
+    "@hypit/fontsource": "^0.2.0",
+    "@hypit/hypit": "^0.3.8"
+  },
+  "dependencies": {
+    "@arquivo/dossie": "file:packages/dossie"
+  }
+}
