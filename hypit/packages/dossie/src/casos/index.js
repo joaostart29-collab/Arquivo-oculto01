@@ -8,5 +8,8 @@
 import * as c007 from "./007.js";
 import * as c008 from "./008.js";
 import * as c009 from "./009.js";
+import * as c010 from "./010.js";
+import * as c011 from "./011.js";
+import * as c012 from "./012.js";
 
-export const casos = { "007": c007, "008": c008, "009": c009 };
+export const casos = { "007": c007, "008": c008, "009": c009, "010": c010, "011": c011, "012": c012 };

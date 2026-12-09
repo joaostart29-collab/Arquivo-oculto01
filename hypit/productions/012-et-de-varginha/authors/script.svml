@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1996,|mil novecentos e noventa e seis,> || três jovens disseram || ter visto uma @{criatura!}criatura || em Varginha, || Minas Gerais. || Em <2026,|@{ano26!}dois mil e vinte e seis,> || o inquérito do Exército || veio a público. ||
+      @{s02!}Foi no dia <20 de janeiro,|@{data!}vinte de janeiro,> || no Jardim Andere. || @{katia!}Kátia, || Liliane || e Valquíria || cortavam caminho || por um @{baldio!}terreno baldio. ||
+      @{s03!}Perto de um muro, || viram um ser @{agachado!}agachado. || Pele @{brilhante!}brilhante, || olhos @{vermelhos!}vermelhos || e saliências na cabeça. ||
+      @{s04!}Elas @{correram!}correram. || Contaram em casa, || e em poucos dias || a história tomou conta || @{cidade!}da cidade. ||
+      @{s05!}Vieram os boatos: || @{caminhoes!}caminhões do Exército, || bombeiros || e uma criatura || levada para @{hospitais!}hospitais da região. ||
+      @{s06!}Ufólogos foram para Varginha. || O caso saiu || na @{imprensa!}imprensa de fora, || e a cidade abraçou o apelido || de terra @{et!}do ET. ||
+      @{s07!}Em <1997,|@{ano97!}mil novecentos e noventa e sete,> || o Exército abriu um @{inquerito!}inquérito. || Ouviu militares, || bombeiros || @{moradores!}e moradores. ||
+      @{s08!}A conclusão: || não houve @{operacao!}operação || para capturar || criatura nenhuma. || Para o Exército, || o @{boato!}resto foi boato. ||
+      @{s09!}Para o inquérito, || as jovens @{confundiram!}confundiram || um homem da cidade || que costumava andar agachado. || E naquele dia || caiu chuva forte || @{granizo!}e granizo. ||
+      @{s10!}O caso foi @{arquivado!}arquivado || em <julho de 1997.|julho de mil novecentos e noventa e sete.> || Em <janeiro de 2026,|@{stm!}janeiro de dois mil e vinte e seis,> || o Superior Tribunal Militar || liberou cerca de <600 páginas|@{paginas!}seiscentas páginas> || do processo. ||
+      @{s11!}Mesmo assim, || as três @{mantem!}mantêm até hoje || o que disseram ter visto. || E muita gente em Varginha || nunca aceitou || a @{oficial!}versão oficial. ||
+      @{s12!}Trinta anos depois, || a @{duvida!}dúvida continua. || Pra você, || foi um @{engano!}engano || ou o Exército escondeu || @{alguma!}alguma coisa? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>

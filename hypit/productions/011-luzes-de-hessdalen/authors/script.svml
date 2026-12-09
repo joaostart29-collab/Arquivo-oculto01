@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Num vale da Noruega, || bolas de luz || @{flutuam!}flutuam sobre a estrada, || param no ar || e somem. || E o @{radar!}radar já registrou. ||
+      @{s02!}O vale se chama || @{hessdalen!}Hessdalen, || no centro da Noruega. || São uns <12 quilômetros|@{doze!}doze quilômetros> || de floresta, || fazendas || e pouca gente. ||
+      @{s03!}Há relatos de luzes ali || desde os anos <30.|@{anos30!}trinta.> || Mas no fim de <1981,|@{ano81!}mil novecentos e oitenta e um,> || elas passaram a aparecer || quase @{noite!}toda noite. ||
+      @{s04!}Os moradores contavam || <15, 20|@{quinze!}quinze, vinte> aparições || por semana. || Luzes brancas || ou @{amarelas!}amarelas. || Algumas ficavam paradas || por mais de @{hora!}uma hora. ||
+      @{s05!}Elas aparecem mais no @{inverno!}inverno, || quase sempre || entre <21h|@{nove!}nove da noite> || e <1h|uma da manhã.> ||
+      @{s06!}Em <1984,|@{ano84!}mil novecentos e oitenta e quatro,> || pesquisadores montaram || o @{projeto!}Projeto Hessdalen. || Passaram mais de um mês || no frio, || com @{cameras!}câmeras e radar. ||
+      @{s07!}Eles @{fotografaram!}fotografaram as luzes || e captaram ecos || no radar. || Seja o que for, || é uma coisa física, || não @{ilusao!}ilusão || de quem olha. ||
+      @{s08!}Desde <1998,|@{ano98!}mil novecentos e noventa e oito,> || uma @{estacao!}estação automática || vigia o vale. || É mantida por uma faculdade da Noruega || junto com cientistas || @{italia!}da Itália. ||
+      @{s09!}As luzes ficaram mais @{raras!}raras. || Hoje são umas <10 a 20|@{dez!}dez a vinte> aparições || por ano. ||
+      @{s10!}Uma das teorias || é @{poeira!}poeira no ar || virando plasma, || um gás que brilha. || Outra fala do @{quartzo!}quartzo das rochas, || que gera eletricidade || quando é pressionado. ||
+      @{s11!}Há quem aponte o @{radonio!}radônio, || um gás que sai do chão. || Nenhuma explicação || @{fechou!}fechou o caso. ||
+      @{s12!}E Hessdalen segue || com uma @{camera!}câmera || apontada pro céu || toda noite. || Pra você, || é um fenômeno @{natural!}natural || ou tem algo a mais ali? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>

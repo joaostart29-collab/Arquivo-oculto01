@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1828,|mil oitocentos e vinte e oito,> || um rapaz apareceu || numa praça de @{nuremberg!}Nuremberg || com duas cartas || e quase sem saber falar. || Até hoje, || o <DNA|@{dna!}dê ene á> não diz || quem ele era. ||
+      @{s02!}Era <26 de maio.|vinte e seis de maio.> || Tinha uns <16 anos,|@{idade!}dezesseis anos,> || andava com dificuldade || e repetia poucas frases. || Uma delas: || queria ser @{cavaleiro!}cavaleiro, || como o pai. ||
+      @{s03!}As cartas eram para || um capitão da @{cavalaria!}cavalaria. || Uma dizia ser da mãe, || a outra, || de quem o criou. || As duas || tinham a @{letra!}mesma letra. ||
+      @{s04!}Pediram que escrevesse || algo. || Ele escreveu || um @{nome!}nome: || Kaspar Hauser. ||
+      @{s05!}Depois, || contou a sua história. || Segundo ele, || passou a vida numa @{cela!}cela escura, || a pão e água, || sem nunca ver || o @{alimentava!}rosto de quem o alimentava. ||
+      @{s06!}A cidade adotou o rapaz. || Ele aprendeu a @{ler!}ler e escrever, || e virou assunto || em toda @{europa!}a Europa. ||
+      @{s07!}Em <dezembro de 1833,|@{ansbach!}dezembro de mil oitocentos e trinta e três,> || em Ansbach, || ele chegou em casa || com uma @{facada!}facada no peito. || Disse que um estranho || o atacou num parque. || Morreu @{tres!}três dias depois. ||
+      @{s08!}A teoria mais famosa: || Kaspar seria um @{principe!}príncipe || da casa de @{baden!}Baden, || trocado no berço || para sair da linha || de sucessão. ||
+      @{s09!}Em <1996,|@{ano96!}mil novecentos e noventa e seis,> || um teste com o sangue || da roupa dele || não bateu com a família. || Mas muita gente || @{duvidou!}duvidou da amostra. ||
+      @{s10!}Em <2024,|@{ano24!}dois mil e vinte e quatro,> || cientistas analisaram || fios do cabelo dele, || um por um. || O resultado: || @{nenhum!}nenhum parentesco || com Baden. ||
+      @{s11!}O príncipe perdido || @{caiu!}caiu. || Mas o <DNA|dê ene á> não mostrou || de onde ele @{veio!}veio. || A cela, || as cartas || e o atacante || nunca foram explicados. ||
+      @{s12!}Na lápide, || em Ansbach, || está escrito: || @{enigma!}enigma do seu tempo. || Pra você, || Kaspar era uma @{vitima!}vítima || ou inventou tudo? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>
