@@ -12,17 +12,20 @@
 | 007 | Homem de Somerton / Tamam Shud (1948), 08/12 12h | hypit/productions/007-homem-de-somerton |
 | 008 | O som "Bloop" (1997), 08/12 18h | hypit/productions/008-som-bloop |
 | 009 | Os irmaos Naves (Araguari, 1937), 08/12 21h | hypit/productions/009-irmaos-naves |
+| 010 | Kaspar Hauser (Nuremberg, 1828), 09/12 12h | hypit/productions/010-kaspar-hauser |
+| 011 | Luzes de Hessdalen (Noruega), 09/12 18h | hypit/productions/011-luzes-de-hessdalen |
+| 012 | ET de Varginha (1996), 09/12 21h | hypit/productions/012-et-de-varginha |
 
 ## Ideias na fila
 - Voo MH370 (2014)
 - Mapa de Piri Reis (1513)
 - Manuscrito Voynich
-- Luzes de Hessdalen (Noruega)
-- Caso Varginha (1996)
 - Faraos e a maldicao de Tutancamon (1922)
 - Desaparecimento do navio USS Cyclops (1918)
 - Mecanismo de Anticitera
 - Dancing plague de 1518 (Estrasburgo)
 - Triangulo das Bermudas e o Voo 19 (1945)
-- Kaspar Hauser, o garoto que apareceu do nada (1828)
 - Luzes de Marfa (Texas)
+- Foto da Ilha da Trindade (Brasil, 1958)
+- O zumbido de Taos (Novo México)
+- Navio Ourang Medan (1947)
