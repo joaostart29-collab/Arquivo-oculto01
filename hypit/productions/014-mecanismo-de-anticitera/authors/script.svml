@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1901,|mil novecentos e um,> || mergulhadores tiraram do mar || um @{bloco!}bloco de bronze corroído. || Lá dentro, || tinha @{engrenagens!}engrenagens || com mais de dois mil anos. ||
+      @{s02!}Eram @{esponjas!}pescadores de esponja gregos. || Uma tempestade || os empurrou para a ilha || de @{anticitera!}Anticítera, || e ali eles acharam || um @{naufragio!}naufrágio antigo. ||
+      @{s03!}Do navio saíram @{estatuas!}estátuas de bronze, || vasos || e moedas. || Só em <1902|mil novecentos e dois> || alguém notou || uma @{roda!}roda dentada no bloco. ||
+      @{s04!}Hoje ele está || no Museu Arqueológico de Atenas, || em @{fragmentos!}oitenta e dois pedaços. || Sobrou só || cerca de @{terco!}um terço. ||
+      @{s05!}Nesse terço, || há umas @{trinta!}trinta engrenagens de bronze, || com dentes cortados @{mao!}à mão. ||
+      @{s06!}Por décadas, || ninguém sabia direito || para que aquilo servia. || Os raios X mostravam || as peças @{achatadas!}achatadas, || uma por cima da outra. ||
+      @{s07!}Em <2005,|dois mil e cinco,> || uma @{tomografia!}tomografia revelou || textos gravados no bronze, || escondidos pela corrosão. || Era um @{manual!}manual de uso. ||
+      @{s08!}Com uma @{manivela!}manivela, || o aparelho mostrava || o Sol e a Lua no céu. || E previa @{eclipses!}eclipses || anos antes de acontecerem. ||
+      @{s09!}Em <2021,|dois mil e vinte e um,> || uma equipe da @{ucl!}University College London || publicou um modelo || com os @{planetas!}cinco planetas || que os gregos conheciam. ||
+      @{s10!}Só que essa parte || da máquina @{sumiu!}sumiu. || As engrenagens dos planetas || são @{deducao!}dedução, || e os próprios autores || admitem a dúvida. ||
+      @{s11!}O naufrágio foi achado || há mais de cem anos. || Até hoje, || ninguém sabe @{quem!}quem construiu a máquina || nem @{onde!}onde ela foi feita. ||
+      @{s12!}Pra você, || os gregos estavam || @{frente!}à frente do seu tempo, || ou a gente @{subestima!}subestima o passado? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>

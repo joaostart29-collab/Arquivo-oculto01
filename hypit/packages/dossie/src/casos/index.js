@@ -11,5 +11,8 @@ import * as c009 from "./009.js";
 import * as c010 from "./010.js";
 import * as c011 from "./011.js";
 import * as c012 from "./012.js";
+import * as c013 from "./013.js";
+import * as c014 from "./014.js";
+import * as c015 from "./015.js";
 
-export const casos = { "007": c007, "008": c008, "009": c009, "010": c010, "011": c011, "012": c012 };
+export const casos = { "007": c007, "008": c008, "009": c009, "010": c010, "011": c011, "012": c012, "013": c013, "014": c014, "015": c015 };

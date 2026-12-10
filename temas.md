@@ -15,6 +15,9 @@
 | 010 | Kaspar Hauser (Nuremberg, 1828), 09/12 12h | hypit/productions/010-kaspar-hauser |
 | 011 | Luzes de Hessdalen (Noruega), 09/12 18h | hypit/productions/011-luzes-de-hessdalen |
 | 012 | ET de Varginha (1996), 09/12 21h | hypit/productions/012-et-de-varginha |
+| 013 | Peste da danca (Estrasburgo, 1518), 10/12 12h | hypit/productions/013-peste-da-danca |
+| 014 | Mecanismo de Anticitera, 10/12 18h | hypit/productions/014-mecanismo-de-anticitera |
+| 015 | Fotos da Ilha da Trindade (1958), 10/12 21h | hypit/productions/015-foto-da-ilha-da-trindade |
 
 ## Ideias na fila
 - Voo MH370 (2014)
@@ -22,10 +25,10 @@
 - Manuscrito Voynich
 - Faraos e a maldicao de Tutancamon (1922)
 - Desaparecimento do navio USS Cyclops (1918)
-- Mecanismo de Anticitera
-- Dancing plague de 1518 (Estrasburgo)
 - Triangulo das Bermudas e o Voo 19 (1945)
 - Luzes de Marfa (Texas)
-- Foto da Ilha da Trindade (Brasil, 1958)
 - O zumbido de Taos (Novo México)
 - Navio Ourang Medan (1947)
+- Sino de Oxford (toca desde 1840)
+- Pedra do Inga (Paraiba)
+- Ilha de Poveglia (Veneza)

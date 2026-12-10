@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1958,|mil novecentos e cinquenta e oito,> || um fotógrafo a bordo || de um navio da @{marinha!}Marinha || registrou um @{objeto!}objeto no céu. || As fotos rodaram o mundo. ||
+      @{s02!}O navio era o @{saldanha!}Almirante Saldanha. || Ele levava uma equipe || para a @{trindade!}Ilha da Trindade, || a mais de mil quilômetros || da costa do Espírito Santo. ||
+      @{s03!}A missão fazia parte || do @{igy!}Ano Geofísico Internacional, || um esforço científico || de vários países || para estudar a Terra. ||
+      @{s04!}No dia <16 de janeiro,|@{data!}dezesseis de janeiro,> || o fotógrafo civil || @{barauna!}Almiro Baraúna || estava no convés || com a câmera. ||
+      @{s05!}Segundo o relato dele, || gente a bordo @{gritou!}gritou || e apontou para o céu. || Ele fez @{quatro!}quatro fotos || de um objeto || passando perto do @{pico!}pico da ilha. ||
+      @{s06!}As imagens mostram || um @{disco!}disco achatado, || com uma espécie de @{anel!}anel em volta. ||
+      @{s07!}O filme foi @{revelado!}revelado ali mesmo, || no navio. || Um mês depois, || as fotos saíram || na @{imprensa!}imprensa brasileira. ||
+      @{s08!}As quatro fotos foram anexadas || a um @{documento!}documento do Estado-Maior da Armada. || E o @{adido!}adido naval dos Estados Unidos || pediu informações. ||
+      @{s09!}Jornais da época || disseram que parte || da @{tripulacao!}tripulação || também viu o objeto. || Isso virou o @{trunfo!}trunfo || de quem defende o caso. ||
+      @{s10!}Do outro lado, || céticos apontam @{contradicoes!}contradições || no relato de Baraúna || e suspeitam de @{montagem!}montagem. ||
+      @{s11!}Quase setenta anos depois, || as fotos continuam || entre as mais @{famosas!}famosas da ufologia || no Brasil. || E a briga também. ||
+      @{s12!}Pra você, || a Marinha fotografou || um @{ovni!}óvni de verdade, || ou foi uma @{montagem2!}montagem bem feita? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>

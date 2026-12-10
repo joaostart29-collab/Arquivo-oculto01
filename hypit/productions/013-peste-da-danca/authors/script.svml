@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <julho de 1518,|julho de mil quinhentos e dezoito,> || uma mulher começou a @{dancar!}dançar || sozinha numa rua || de @{estrasburgo!}Estrasburgo. || Semanas depois, || centenas dançavam com ela. ||
+      @{s02!}As crônicas a chamam || de @{troffea!}Frau Troffea. || Sem música || e sem festa, || ela dançou até @{desabar!}desabar. || Descansou, || e voltou a dançar || por dias seguidos. ||
+      @{s03!}Em uma semana, || mais de @{trinta!}trinta pessoas || tinham entrado na dança. || Um mês depois, || os relatos falam || em @{quatrocentas!}quatrocentas. ||
+      @{s04!}A cidade vinha de anos ruins. || Teve @{fome!}fome, || e doenças || como a varíola || e a @{sifilis!}sífilis. ||
+      @{s05!}Os médicos da cidade || deram o diagnóstico: || @{sangue!}sangue quente. || E o remédio || era dançar @{mais!}ainda mais. ||
+      @{s06!}O conselho levou isso a sério. || Liberou salões, || montou um @{palco!}palco || na praça do mercado || e contratou @{musicos!}músicos. ||
+      @{s07!}Piorou. || Mais gente entrou na roda. || Relatos posteriores falam || em mortes por @{exaustao!}exaustão, || mas os registros da @{cidade!}própria cidade || não citam nenhuma. ||
+      @{s08!}O conselho voltou atrás || e @{proibiu!}proibiu a dança || em público. || A explicação mudou || de médica || para @{religiosa!}religiosa. ||
+      @{s09!}Em setembro, || os dançarinos foram levados || a um @{santuario!}santuário de São Vito, || perto de Saverne. || Em pouco tempo, || a @{parou!}dança parou. ||
+      @{s10!}Hoje, || a explicação mais aceita || vem do historiador @{waller!}John Waller: || uma doença psicogênica || em @{massa!}massa, || puxada pelo medo e pela miséria. ||
+      @{s11!}Outra teoria culpa um @{fungo!}fungo do centeio, || que causa convulsões. || Waller discorda: || o fungo corta a circulação || das pernas, || e ninguém dança dias assim. ||
+      @{s12!}Cinco séculos depois, || ninguém sabe ao certo || quantos dançaram. || Pra você, || foi a @{mente!}mente || ou @{outra!}outra coisa? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>
