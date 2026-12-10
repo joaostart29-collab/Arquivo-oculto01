@@ -64,6 +64,14 @@ Canal dark de TikTok e Instagram (Reels) sobre mistérios e curiosidades **reais
    reenvios feitos nesse meio tempo viraram vídeos repetidos. Com PUBLISHING, não reenvie: confira de
    novo 30 min depois e avise o dono. Só reenvie (post novo, mesma rede) se o status for de erro/falha.
    Um post em PUBLISHING não pode ser editado nem cancelado pela API.
+8b. **Instagram pela API oficial (desde 10/12/2026, no lugar do Metricool)**: o plano grátis do Metricool
+   (20 posts/mês) acabou. Para cada vídeo, grave `hypit/productions/NNN-tema/legenda-instagram.txt`
+   (descrição + hashtags do Instagram) e marque com send_later, no horário do post, a execução de
+   `python3 publicar_instagram.py <link raw pelo SHA> <legenda-instagram.txt>`. O script publica o Reels
+   com rótulo de IA pelo graph.facebook.com (chave no ambiente, conta 17841477187090269) e devolve o link.
+   Se der erro, confira no perfil se o post saiu antes de repetir. A chave do Facebook vence: se a API
+   responder 190/token expirado, peça ao dono um token novo (Gerar token no app "Arquivo Oculto Publicador").
+   TikTok: Metricool só quando o limite do mês renovar; senão, entregue para postagem manual.
 9. **Avisar o dono** com SendUserFile (os 3 .mp4, display render) e uma mensagem curta: o que foi
    agendado em cada horário, com o título de cada vídeo. Ele pode pedir para trocar ou cancelar.
 10. **Registrar** os temas em `temas.md` (Já publicados), commitar e dar push na `main`.
