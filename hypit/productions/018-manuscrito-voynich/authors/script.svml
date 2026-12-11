@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Existe um livro || de uns @{seiscentos!}seiscentos anos || que ninguém no mundo || consegue @{ler!}ler. || Nem os melhores decifradores de códigos. ||
+      @{s02!}É o @{voynich!}manuscrito Voynich. || Tem cerca de <240|duzentas e quarenta> @{paginas!}páginas, || escritas num alfabeto || que não aparece || em nenhum outro lugar. ||
+      @{s03!}O nome vem de @{wilfrid!}Wilfrid Voynich, || um livreiro polonês || que comprou o livro || em <1912.|mil novecentos e doze.> ||
+      @{s04!}Tem desenhos de @{plantas!}plantas || que ninguém conseguiu identificar, || diagramas de @{estrelas!}estrelas || e mulheres em @{banheiras!}banheiras || ligadas por canos. ||
+      @{s05!}Por muito tempo, || uma das teorias || dizia que o autor || era @{bacon!}Roger Bacon, || um frade inglês || do século treze. ||
+      @{s06!}Em <2009,|dois mil e nove,> || a Universidade do @{arizona!}Arizona || fez datação por carbono || em quatro @{pergaminho!}pedaços || do pergaminho. ||
+      @{s07!}O resultado: || o pergaminho é @{entre!}de entre <1404 e 1438.|mil quatrocentos e quatro e mil quatrocentos e trinta e oito.> || Roger Bacon @{saiu!}saiu da lista. ||
+      @{s08!}O teste data o @{couro!}couro, || não a tinta. || O pergaminho é de pele de @{bezerro!}bezerro, || e não tinha sido usado || antes do livro. ||
+      @{s09!}William @{friedman!}Friedman, || que chefiou a criptografia americana || na Segunda Guerra, || tentou decifrar o livro. || A mulher dele, || @{elizebeth!}Elizebeth, || também. || Nenhum dos dois conseguiu. ||
+      @{s10!}Desde <1969,|mil novecentos e sessenta e nove,> || o livro fica na biblioteca Beinecke, || da Universidade @{yale!}Yale. || As páginas estão @{online!}online || pra quem quiser tentar. ||
+      @{s11!}As teorias seguem abertas: || uma @{lingua!}língua perdida, || um @{codigo!}código || ou uma @{farsa!}farsa bem feita || de seis séculos atrás. ||
+      @{s12!}Nenhuma tradução foi aceita até hoje. || Pra você, || é um @{segredo!}segredo guardado || ou um @{trote!}trote antigo? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>

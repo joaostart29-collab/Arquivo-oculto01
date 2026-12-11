@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em Oxford, || na Inglaterra, || tem um @{sino!}sino elétrico || tocando desde <1840.|mil oitocentos e quarenta.> || Ninguém trocou a @{bateria!}bateria até hoje. ||
+      @{s02!}Ele fica no saguão || do @{clarendon!}Laboratório Clarendon, || da Universidade de Oxford. || Na etiqueta, || escrito à mão: || @{montado!}<montado em 1840.|montado em mil oitocentos e quarenta.> ||
+      @{s03!}São @{dois!}dois sininhos de latão, || cada um embaixo de uma @{pilha!}pilha seca. || Entre eles, || uma bolinha de metal || vai e volta. ||
+      @{s04!}As duas pilhas || têm cargas @{opostas!}opostas. || A bolinha encosta num sino, || pega carga, || é empurrada pro @{outro!}outro || e começa tudo de novo. ||
+      @{s05!}A universidade calcula || que ele já tocou || umas @{dez!}dez bilhões de vezes. || Mas quase ninguém @{ouve!}ouve o sino. ||
+      @{s06!}Ele fica atrás de @{duas!}duas camadas de vidro, || e a carga que sobrou || é baixa. || O som ficou @{fraco!}fraco demais || pro ouvido humano. ||
+      @{s07!}Agora, || o detalhe estranho: || ninguém sabe @{exatamente!}exatamente || o que tem dentro || dessas pilhas. ||
+      @{s08!}Sabe-se que elas foram @{seladas!}seladas || com enxofre derretido. || E que, || provavelmente, || são pilhas de @{zamboni!}Zamboni, || um dos primeiros tipos de bateria. ||
+      @{s09!}Para ter certeza, || teriam que @{abrir!}abrir. || Só que abrir || acabaria com o experimento. || Por isso, || os pesquisadores @{esperam!}esperam ele parar. ||
+      @{s10!}E não é @{moto!}moto-perpétuo. || A física continua valendo: || cada toque @{gasta!}gasta || um pouquinho da carga. ||
+      @{s11!}Um dia, || as cargas vão se @{igualar!}igualar, || ou a bolinha vai se gastar. || Aí, || o sino @{para!}para. || Não dá pra saber quando. ||
+      @{s12!}São quase duzentos anos || tocando baixinho, || sem ninguém mexer. || Você acha que ele chega aos @{duzentos!}duzentos @{comenta!}anos? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

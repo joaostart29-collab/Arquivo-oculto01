@@ -18,17 +18,20 @@
 | 013 | Peste da danca (Estrasburgo, 1518), 10/12 12h | hypit/productions/013-peste-da-danca |
 | 014 | Mecanismo de Anticitera, 10/12 18h | hypit/productions/014-mecanismo-de-anticitera |
 | 015 | Fotos da Ilha da Trindade (1958), 10/12 21h | hypit/productions/015-foto-da-ilha-da-trindade |
+| 016 | Pedra do Inga (Paraiba), 11/12 12h | hypit/productions/016-pedra-do-inga |
+| 017 | Sino eletrico de Oxford (1840), 11/12 18h | hypit/productions/017-sino-de-oxford |
+| 018 | Manuscrito Voynich, 11/12 21h | hypit/productions/018-manuscrito-voynich |
 
 ## Ideias na fila
-- Voo MH370 (2014)
 - Mapa de Piri Reis (1513)
-- Manuscrito Voynich
 - Faraos e a maldicao de Tutancamon (1922)
 - Desaparecimento do navio USS Cyclops (1918)
 - Triangulo das Bermudas e o Voo 19 (1945)
 - Luzes de Marfa (Texas)
 - O zumbido de Taos (Novo México)
 - Navio Ourang Medan (1947)
-- Sino de Oxford (toca desde 1840)
-- Pedra do Inga (Paraiba)
 - Ilha de Poveglia (Veneza)
+- Pedras que andam do Vale da Morte (Racetrack Playa)
+- Pegadas do diabo (Devon, 1855)
+- Meteorito de Bendego (Bahia, 1784)
+- Cratera de Darvaza, o Portao do Inferno (Turcomenistao)

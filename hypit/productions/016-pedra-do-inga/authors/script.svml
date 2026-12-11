@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Na Paraíba, || no meio de um riacho, || existe uma @{pedra!}pedra || coberta de @{simbolos!}símbolos || que ninguém sabe ler. ||
+      @{s02!}Ela fica em @{inga!}Ingá, || no agreste paraibano. || É um bloco de @{gnaisse!}gnaisse || deitado no leito || do rio Ingá. ||
+      @{s03!}O painel principal || tem uns @{quinze!}quinze metros || de comprimento || e pouco mais de dois de altura. || São @{centenas!}centenas de gravuras. ||
+      @{s04!}Os arqueólogos chamam isso || de @{itacoatiara!}itacoatiara, || palavra tupi || para pedra pintada. || Só que aqui || nada foi pintado: || tudo foi @{cavado!}cavado na rocha. ||
+      @{s05!}Tem espirais, || linhas de pontos || e figuras que lembram @{bichos!}bichos, || frutos, || gente || e @{estrelas!}estrelas, || segundo o Iphan. ||
+      @{s06!}Ninguém sabe quem fez. || Pela idade de sítios vizinhos, || as estimativas ficam entre @{cinco!}cinco e sete mil anos. ||
+      @{s07!}Em <1944,|mil novecentos e quarenta e quatro,> || o @{iphan!}Iphan tombou a pedra. || Foi o primeiro sítio de arte rupestre || @{protegido!}protegido assim || no Brasil. ||
+      @{s08!}Com o mistério, || vieram as teorias. || Já disseram que os sinais || eram @{fenicios!}fenícios, || deixados por navegadores || do Mediterrâneo. ||
+      @{s09!}Essa ideia é antiga. || Em <1875,|mil oitocentos e setenta e cinco,> || quem divulgou uma suposta inscrição fenícia || na Paraíba || admitiu que tinha caído || @{fraude!}numa fraude. ||
+      @{s10!}Outros enxergam um @{ceu!}mapa do céu. || Um pesquisador ligou os pontos || à constelação de @{orion!}Órion, || mas ele mesmo admitiu || que não podia provar. ||
+      @{s11!}Para os arqueólogos da região, || a ligação com fenícios || é @{mito!}mito. || Os autores mais prováveis || são @{povos!}povos que viviam ali || há milhares de anos. ||
+      @{s12!}O recado continua lá, || na beira do rio. || Se você pudesse ler @{um!}um símbolo, || o que @{perguntaria!}perguntaria || pra quem fez? || @{comenta!}Comenta aí.
+    </narracao>
+  </script>
+</svml>
