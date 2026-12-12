@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No Vale da Morte, || na Califórnia, || pedras de até <320 quilos|trezentos e vinte quilos> || @{andam!}andam sozinhas || por um lago seco. ||
+      @{s02!}O lugar se chama @{racetrack!}Racetrack Playa. || É plano, || rachado, || quase sem chuva. || E as pedras deixam @{rastros!}rastros compridos || na lama seca. ||
+      @{s03!}Um garimpeiro || anotou isso em <1915.|mil novecentos e quinze.> || Em <1948,|mil novecentos e quarenta e oito,> || dois @{geologos!}geólogos publicaram || o primeiro estudo. ||
+      @{s04!}Só que ninguém via as pedras @{andando!}andando. || Os rastros apareciam, || e as pedras estavam em outro lugar. || Só isso. ||
+      @{s05!}Surgiram teorias: || ventos de @{furacao!}furacão, || redemoinhos de poeira, || uma camada de @{algas!}algas || deixando o chão escorregadio. ||
+      @{s06!}Aí, || uma equipe liderada pelo cientista || @{norris!}Richard Norris || colocou @{gps!}GPS dentro de pedras || e espalhou câmeras pelo lago. ||
+      @{s07!}Em <20 de dezembro de 2013,|vinte de dezembro de dois mil e treze,> || eles viram: || mais de @{sessenta!}sessenta pedras || se mexendo ao mesmo tempo. ||
+      @{s08!}O segredo era o @{gelo!}gelo. || Depois da chuva, || forma uma lagoa rasa. || De noite, || ela congela || numa placa @{fina!}fina como vidro de janela. ||
+      @{s09!}Com o sol, || a placa se @{quebra!}quebra. || Um vento fraco || empurra os pedaços, || e eles @{empurram!}empurram as pedras || pela lama. ||
+      @{s10!}Nada de furacão. || As pedras andavam || poucos @{metros!}metros por minuto. || Tão devagar || que quase não dava pra perceber. ||
+      @{s11!}Os autores ainda suspeitam || que isso está ficando @{raro!}raro. || Precisa de noites @{frias!}geladas pro gelo formar, || e elas ficaram menos comuns. ||
+      @{s12!}Quase cem anos de mistério, || resolvidos por um gelo || mais fino que um lápis. || Você já tinha ouvido falar || dessas pedras @{comenta!}andantes? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

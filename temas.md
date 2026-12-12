@@ -21,6 +21,9 @@
 | 016 | Pedra do Inga (Paraiba), 11/12 12h | hypit/productions/016-pedra-do-inga |
 | 017 | Sino eletrico de Oxford (1840), 11/12 18h | hypit/productions/017-sino-de-oxford |
 | 018 | Manuscrito Voynich, 11/12 21h | hypit/productions/018-manuscrito-voynich |
+| 019 | Meteorito de Bendego (Bahia, 1784), 12/12 12h | hypit/productions/019-meteorito-bendego |
+| 020 | Pedras que andam (Vale da Morte), 12/12 18h | hypit/productions/020-pedras-que-andam |
+| 021 | Pegadas do diabo (Devon, 1855), 12/12 21h | hypit/productions/021-pegadas-do-diabo |
 
 ## Ideias na fila
 - Mapa de Piri Reis (1513)
@@ -31,7 +34,7 @@
 - O zumbido de Taos (Novo México)
 - Navio Ourang Medan (1947)
 - Ilha de Poveglia (Veneza)
-- Pedras que andam do Vale da Morte (Racetrack Playa)
-- Pegadas do diabo (Devon, 1855)
-- Meteorito de Bendego (Bahia, 1784)
 - Cratera de Darvaza, o Portao do Inferno (Turcomenistao)
+- Bola de fogo e o meteorito de Santa Filomena (PE, 2020)
+- Sinal de radio BLC1 de Proxima Centauri (2019)
+- Lago Nyos e a nuvem de gas (Camaroes, 1986)

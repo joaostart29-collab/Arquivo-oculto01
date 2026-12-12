@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <2018,|dois mil e dezoito,> || o Museu Nacional, || no Rio, || pegou fogo. || No saguão, || uma pedra de @{cinco!}cinco toneladas || saiu quase intacta. ||
+      @{s02!}É o @{bendego!}Bendegó, || o maior meteorito || já achado no Brasil. || Um bloco de @{ferro!}ferro e níquel || com mais de dois metros. ||
+      @{s03!}Ele foi encontrado em <1784,|mil setecentos e oitenta e quatro,> || no @{sertao!}sertão da Bahia, || perto do riacho Bendegó, || onde hoje fica @{montesanto!}Monte Santo. ||
+      @{s04!}Quem achou || foi um @{garoto!}garoto da família Motta Botelho, || que campeava gado. || Até o primeiro nome dele || muda de um @{registro!}registro pro outro. ||
+      @{s05!}A notícia correu, || e logo tentaram @{tirar!}tirar a pedra de lá. || Puseram o meteorito || numa @{carreta!}carreta || e começaram a descer. ||
+      @{s06!}A carreta @{perdeu!}perdeu o controle. || O Bendegó rolou ladeira abaixo || e foi parar no @{leito!}leito seco || do riacho. ||
+      @{s07!}E ficou lá. || Por mais de @{cem!}cem anos, || o maior meteorito do país || ficou largado no sertão. || Ninguém conseguia tirar. ||
+      @{s08!}Em <1887,|mil oitocentos e oitenta e sete,> || por ordem de @{pedro!}Dom Pedro Segundo, || o oficial da Marinha || @{carvalho!}José Carlos de Carvalho || foi buscar a pedra. ||
+      @{s09!}Foram meses arrastando || pelo sertão. || O @{eixo!}eixo da carreta || quebrou quatro vezes || até a @{jacurici!}estação de trem de Jacurici. ||
+      @{s10!}De trem, || foi até @{salvador!}Salvador. || De navio, || até o Rio. || Em <1888,|mil oitocentos e oitenta e oito,> || virou @{museu!}peça do Museu Nacional. ||
+      @{s11!}Cento e trinta anos depois, || o fogo destruiu || boa parte do @{acervo!}acervo. || O Bendegó, || feito de metal, || @{resistiu!}resistiu praticamente inteiro. ||
+      @{s12!}Ele cruzou o espaço, || caiu no sertão, || rolou pro riacho || e passou por um incêndio. || Pra você, || qual foi a parte mais difícil || dessa @{comenta!}viagem? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Na manhã de <9 de fevereiro de 1855,|nove de fevereiro de mil oitocentos e cinquenta e cinco,> || moradores de @{devon!}Devon, || na Inglaterra, || acordaram com @{pegadas!}pegadas na neve. ||
+      @{s02!}Eram marcas em forma de @{casco!}casco, || uma atrás da outra. || E apareceram em várias @{cidades!}cidades || na mesma noite. ||
+      @{s03!}Exmouth, || @{topsham!}Topsham, || Lympstone, || Dawlish, || Teignmouth. || Todas em volta do @{exe!}estuário do rio Exe. ||
+      @{s04!}Segundo os relatos, || as pegadas subiam em @{telhados!}telhados, || passavam por cima de @{muros!}muros altos || e seguiam do outro lado. ||
+      @{s05!}Teve quem jurasse || que elas entravam num @{cano!}cano || de dez centímetros || e saíam na outra ponta. ||
+      @{s06!}Os números variam, || mas os relatos falam em até @{km!}<160 quilômetros|cento e sessenta quilômetros> || de pegadas. || Numa noite só. ||
+      @{s07!}No dia <16,|dezesseis,> || o jornal @{times!}The Times || noticiou o caso. || E na região, || o apelido ficou: || @{diabo!}pegadas do diabo. ||
+      @{s08!}Em março, || a revista @{iln!}Illustrated London News || sugeriu que @{roedores!}roedores pulando || fizeram as marcas. ||
+      @{s09!}Depois vieram outras ideias: || @{lontras!}lontras, || um canguru fugido, || e até um @{balao!}balão || arrastando uma corda. ||
+      @{s10!}Em <1994,|mil novecentos e noventa e quatro,> || o pesquisador @{dash!}Mike Dash || juntou os documentos da época || e concluiu que não houve @{so!}uma causa só. ||
+      @{s11!}Parte das marcas, || pra ele, || veio de @{bichos!}bichos, || como ratos do mato || pulando na neve. || Mas ele mesmo admitiu || que nem @{explica!}tudo se explica. ||
+      @{s12!}Mais de cento e setenta anos depois, || as pegadas de Devon || continuam sem dono certo. || Pra você, || quem passou por ali || naquela @{comenta!}noite? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
