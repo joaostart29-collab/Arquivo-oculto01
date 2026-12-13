@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1929,|mil novecentos e vinte e nove,> || no Palácio de @{topkapi!}Topkapi, || em Istambul, || apareceu um @{mapa!}mapa de <1513|mil quinhentos e treze> || com a América desenhada. ||
+      @{s02!}Quem achou foi o teólogo alemão || @{deissmann!}Gustav Deissmann, || mexendo no acervo do palácio. || Outro estudioso, || Paul Kahle, || @{autor!}reconheceu o autor. ||
+      @{s03!}Era @{piri!}Piri Reis, || almirante do Império @{otomano!}Otomano. || Ele assinou o mapa || em Galípoli, || em <1513.|mil quinhentos e treze.> ||
+      @{s04!}O mapa foi desenhado em @{pele!}pele de gazela. || E só sobrou mais ou menos || um @{terco!}terço dele. || O resto se perdeu. ||
+      @{s05!}No pedaço que ficou, || aparecem a costa da Europa, || da @{africa!}África || e da @{america!}América do Sul, || com ilhas e anotações. ||
+      @{s06!}Nas notas, || o próprio Piri Reis conta || que usou vários mapas antigos. || Um deles, || um mapa de @{colombo!}Cristóvão Colombo || que nunca foi achado. ||
+      @{s07!}Por isso o mapa ficou famoso: || ele guarda uma @{copia!}cópia parcial || de um trabalho de Colombo || que se @{perdeu!}perdeu pra sempre. ||
+      @{s08!}Nos anos sessenta, || o americano @{hapgood!}Charles Hapgood || lançou outra ideia: || a parte de baixo do mapa || mostraria a @{antartida!}Antártida sem gelo. ||
+      @{s09!}Se fosse verdade, || alguém teria desenhado aquele continente || antes do @{gelo!}gelo cobrir tudo. || Milhares de anos antes de Piri Reis. ||
+      @{s10!}Os historiadores não @{compram!}compram essa ideia. || Pra eles, || aquela costa é a da @{sulamerica!}América do Sul, || entortada pra caber no couro. ||
+      @{s11!}O historiador @{mcintosh!}Gregory McIntosh || escreveu um livro inteiro sobre o mapa. || E a conclusão dos estudiosos é parecida: || não há @{motivo!}motivo pra ver ali a Antártida. ||
+      @{s12!}Um mapa de quinhentos anos, || com um pedaço de Colombo dentro. || Pra você, || é a América do Sul || ou é a @{comenta!}Antártida? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

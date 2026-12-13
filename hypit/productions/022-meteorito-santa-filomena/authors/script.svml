@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <19 de agosto de 2020,|dezenove de agosto de dois mil e vinte,> || choveu @{pedra!}pedra do espaço || numa cidade do @{pernambuco!}sertão de Pernambuco. ||
+      @{s02!}A cidade é @{filomena!}Santa Filomena, || no Sertão do Araripe. || Perto do meio-dia, || veio um @{clarao!}clarão no céu. || Depois, || pedras caindo pelo município. ||
+      @{s03!}Logo começou uma @{corrida!}corrida pelas pedras. || Moradores, || curiosos e pesquisadores, || todo mundo de @{olho!}olho no chão. ||
+      @{s04!}Somando tudo, || foram mais de <80 quilos|oitenta quilos> || de @{meteorito!}meteorito. || O @{maior!}maior pedaço || pesava uns <38 quilos.|trinta e oito quilos.> ||
+      @{s05!}Pelos estudos, || é um @{condrito!}condrito, || o tipo mais comum de meteorito rochoso. || E tem uns @{bilhoes!}<4,5 bilhões|quatro bilhões e meio> de anos. ||
+      @{s06!}É da época em que o @{sistema!}Sistema Solar || ainda estava se formando. || E veio parar justo || no @{sertao!}sertão nordestino. ||
+      @{s07!}Aí apareceram os @{compradores!}compradores. || Gente de fora, || inclusive estrangeiros, || chegou oferecendo @{dinheiro!}dinheiro pelas pedras. ||
+      @{s08!}Pela pedra de <38 quilos,|trinta e oito quilos,> || falaram numa @{mil!}oferta de <R$ 120 mil.|cento e vinte mil reais.> || Por uma pedra só. ||
+      @{s09!}Uns moradores @{venderam!}venderam. || Outros doaram pedaços || pra @{pesquisa!}pesquisa. || E o prefeito lembrou || que essa venda nem tem regra na lei. ||
+      @{s10!}Em <2023,|dois mil e vinte e três,> || um fragmento de quase <3 quilos|três quilos> || foi para o @{museu!}Museu Nacional, || no Rio. ||
+      @{s11!}Foi o @{primeiro!}primeiro meteorito || que o museu recebeu || depois do @{incendio!}incêndio de <2018.|dois mil e dezoito.> || O mesmo incêndio || que o Bendegó aguentou. ||
+      @{s12!}Uma pedra de bilhões de anos || caindo no meio do sertão. || Se caísse na sua rua, || você vendia ou @{comenta!}guardava? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

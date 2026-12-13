@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No meio de um deserto || no @{turcomenistao!}Turcomenistão, || tem um buraco || que está @{pegando!}pegando fogo || há mais de cinquenta anos. ||
+      @{s02!}É a cratera de @{darvaza!}Darvaza, || no deserto de Karakum. || Tem uns @{setenta!}setenta metros de largura || e o apelido de Portão do Inferno. ||
+      @{s03!}A versão mais contada || começa em <1971.|mil novecentos e setenta e um.> || Geólogos @{sovieticos!}soviéticos || furavam o chão || atrás de gás natural. ||
+      @{s04!}A sonda acertou uma @{caverna!}caverna de gás. || O chão @{desabou!}desabou || e levou o equipamento junto. ||
+      @{s05!}Tem quem conte outra data. || Geólogos da região || dizem que o buraco se abriu || nos anos @{sessenta!}sessenta. || A data certa || ninguém @{confirmou!}confirmou até agora. ||
+      @{s06!}O problema era o @{metano!}metano || saindo do buraco. || A solução foi pôr @{fogo!}fogo, || pra queimar o gás || em poucas semanas. ||
+      @{s07!}Não queimou em semanas. || O fogo @{continuou!}continuou aceso || por décadas, || dia e noite, || no @{deserto!}meio do deserto. ||
+      @{s08!}Em <2014,|dois mil e catorze,> || o explorador @{kourounis!}George Kourounis || desceu até o fundo, || com uma @{roupa!}roupa contra calor. ||
+      @{s09!}Lá embaixo, || ele coletou amostras do solo. || E achou @{bacterias!}bactérias vivendo || naquele calor. ||
+      @{s10!}Em <2022,|dois mil e vinte e dois,> || o então presidente do país || mandou achar um jeito de @{apagar!}apagar o fogo. || O gás queimado ali || era @{dinheiro!}dinheiro perdido. ||
+      @{s11!}Furaram poços em volta, || pra puxar o gás || antes dele chegar na cratera. || Em <2025,|dois mil e vinte e cinco,> || sobravam só @{chamas!}focos pequenos de fogo. ||
+      @{s12!}O Portão do Inferno || está se apagando aos poucos. || Você ia querer ver de perto, || antes que ele se @{comenta!}apague de vez? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

@@ -24,9 +24,11 @@
 | 019 | Meteorito de Bendego (Bahia, 1784), 12/12 12h | hypit/productions/019-meteorito-bendego |
 | 020 | Pedras que andam (Vale da Morte), 12/12 18h | hypit/productions/020-pedras-que-andam |
 | 021 | Pegadas do diabo (Devon, 1855), 12/12 21h | hypit/productions/021-pegadas-do-diabo |
+| 022 | Meteorito de Santa Filomena (PE, 2020), 13/12 12h | hypit/productions/022-meteorito-santa-filomena |
+| 023 | Cratera de Darvaza, o Portao do Inferno, 13/12 18h | hypit/productions/023-cratera-de-darvaza |
+| 024 | Mapa de Piri Reis (1513), 13/12 21h | hypit/productions/024-mapa-de-piri-reis |
 
 ## Ideias na fila
-- Mapa de Piri Reis (1513)
 - Faraos e a maldicao de Tutancamon (1922)
 - Desaparecimento do navio USS Cyclops (1918)
 - Triangulo das Bermudas e o Voo 19 (1945)
@@ -34,7 +36,8 @@
 - O zumbido de Taos (Novo México)
 - Navio Ourang Medan (1947)
 - Ilha de Poveglia (Veneza)
-- Cratera de Darvaza, o Portao do Inferno (Turcomenistao)
-- Bola de fogo e o meteorito de Santa Filomena (PE, 2020)
 - Sinal de radio BLC1 de Proxima Centauri (2019)
 - Lago Nyos e a nuvem de gas (Camaroes, 1986)
+- Chuva de peixes em Yoro (Honduras)
+- Cidade submersa de Pavlopetri (Grecia)
+- Raio globular, a bola de luz que entra em casa
