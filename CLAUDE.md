@@ -16,7 +16,8 @@ Canal dark de TikTok e Instagram (Reels) sobre mistérios e curiosidades **reais
    **Desde 08/12/2026 todo vídeo sai no estilo dossiê do Hypit** (o dono aprovou; o formato antigo
    de `fazer_video.py` não é mais usado).
    - 12 linhas = 12 cenas, 220 a 260 palavras (75 a 95 s). Cada linha começa com `@{sNN!}`;
-     `||` separa as legendas curtas (2 a 4 palavras) e também fecha cada linha.
+     `||` separa as legendas curtas (2 a 4 palavras) e também fecha cada linha, menos a última
+     (que termina em "Comenta aí." sem `||`; com `||` ali o alinhamento falha com "Caption Cue break").
    - Primeira frase = gancho forte (fato, não promessa). Última = pergunta + "Comenta aí."
    - Números e nomes difíceis em texto duplo: `<1997,|mil novecentos e noventa e sete,>` (exibido|falado).
    - Batidas `@{nome!}` nas palavras em que algo aparece na tela; o Moment vai no lado falado.

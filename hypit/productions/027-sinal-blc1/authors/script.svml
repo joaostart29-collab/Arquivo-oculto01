@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <2019,|dois mil e dezenove,> || um radiotelescópio na @{australia!}Austrália || apontou pra estrela mais perto do Sol || e captou um @{sinal!}sinal que não devia estar ali. ||
+      @{s02!}A estrela é a @{proxima!}Proxima Centauri, || a pouco mais de quatro anos-luz daqui. || Ela tem pelo menos um @{planeta!}planeta || numa órbita onde poderia ter água líquida. ||
+      @{s03!}As observações eram do projeto Breakthrough @{listen!}Listen, || que procura sinais de tecnologia fora da Terra. || O @{parkes!}telescópio era o de Parkes. ||
+      @{s04!}Só em <2020,|dois mil e vinte,> || um estudante, Shane @{smith!}Smith, || achou uma linha estranha || em <982 MHz.|novecentos e oitenta e dois megahertz.> ||
+      @{s05!}Era um sinal @{estreito!}muito estreito, || do tipo que a natureza quase não produz. || E ele só aparecia || quando a antena @{apontava!}apontava pra Proxima. ||
+      @{s06!}Ganhou um nome, || @{blc1!}<BLC1,|bê éle cê um,> || primeiro candidato do projeto. || Em dezembro de <2020,|dois mil e vinte,> || a história @{vazou!}vazou pra imprensa. ||
+      @{s07!}A equipe voltou a apontar o telescópio || pra Proxima Centauri. || Foram <39|trinta e nove> @{horas!}horas de escuta. || O sinal nunca @{voltou!}apareceu de novo. ||
+      @{s08!}Aí veio a parte chata: || procurar uma explicação || aqui da @{terra!}Terra mesmo. ||
+      @{s09!}Em <2021,|dois mil e vinte e um,> || a equipe publicou @{dois!}dois artigos || na revista @{nature!}Nature Astronomy. ||
+      @{s10!}A conclusão: || o <BLC1|bê éle cê um> vinha de @{interferencia!}aparelhos humanos. || Sinais de equipamentos por perto || se @{misturaram!}misturaram || e formaram um sinal falso. ||
+      @{s11!}Sobrou uma dúvida. || Por que a interferência || parecia surgir justo nas horas || em que o telescópio @{mirava!}mirava a estrela? ||
+      @{s12!}O próprio projeto chamou o <BLC1|bê éle cê um> || de o caso mais @{perto!}perto que já investigou. || Se fosse real, || você ia querer uma @{resposta!}resposta? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

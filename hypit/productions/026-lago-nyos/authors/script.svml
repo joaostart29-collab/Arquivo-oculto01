@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Numa noite de <1986,|mil novecentos e oitenta e seis,> || um lago em @{camaroes!}Camarões || soltou uma @{nuvem!}nuvem invisível || que tomou os vales em volta. ||
+      @{s02!}É o lago @{nyos!}Nyos, || dentro da cratera de um vulcão antigo, || no noroeste do país. ||
+      @{s03!}O problema estava no @{fundo!}fundo. || Debaixo do lago, || o @{magma!}magma solta gás carbônico, || que vai se dissolvendo na água || ano após ano. ||
+      @{s04!}No dia 21 de agosto, || alguma coisa @{mexeu!}mexeu nesse equilíbrio. || A teoria mais aceita || é um @{deslizamento!}deslizamento de terra || dentro do lago. ||
+      @{s05!}De uma vez, || o gás saiu da água, || como numa garrafa de @{refrigerante!}refrigerante aberta. || A água azul || ficou @{ferrugem!}cor de ferrugem. ||
+      @{s06!}Gás carbônico é mais @{pesado!}pesado que o ar. || A nuvem desceu pelos @{vales!}vales, || numa camada de uns cinquenta metros, || e chegou a vilas || a mais de vinte quilômetros. ||
+      @{s07!}Era noite, || e muita gente estava @{dormindo!}dormindo. || Cerca de <1.700|mil e setecentas> @{pessoas!}pessoas morreram, || além de milhares de cabeças de gado. ||
+      @{s08!}O fenômeno tem nome: || @{erupcao!}erupção límnica, || quando um lago solta de uma vez || o gás que guardava. ||
+      @{s09!}Só se conhecem @{tres!}três lagos assim no mundo. || O Nyos, || o lago Monoun, || também em Camarões, || e o lago @{kivu!}Kivu, || entre Ruanda e o Congo. ||
+      @{s10!}Em <2001,|dois mil e um,> || instalaram um @{cano!}cano no meio do Nyos, || que puxa a água do fundo || e deixa o gás sair @{devagar!}aos poucos. ||
+      @{s11!}Em <2011,|dois mil e onze,> || vieram mais @{dois!}dois canos. || Hoje, o Nyos é considerado || bem mais seguro. ||
+      @{s12!}O Kivu é muito maior || e tem milhões de pessoas em volta. || Você moraria perto || de um @{lago!}lago desses? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

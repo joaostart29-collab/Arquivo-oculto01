@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1918,|mil novecentos e dezoito,> || um navio da Marinha americana || com mais de @{trezentas!}trezentas pessoas || sumiu no mar || sem pedir socorro. ||
+      @{s02!}Era o USS @{cyclops!}Cyclops, || um navio carvoeiro enorme, || feito pra levar carvão || e @{frota!}abastecer a frota. ||
+      @{s03!}Em fevereiro daquele ano, || ele saiu do @{brasil!}Rio de Janeiro || com cerca de <10 mil toneladas|dez mil toneladas> || de @{manganes!}minério de manganês, || rumo a Baltimore. ||
+      @{s04!}No caminho, || o Cyclops mudou de rota || e parou em @{barbados!}Barbados, || uma parada que não estava no plano. ||
+      @{s05!}No dia 4 de março, || saiu de Barbados || rumo aos Estados Unidos. || E nunca mais foi @{visto!}visto. || Nunca acharam destroço, || nem mensagem de rádio. ||
+      @{s06!}Em junho, || o secretário assistente da Marinha, || Franklin @{roosevelt!}Roosevelt, || declarou o navio perdido || e todos a bordo dados como mortos. ||
+      @{s07!}Aí vieram as suspeitas. || O capitão, @{worley!}George Worley, || tinha nascido na @{alemanha!}Alemanha com outro nome, || e o país estava em guerra || com os alemães. ||
+      @{s08!}Falaram em motim, || em @{sabotagem!}sabotagem, || em submarino alemão. || Só que a Alemanha @{negou!}negou || ter sequer visto o navio. ||
+      @{s09!}Um oficial que serviu no Cyclops, || Conrad @{nervig!}Nervig, || escreveu anos depois || que a culpa era da carga, || mal @{carregada!}colocada no porão. ||
+      @{s10!}Os registros também mostram || que um dos @{motores!}motores estava com defeito || e que o navio ia || acima do peso. ||
+      @{s11!}E como a rota passava || pelo Triângulo das @{bermudas!}Bermudas, || o Cyclops virou um dos casos favoritos || de quem acredita na lenda. ||
+      @{s12!}Mais de cem anos depois, || o navio nunca foi @{achado!}encontrado. || Pra você, foi a carga, || a guerra || ou o @{comenta!}mar? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
