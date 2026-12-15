@@ -30,7 +30,7 @@ export const html = `
   <div class="paper form" style="left:470px;top:120px;width:560px" data-in="cidades" data-anim="drop" data-r="1">
     <div class="form-title">PARQUE NACIONAL</div>
     <div class="row big"><span>CRIADO</span><em data-in="cidades" data-anim="type" data-delay="20" data-dur="8">1961</em></div>
-    <div class="row big"><span>CIDADE</span><em data-in="piracuruca" data-anim="type" data-dur="10">PIRACURUCA</em></div>
+    <div class="row big"><span>PERTO DE</span></div><div class="row big"><em data-in="piracuruca" data-anim="type" data-dur="10">PIRACURUCA</em></div>
   </div>
 </section>
 
