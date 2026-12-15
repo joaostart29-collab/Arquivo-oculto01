@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Tem gente que jura || ter visto uma @{bola!}bola de luz || flutuando dentro de casa || @{tempestade!}durante uma tempestade. ||
+      @{s02!}O nome disso é @{raio!}raio globular. || Os relatos falam de esferas brilhantes, || do tamanho de uma @{laranja!}laranja ou maiores, || que @{segundos!}duram poucos segundos. ||
+      @{s03!}Por muito tempo, || a ciência ficou @{desconfiada!}desconfiada. || Era difícil estudar uma coisa || que aparece sem aviso || e some logo. ||
+      @{s04!}Em julho de <2012,|dois mil e doze,> || cientistas chineses || estudavam raios comuns || no @{qinghai!}planalto de Qinghai. ||
+      @{s05!}Durante uma tempestade, || uma bola de luz @{apareceu!}apareceu || a cerca de <900 metros|novecentos metros> || das câmeras deles. ||
+      @{s06!}Eles @{filmaram!}filmaram || e, pela primeira vez, || registraram o @{espectro!}espectro da luz || de um raio globular. ||
+      @{s07!}O espectro funciona como uma @{digital!}impressão digital. || Mostra quais elementos || estão brilhando ali. ||
+      @{s08!}Apareceram @{silicio!}silício, || ferro e cálcio. || Os mesmos elementos || que @{solo!}existem no solo. ||
+      @{s09!}O estudo saiu em <2014,|dois mil e catorze,> || na revista @{review!}Physical Review Letters, || assinado por Jianyong Cen || e colegas da China. ||
+      @{s10!}Ele reforça uma ideia de <2000,|dois mil,> || dos neozelandeses John @{abrahamson!}Abrahamson e James Dinniss: || o raio @{atinge!}atinge o chão || e solta o silício da terra em vapor. ||
+      @{s11!}Esse vapor @{queima!}queima no ar || e forma a bola que brilha. || Só que nem todo mundo se convenceu. || O tamanho da bola chinesa || e um piscar estranho da luz || ainda @{duvida!}deixam dúvida. ||
+      @{s12!}O raio globular || segue sem explicação fechada. || Você já viu um || ou conhece alguém que @{viu!}viu? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

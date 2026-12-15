@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}A versão mais contada diz que, em <1947,|mil novecentos e quarenta e sete,> || um navio mandou um @{radio!}rádio || avisando que todos a bordo || estavam mortos. ||
+      @{s02!}O navio seria o @{ourang!}Ourang Medan, || um cargueiro holandês || no estreito de @{malaca!}Malaca, || entre a Malásia e a ilha de Sumatra. ||
+      @{s03!}Segundo essa história, || outros navios captaram um @{sos!}pedido de socorro. || Capitão e oficiais mortos, || talvez a tripulação inteira. || A última @{frase!}frase seria: || eu morro. ||
+      @{s04!}Um navio americano, o @{silver!}Silver Star, || teria ido até lá. || Quem subiu a bordo || não achou @{ninguem!}ninguém vivo. ||
+      @{s05!}Antes de rebocarem o cargueiro, || teria começado um @{incendio!}incêndio no porão. || O Ourang Medan @{explodiu!}explodiu || e afundou. ||
+      @{s06!}Daí vieram as teorias. || Uma carga escondida de @{quimicos!}produtos químicos, || um vazamento de @{monoxido!}monóxido de carbono, || e até explicações sobrenaturais. ||
+      @{s07!}Só que o pesquisador || Brian @{dunning!}Dunning, do Skeptoid, || foi atrás dos papéis. || Ele diz que ninguém encontrou @{registro!}registro || de um navio com esse nome. ||
+      @{s08!}As @{datas!}datas também mudam. || Tem versão em <1940,|mil novecentos e quarenta,> || em <1947|mil novecentos e quarenta e sete> || e em <1948.|mil novecentos e quarenta e oito.> || E o lugar muda || de Malaca para @{pacifico!}ilhas do Pacífico. ||
+      @{s09!}Uma das versões mais antigas || saiu em jornais da @{italia!}Itália, || em <1940,|mil novecentos e quarenta,> || bem antes do nome || ficar famoso. ||
+      @{s10!}E também não há prova || de que o Silver Star || @{resgate!}fez esse resgate. ||
+      @{s11!}Hoje, a explicação mais aceita || é que o Ourang Medan || nunca @{existiu!}existiu. || Seria uma @{lenda!}lenda de marinheiro || que foi crescendo de jornal em jornal. ||
+      @{s12!}Pra você, || o Ourang Medan foi um navio de verdade || ou uma @{historia!}história bem contada? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

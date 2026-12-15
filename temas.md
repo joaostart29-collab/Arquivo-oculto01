@@ -30,17 +30,20 @@
 | 025 | USS Cyclops (1918), 14/12 12h | hypit/productions/025-uss-cyclops |
 | 026 | Lago Nyos e a nuvem de gas (Camaroes, 1986), 14/12 18h | hypit/productions/026-lago-nyos |
 | 027 | Sinal BLC1 de Proxima Centauri (2019), 14/12 21h | hypit/productions/027-sinal-blc1 |
+| 028 | Navio Ourang Medan (lenda, anos 1940), 15/12 12h | hypit/productions/028-ourang-medan |
+| 029 | Raio globular, a bola de luz, 15/12 18h | hypit/productions/029-raio-globular |
+| 030 | Sete Cidades (Piaui), 15/12 21h | hypit/productions/030-sete-cidades |
 
 ## Ideias na fila
 - Faraos e a maldicao de Tutancamon (1922)
 - Triangulo das Bermudas e o Voo 19 (1945)
 - Luzes de Marfa (Texas)
 - O zumbido de Taos (Novo México)
-- Navio Ourang Medan (1947)
 - Ilha de Poveglia (Veneza)
 - Chuva de peixes em Yoro (Honduras)
 - Cidade submersa de Pavlopetri (Grecia)
-- Raio globular, a bola de luz que entra em casa
-- Cidade de pedra de Sete Cidades (Piaui)
 - Explosao de Halifax (1917)
 - Ponte dos cachorros de Overtoun (Escocia)
+- Pedra de Roseta e a decifracao dos hieroglifos (1799)
+- Peixe-diabo do buraco do Diabo (Nevada)
+- Ilha da Trindade (ES) e o tesouro pirata

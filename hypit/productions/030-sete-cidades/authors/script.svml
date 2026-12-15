@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No norte do @{piaui!}Piauí, || tem pedras gigantes || que parecem @{ruinas!}ruínas || de cidades antigas. ||
+      @{s02!}É o Parque Nacional de Sete @{cidades!}Cidades, || criado em <1961,|mil novecentos e sessenta e um,> || perto de @{piracuruca!}Piracuruca, || a uns <190 km|cento e noventa quilômetros> de Teresina. ||
+      @{s03!}As formações parecem @{muralhas!}muralhas, || torres e arcos. || São sete grupos de pedra, || e foi daí que veio o @{nome!}nome do lugar. ||
+      @{s04!}Em <1928,|mil novecentos e vinte e oito,> || o austríaco Ludwig @{schwennhagen!}Schwennhagen || visitou Sete Cidades || e lançou uma @{ousada!}ideia ousada. ||
+      @{s05!}Pra ele, || ali teria vivido um povo do outro lado do mar, || os @{fenicios!}fenícios, || navegadores do Mediterrâneo, || uns três mil anos atrás. ||
+      @{s06!}A teoria pegou. || As paredes retas das pedras || pareciam @{construidas!}construídas por gente. || E a lenda das cidades perdidas || @{brasil!}correu o Brasil. ||
+      @{s07!}Os geólogos explicam de outro jeito. || As pedras são de @{arenito!}arenito, || do período @{devoniano!}Devoniano, || com centenas de milhões de anos. ||
+      @{s08!}As rachaduras naturais da rocha || guiaram a @{erosao!}erosão. || A chuva e o vento || foram cavando por milhões de anos || e deixaram as paredes retas. ||
+      @{s09!}Mas tem uma parte da história || que é verdade. || Nas pedras há @{pinturas!}pinturas rupestres, || feitas por povos || que viveram ali de verdade. ||
+      @{s10!}Algumas teriam cerca de <6 mil anos.|seis mil anos.> || Há figuras e @{sinais!}sinais || que os arqueólogos || ainda estudam. ||
+      @{s11!}O <Iphan|ifã> tem <26|vinte e seis> @{sitios!}sítios arqueológicos || catalogados dentro do parque. ||
+      @{s12!}Fenícios, ninguém achou. || Mas o povo que pintou as pedras || existiu. || Pra você, Sete Cidades || é obra da natureza ou da @{lenda!}lenda? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
