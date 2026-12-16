@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Numa cidade de @{honduras!}Honduras, || quase todo ano, || depois de uma tempestade forte, || as ruas amanhecem com @{peixes!}peixes vivos. ||
+      @{s02!}A cidade é @{yoro!}Yoro, || no interior do país. || E o fenômeno tem até nome: || Lluvia de @{lluvia!}Peces, || a chuva de peixes. ||
+      @{s03!}Acontece entre @{maio!}maio e junho, || na época das primeiras chuvas grandes. || Quando o temporal passa, || os moradores saem para @{recolher!}recolher os peixes. ||
+      @{s04!}Tem um detalhe estranho. || Yoro fica no interior, || longe do @{mar!}mar. || E os peixes aparecem no chão, || não em rios ou lagoas. ||
+      @{s05!}Os moradores têm a sua explicação. || No século dezenove, || um missionário espanhol, || o padre @{subirana!}Subirana, || andou pela região. ||
+      @{s06!}A história conta que ele viu a @{fome!}fome das famílias pobres || e rezou pedindo comida. || Depois disso, || os peixes teriam começado a @{cair!}cair do céu. ||
+      @{s07!}Desde <1998,|mil novecentos e noventa e oito,> || Yoro faz um @{festival!}festival || com desfile e festa || para celebrar a chuva de peixes. ||
+      @{s08!}E a ciência? || Uma ideia é a da tromba @{tromba!}d'água, || um redemoinho que suga peixes de um rio || e solta tudo longe dali. ||
+      @{s09!}Só que ninguém viu isso acontecer em Yoro. || E uma tromba d'água || costuma largar o que levou || bem mais @{perto!}perto da origem. ||
+      @{s10!}Outra pista vem de relatos || sobre uma equipe de cientistas nos anos <70.|setenta.> || Segundo esses relatos, || os @{cegos!}peixes eram cegos. ||
+      @{s11!}Daí veio a teoria mais aceita. || Eles viveriam em rios @{subterraneos!}subterrâneos. || A chuva forte faz a água subir || e empurra os peixes para fora. ||
+      @{s12!}Ninguém provou de vez || como os peixes chegam às ruas. || Na sua opinião, || é rio escondido, || tromba d'água || ou @{milagre!}milagre do padre? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

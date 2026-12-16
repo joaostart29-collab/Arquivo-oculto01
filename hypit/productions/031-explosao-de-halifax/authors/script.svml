@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1917,|mil novecentos e dezessete,> || uma cidade do @{canada!}Canadá || sentiu a maior explosão feita pelo homem || antes da @{bomba!}bomba atômica. ||
+      @{s02!}Foi em @{halifax!}Halifax, || na manhã de <6 de dezembro.|seis de dezembro.> || No porto, || dois navios iam se cruzar || num canal estreito. ||
+      @{s03!}Um era o francês @{montblanc!}Mont-Blanc. || O outro, || o norueguês @{imo!}Imo. || Houve uma confusão de sinais, || e o Imo @{batida!}acertou o Mont-Blanc. ||
+      @{s04!}O problema era a carga. || Mais de <2 mil toneladas|duas mil toneladas> de @{explosivos!}explosivos, || como TNT e ácido pícrico, || que iam para a @{guerra!}guerra na Europa. ||
+      @{s05!}A batida soltou faíscas, || e o combustível no convés @{fogo!}pegou fogo. || A tripulação sabia o que vinha. || Todos @{abandonaram!}abandonaram o navio || e remaram para a outra margem. ||
+      @{s06!}O Mont-Blanc ficou à @{deriva!}deriva || e encostou num píer da cidade. || Muita gente parou na rua || para @{incendio!}olhar o incêndio. ||
+      @{s07!}Perto dali, || o telegrafista @{coleman!}Vince Coleman || ficou no posto || e mandou um aviso para os @{trens!}trens pararem. ||
+      @{s08!}Às <9h04,|nove e quatro,> || o navio @{explodiu!}explodiu. || A força foi estimada em <2,9 quilotons|dois vírgula nove quilotons> de TNT. || O norte da cidade @{chao!}veio abaixo. ||
+      @{s09!}Cerca de <2 mil pessoas|duas mil pessoas> @{mortes!}morreram, || e milhares ficaram feridas. || Vince Coleman || estava @{mortos!}entre os mortos. ||
+      @{s10!}Um pedaço da âncora do Mont-Blanc || foi parar a uns <3 quilômetros|três quilômetros> @{ancora!}dali. || Ainda está lá, || como monumento. ||
+      @{s11!}A ajuda veio rápido de @{boston!}Boston, || nos Estados Unidos. || E até hoje, || a Nova Escócia manda para Boston || uma @{arvore!}árvore de Natal || como agradecimento. ||
+      @{s12!}Dois navios, || um canal estreito || e uma manobra errada. || Você já @{fim!}tinha ouvido falar da explosão de Halifax? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1928,|mil novecentos e vinte e oito,> || o homem mais famoso dos carros || resolveu erguer uma cidade americana || no meio da @{amazonia!}floresta amazônica. ||
+      @{s02!}Era Henry @{ford!}Ford. || O lugar ficava às margens do rio @{tapajos!}Tapajós, || no Pará. || E a cidade ganhou o @{fordlandia!}nome de Fordlândia. ||
+      @{s03!}O plano era produzir @{borracha!}borracha || para os pneus dos carros dele, || sem depender das plantações da Ásia, || que estavam nas @{britanicos!}mãos dos britânicos. ||
+      @{s04!}Dois @{navios!}navios vieram dos Estados Unidos || carregados de máquinas e material, || e a @{obra!}obra começou. ||
+      @{s05!}Fordlândia ganhou casas no estilo @{casas!}americano, || hospital e escola. || E também regras de @{fabrica!}fábrica, || com horário rígido || e refeitório com comida americana. ||
+      @{s06!}Em <1930,|mil novecentos e trinta,> || os trabalhadores se revoltaram no @{revolta!}refeitório. || Quebraram tudo, || e os gerentes fugiram para a mata || até o exército @{exercito!}chegar. ||
+      @{s07!}Mas o inimigo mais forte era pequeno. || As seringueiras foram plantadas @{juntas!}muito juntas, || coisa que não acontece || na floresta de verdade. ||
+      @{s08!}Isso abriu caminho para um @{fungo!}fungo, || o mal-das-folhas. || Ele pulou de árvore em árvore || e @{plantacao!}arrasou a plantação. ||
+      @{s09!}Em <1934,|mil novecentos e trinta e quatro,> || a Ford levou parte do projeto rio abaixo, || para @{belterra!}Belterra. || Também não deu certo. ||
+      @{s10!}Em <1945,|mil novecentos e quarenta e cinco,> || a empresa entregou tudo ao governo @{brasileiro!}brasileiro || por cerca de <250 mil dólares,|duzentos e cinquenta mil dólares,> || uma fração do que tinha gastado. ||
+      @{s11!}Segundo o historiador Greg @{grandin!}Grandin, || Henry Ford nunca pisou || na cidade que levava o @{nome!}nome dele. ||
+      @{s12!}Hoje, || cerca de <3 mil pessoas|três mil pessoas> vivem lá, || entre casas antigas || e a velha caixa d'água. || Você @{fim!}conhecia a cidade americana perdida na Amazônia? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

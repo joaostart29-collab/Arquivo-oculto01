@@ -33,6 +33,9 @@
 | 028 | Navio Ourang Medan (lenda, anos 1940), 15/12 12h | hypit/productions/028-ourang-medan |
 | 029 | Raio globular, a bola de luz, 15/12 18h | hypit/productions/029-raio-globular |
 | 030 | Sete Cidades (Piaui), 15/12 21h | hypit/productions/030-sete-cidades |
+| 031 | Explosao de Halifax (1917), 16/12 12h | hypit/productions/031-explosao-de-halifax |
+| 032 | Chuva de peixes de Yoro (Honduras), 16/12 18h | hypit/productions/032-chuva-de-peixes |
+| 033 | Fordlandia (Para, 1928), 16/12 21h | hypit/productions/033-fordlandia |
 
 ## Ideias na fila
 - Faraos e a maldicao de Tutancamon (1922)
@@ -40,10 +43,10 @@
 - Luzes de Marfa (Texas)
 - O zumbido de Taos (Novo México)
 - Ilha de Poveglia (Veneza)
-- Chuva de peixes em Yoro (Honduras)
 - Cidade submersa de Pavlopetri (Grecia)
-- Explosao de Halifax (1917)
 - Ponte dos cachorros de Overtoun (Escocia)
 - Pedra de Roseta e a decifracao dos hieroglifos (1799)
 - Peixe-diabo do buraco do Diabo (Nevada)
 - Ilha da Trindade (ES) e o tesouro pirata
+- Vila de Paranapiacaba e a neblina (SP)
+- Cidade de Pripyat depois de Chernobyl (1986)
