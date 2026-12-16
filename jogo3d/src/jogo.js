@@ -1146,6 +1146,13 @@
   $('bMenu').addEventListener('click', abreMenu);
   $('bAcusar').addEventListener('click', abreAcusar);
   addEventListener('visibilitychange', () => { if (document.hidden) salvaJogo(); });
+  // app Android: botão voltar e saída do app
+  window.appVoltar = () => {
+    if (overlayAberto()) { fechaModal(); return true; }
+    if (modo === 'jogo') { abreMenu(); return true; }
+    return false;
+  };
+  window.appPausa = () => { salvaJogo(); if (AC && AC.state === 'running') AC.suspend(); };
 
   window.__G = { camera, get G() { return G; }, A, usar: id => usar(W.inter.find(x => x.id === id)), W, jog, cam, comecar, tp: (x, z) => jog.g.position.set(x, 0, z), get alvo() { return alvo; }, renderer, scene, trocaLuz, trocaCam, abreAcusar, colide, salaDe, aplicaMundo };
   qualidade();

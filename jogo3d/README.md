@@ -10,3 +10,11 @@ mansão de Augusto Lenz, em Petrópolis, e resolve o caso "A Casa dos Relógios"
 
 Controles: no celular, arraste à esquerda para andar e à direita para olhar. No teclado, WASD,
 Shift para correr, E examina, F liga a luz UV, V troca a câmera, Tab abre o dossiê.
+
+## App Android (APK)
+
+- `python3 build.py` também gera `android/app/src/main/assets/index.html`, com o Three.js e as
+  fontes dentro do app (funciona sem internet).
+- `cd android && gradle assembleRelease` gera `app/build/outputs/apk/release/app-release.apk`.
+- A assinatura usa `android/jogo.keystore` + `android/assinatura.properties`, que ficam fora do git.
+  Sem a mesma chave, uma versão nova não instala por cima da antiga.

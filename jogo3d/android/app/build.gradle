@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' }
+// A chave de assinatura fica fora do repositório (que é público): assinatura.properties + jogo.keystore
+def ass = new Properties()
+def assFile = rootProject.file('assinatura.properties')
+if (assFile.exists()) ass.load(new FileInputStream(assFile))
+android {
+    namespace 'br.com.arquivooculto.jogo'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'br.com.arquivooculto.jogo'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    signingConfigs {
+        release {
+            storeFile rootProject.file(ass.getProperty('arquivo', 'jogo.keystore'))
+            storePassword ass.getProperty('senha', '')
+            keyAlias ass.getProperty('alias', 'jogo')
+            keyPassword ass.getProperty('senha', '')
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.release }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
