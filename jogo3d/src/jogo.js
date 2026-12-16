@@ -60,14 +60,14 @@
 
   /* ================= THREE: base ================= */
   const canvas = $('cv');
-  const renderer = new T3.WebGLRenderer({ canvas, antialias: S.qual !== 'baixa', powerPreference: 'high-performance' });
+  const renderer = new T3.WebGLRenderer({ canvas, antialias: S.qual === 'alta', powerPreference: 'high-performance' });
   renderer.outputEncoding = T3.sRGBEncoding;
   const scene = new T3.Scene();
   scene.background = new T3.Color(0x06070a);
   scene.fog = new T3.Fog(0x06070a, 7, 24);
   const camera = new T3.PerspectiveCamera(64, 1, 0.05, 80);
   function qualidade() {
-    const pr = { alta: Math.min(devicePixelRatio, 2), media: Math.min(devicePixelRatio, 1.35), baixa: 0.85 }[S.qual] || 1;
+    const pr = { alta: Math.min(devicePixelRatio, 1.6), media: Math.min(devicePixelRatio, 1), baixa: 0.7 }[S.qual] || 1;
     renderer.setPixelRatio(pr);
     resize();
   }
@@ -117,7 +117,13 @@
   }
   const PAREDES = { hall: papelParede('#2e3b33', '#34443a'), biblioteca: papelParede('#3b2a26', '#45312c'), cozinha: papelParede('#c9c2b2', '#d6cfbf'), escritorio: papelParede('#24303f', '#2b394a'), sala: papelParede('#4a2a2e', '#563036'), deposito: tex(64, 64, g => { g.fillStyle = '#4b4842'; g.fillRect(0, 0, 64, 64); }) };
 
-  const M = (c, o) => new T3.MeshStandardMaterial(Object.assign({ color: c, roughness: 0.85, metalness: 0 }, o || {}));
+  const MCACHE = {};
+  const M = (c, o) => {
+    const k = (o && (o.map || o.emissive)) ? null : c + JSON.stringify(o || {});
+    if (k && MCACHE[k]) return MCACHE[k];
+    const m = new T3.MeshStandardMaterial(Object.assign({ color: c, roughness: 0.85, metalness: 0 }, o || {}));
+    if (k) MCACHE[k] = m; return m;
+  };
   const MAT = {
     madeira: M('#5a3a24'), madeiraClara: M('#8a6040'), escura: M('#2e1d12'), metal: M('#8a8a8a', { metalness: 0.7, roughness: 0.35 }),
     ouro: M('#c9a24a', { metalness: 0.9, roughness: 0.3 }), branco: M('#e8e2d4'), preto: M('#141414'), tecido: M('#6b2a2a'),
@@ -154,8 +160,8 @@
     const t = TX[s.piso].clone(); t.needsUpdate = true; t.repeat.set(w / 2.4, d / 2.4);
     const p = new T3.Mesh(new T3.PlaneGeometry(w, d), M('#ffffff', { map: t, roughness: s.piso === 'azulejo' ? 0.4 : 0.8 }));
     p.rotation.x = -Math.PI / 2; p.position.set((s.x1 + s.x2) / 2, 0, (s.z1 + s.z2) / 2); scene.add(p);
-    const L = new T3.PointLight(0xffd6a0, 0, 11, 1.5); L.position.set((s.x1 + s.x2) / 2, 2.75, (s.z1 + s.z2) / 2); scene.add(L);
-    W.luzesSala.push({ L, base: s.id === 'deposito' ? 0.7 : 1.05 });
+    const L = { position: new T3.Vector3((s.x1 + s.x2) / 2, 2.75, (s.z1 + s.z2) / 2) };
+    W.luzesSala.push({ id: s.id, pos: L.position, base: s.id === 'deposito' ? 0.7 : 1.05 });
     // lustre
     const g = new T3.Group(); g.position.copy(L.position); scene.add(g);
     cil(0.005, 0.005, 0.5, MAT.preto, 0, 0.1, 0, 6, g);
@@ -417,7 +423,6 @@
     col(0, -2.4, 1.2, 0.48);
     const mc = box(1.1, 0.05, 0.6, MAT.madeira, 0, 0.42, -3.6); solido(mc, 0.05); box(0.9, 0.38, 0.45, MAT.escura, 0, 0.2, -3.6);
     for (const dx of [-0.25, 0.05, 0.3]) { cil(0.025, 0.025, 0.18, MAT.branco, dx, 0.54, -3.6, 8); const ch = new T3.Mesh(new T3.ConeGeometry(0.015, 0.04, 6), MAT.fogo); ch.position.set(dx, 0.66, -3.6); scene.add(ch); }
-    W.velaL = new T3.PointLight(0xffa040, 0.7, 4.5, 2); W.velaL.position.set(0, 0.9, -3.6); scene.add(W.velaL);
   }
   { // piano + banco (chave)
     const p = new T3.Group(); p.position.set(2.9, 0, -5.3); scene.add(p);
@@ -510,11 +515,45 @@
     inter('npc_' + s.id, x, z + 0.0, 2.15, 'Conversar com ' + s.nome.split(' ')[0], { r: 1.7, npc: s.id });
   });
 
+  /* ---------- juntar o que não se mexe (menos chamadas de desenho) ---------- */
+  (function juntaEstaticos() {
+    const din = new Set([estPass, armario, portaEsc.piv, jog.g, W.gato, W.chama, ...Object.values(NPC).map(b => b.g), ...W.uv, ...W.lampadas]);
+    scene.updateMatrixWorld(true);
+    const grupos = new Map(), sair = [];
+    const poe = (mat, g, ini, cnt) => { if (!grupos.has(mat)) grupos.set(mat, []); grupos.get(mat).push({ g, ini, cnt }); };
+    scene.traverse(o => {
+      if (!o.isMesh || !o.geometry.attributes.uv) return;
+      for (let a = o; a; a = a.parent) if (din.has(a)) return;
+      const g = (o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone()).applyMatrix4(o.matrixWorld);
+      if (Array.isArray(o.material)) g.groups.forEach(gr => poe(o.material[gr.materialIndex], g, gr.start, gr.count));
+      else poe(o.material, g, 0, g.attributes.position.count);
+      sair.push(o);
+    });
+    for (const [mat, lista] of grupos) {
+      const n = lista.reduce((t, p) => t + p.cnt, 0);
+      const pos = new Float32Array(n * 3), nor = new Float32Array(n * 3), uv = new Float32Array(n * 2); let i = 0;
+      lista.forEach(({ g, ini, cnt }) => {
+        const A = g.attributes;
+        pos.set(A.position.array.subarray(ini * 3, (ini + cnt) * 3), i * 3); nor.set(A.normal.array.subarray(ini * 3, (ini + cnt) * 3), i * 3); uv.set(A.uv.array.subarray(ini * 2, (ini + cnt) * 2), i * 2); i += cnt;
+      });
+      const geo = new T3.BufferGeometry();
+      geo.setAttribute('position', new T3.BufferAttribute(pos, 3)); geo.setAttribute('normal', new T3.BufferAttribute(nor, 3)); geo.setAttribute('uv', new T3.BufferAttribute(uv, 2));
+      geo.computeBoundingSphere();
+      scene.add(new T3.Mesh(geo, mat));
+    }
+    sair.forEach(m => m.parent.remove(m)); // continuam valendo para o raio da câmera
+  })();
+
   /* ---------- luzes globais ---------- */
   const hemi = new T3.HemisphereLight(0x8a9ac0, 0x20160e, 0.1); scene.add(hemi);
   const raio = new T3.DirectionalLight(0xaab8ff, 0); raio.position.set(4, 10, 12); scene.add(raio);
   const lanterna = new T3.SpotLight(0xfff0d0, 2.4, 15, 0.42, 0.55, 1.3); scene.add(lanterna); scene.add(lanterna.target);
   const apoio = new T3.PointLight(0xc8d4ff, 0.55, 5, 1.6); scene.add(apoio);
+  const luzTeto = new T3.PointLight(0xffd6a0, 0, 11, 1.5); scene.add(luzTeto);
+  function luzDoComodo(sid) {
+    const l = W.luzesSala.find(x => x.id === sid) || W.luzesSala.find(x => x.id === 'hall');
+    luzTeto.position.copy(l.pos); luzTeto.intensity = G && tem('flags', 'luz') ? l.base : 0;
+  }
 
   /* ================= ESTADO DO JOGO ================= */
   let G = null;
@@ -528,9 +567,9 @@
   function salvaJogo() { if (!G) return; G.x = jog.g.position.x; G.z = jog.g.position.z; G.yaw = cam.yaw; S.jogo = G; save(); }
   function aplicaMundo() {
     const luz = tem('flags', 'luz');
-    W.luzesSala.forEach(l => l.L.intensity = luz ? l.base : 0);
+    luzDoComodo(salaAtual || 'hall');
     W.lampadas.forEach(m => m.material.emissiveIntensity = luz ? 1.4 : 0);
-    hemi.intensity = luz ? 0.32 : 0.16;
+    hemi.intensity = luz ? 0.42 : 0.16;
     if (tem('flags', 'portaEsc')) { portaEsc.piv.rotation.y = -Math.PI / 2 * 0.92; portaEsc.c.on = false; }
     if (tem('flags', 'passagem')) { estPass.position.x = -5.25; colPass.x = -5.25; }
     if (tem('flags', 'armario')) { armario.position.x = -8.5; armario.rotation.y = 0; colArm.x = -8.5; }
@@ -603,13 +642,18 @@
       }
     }
   }
+  let fpsT = 0, fpsN = 0, autoQ = false;
   function loop(now) {
     requestAnimationFrame(loop);
     const dt = Math.min(0.05, (now - tPrev) / 1000); tPrev = now; tempo += dt;
     if (modo === 'jogo') passoJogo(dt); else passoTitulo(dt);
+    // celular fraco: baixa a qualidade sozinho uma vez
+    if (modo === 'jogo' && !overlayAberto() && !autoQ && S.qual !== 'baixa') {
+      fpsT += dt; fpsN++;
+      if (fpsT > 4) { if (fpsN / fpsT < 24) { autoQ = true; S.qual = S.qual === 'alta' ? 'media' : 'baixa'; save(); qualidade(); toast('Qualidade ajustada para o seu celular.'); } fpsT = 0; fpsN = 0; }
+    } else { fpsT = 0; fpsN = 0; }
     // ambiente
     if (W.chama) { const f = 1 + Math.sin(tempo * 13) * 0.08 + Math.sin(tempo * 7.3) * 0.06; W.chama.scale.set(f, 1 + Math.sin(tempo * 9) * 0.12, f); fogoL.intensity = 1.0 + Math.sin(tempo * 11) * 0.15 + Math.random() * 0.08; }
-    if (W.velaL) W.velaL.intensity = 0.6 + Math.random() * 0.12;
     proxRaio -= dt;
     if (proxRaio <= 0) { raioT = 0.5; proxRaio = 9 + Math.random() * 14; if (modo === 'jogo' || modo === 'titulo') SFX.trovao(); }
     if (raioT > 0) {
@@ -680,7 +724,7 @@
     W.uv.forEach(m => { m.visible = luzUV; });
     // sala atual
     const sa = salaDe(p.x, p.z);
-    if (sa !== salaAtual) { salaAtual = sa; $('salaNome').textContent = NOME_SALA[sa]; }
+    if (sa !== salaAtual) { salaAtual = sa; $('salaNome').textContent = NOME_SALA[sa]; luzDoComodo(sa === 'passagem' ? 'biblioteca' : sa); }
     // interativo mais próximo
     let melhor = null, md = 9;
     for (const it of W.inter) {
@@ -1103,7 +1147,7 @@
   $('bAcusar').addEventListener('click', abreAcusar);
   addEventListener('visibilitychange', () => { if (document.hidden) salvaJogo(); });
 
-  window.__G = { camera, get G() { return G; }, A, usar: id => usar(W.inter.find(x => x.id === id)), W, jog, cam, comecar, tp: (x, z) => jog.g.position.set(x, 0, z), get alvo() { return alvo; }, trocaLuz, trocaCam, abreAcusar, colide, salaDe, aplicaMundo };
+  window.__G = { camera, get G() { return G; }, A, usar: id => usar(W.inter.find(x => x.id === id)), W, jog, cam, comecar, tp: (x, z) => jog.g.position.set(x, 0, z), get alvo() { return alvo; }, renderer, scene, trocaLuz, trocaCam, abreAcusar, colide, salaDe, aplicaMundo };
   qualidade();
   $('carregando').remove();
   telaTitulo();
