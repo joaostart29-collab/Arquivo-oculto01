@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <5 de dezembro de 1945,|cinco de dezembro de mil novecentos e quarenta e cinco,> || cinco aviões da Marinha americana || saíram para um @{treino!}voo de treino || e @{nunca!}nunca mais voltaram. ||
+      @{s02!}Eram bombardeiros @{avenger!}Avenger, || o Voo @{voo19!}19. || Decolaram de Fort Lauderdale, || na @{florida!}Flórida, || às <14h10.|duas e dez da tarde.> ||
+      @{s03!}Quem liderava era o tenente Charles @{taylor!}Taylor, || um piloto experiente, || veterano da guerra no @{pacifico!}Pacífico. ||
+      @{s04!}No meio do voo, || Taylor avisou pelo rádio || que a @{bussola!}bússola estava com problema. || Ele achou que estava sobre as @{keys!}ilhas da ponta da Flórida. ||
+      @{s05!}A Marinha concluiu depois || que eram @{bahamas!}outras ilhas. || Tentando voltar para a costa, || o grupo pode ter voado @{mar!}mar adentro. ||
+      @{s06!}O instrutor Robert @{cox!}Cox || ouvia as mensagens || e tentou orientar o grupo. || Mas o @{combustivel!}combustível ia acabando, || e a noite chegou. ||
+      @{s07!}As vozes no rádio || foram ficando mais fracas, || até que ninguém @{silencio!}respondia mais. ||
+      @{s08!}Um hidroavião @{mariner!}Mariner || decolou para procurar os aviões, || com <13 homens|treze homens> a bordo. || Ele também @{sumiu!}desapareceu. ||
+      @{s09!}A Marinha considera provável || que ele tenha pegado @{fogo!}fogo no ar. || Do Mariner, || ninguém voltou. ||
+      @{s10!}Ao todo, || <27 homens|vinte e sete homens> sumiram naquele dia. || Nenhum @{destroco!}destroço do Voo 19 || foi encontrado. ||
+      @{s11!}O primeiro relatório falava em @{erro!}erro do líder. || Depois, || a Marinha mudou o texto || para @{desconhecida!}causa desconhecida. ||
+      @{s12!}Esse caso ajudou a criar a lenda || do @{triangulo!}Triângulo das Bermudas. || Para você, || foi @{fim!}erro de navegação ou tem mais coisa aí? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

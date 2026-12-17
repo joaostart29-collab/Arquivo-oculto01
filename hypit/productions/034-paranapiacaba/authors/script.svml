@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}A uns <50 km|cinquenta quilômetros> de São Paulo || existe uma vila que parece a @{inglaterra!}Inglaterra || e passa boa parte do tempo || @{neblina!}coberta de neblina. ||
+      @{s02!}O nome é @{paranapiacaba!}Paranapiacaba. || Ela fica no alto da Serra do @{serra!}Mar, || dentro de Santo André. ||
+      @{s03!}Quem construiu a vila || foi uma empresa @{inglesa!}inglesa, || a São Paulo @{railway!}Railway, || para abrigar os trabalhadores da ferrovia. ||
+      @{s04!}A linha ligava Jundiaí ao porto de @{santos!}Santos. || Abriu em <1867|mil oitocentos e sessenta e sete> || e levava o @{cafe!}café do interior até os navios. ||
+      @{s05!}Só que no meio do caminho || estava a @{ingreme!}serra, || uma subida íngreme demais || para os trens da época. ||
+      @{s06!}A saída foram os @{cabos!}cabos de aço. || Os vagões subiam puxados, || trecho por trecho, || num @{funicular!}sistema chamado funicular. ||
+      @{s07!}Em <1901|mil novecentos e um> veio uma segunda linha, || a Serra @{nova!}Nova, || com máquinas @{locobreque!}inglesas || apelidadas de locobreques. ||
+      @{s08!}Lá em cima, || os ingleses montaram casas de @{madeira!}madeira, || ruas retas || e uma torre de @{relogio!}relógio || que muita gente compara ao Big Ben. ||
+      @{s09!}E tem a neblina. || Ela aparece com @{frequencia!}tanta frequência || que virou a marca da vila. || Em muitos dias, || a vila @{branco!}amanhece toda branca. ||
+      @{s10!}Em <1981|mil novecentos e oitenta e um> um @{incendio!}incêndio || destruiu parte da estação. || E o funicular velho deu lugar || a um trem de @{cremalheira!}cremalheira. ||
+      @{s11!}A vila foi tombada pelo @{condephaat!}Condephaat || em <1987|mil novecentos e oitenta e sete> || e pelo @{iphan!}Iphan || em <2002.|dois mil e dois.> ||
+      @{s12!}As casas de madeira continuam lá, || e o relógio voltou a funcionar em <2018.|dois mil e dezoito.> || Você @{fim!}subiria a serra para ver essa vila na neblina? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

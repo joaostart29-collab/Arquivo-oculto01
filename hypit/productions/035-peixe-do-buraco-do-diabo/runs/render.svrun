@@ -1,0 +1,7 @@
+<?svml using="@hypit/markup/run@1"?>
+<svrun version="1">
+  <author source="../authors/main.svml"/>
+  <target output="final.video"/>
+  <build-record id="alinhamento" build="bld_20261217T125336343Z_E97768D0CB" output="voz.alignment"/>
+  <satisfy output="voz.alignment" candidate="alinhamento"/>
+</svrun>

@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Existe um peixe || que só vive em @{buraco!}um lugar do planeta: || um buraco cheio de água || no meio do @{deserto!}deserto. ||
+      @{s02!}O lugar se chama Devils @{hole!}Hole, || o Buraco do Diabo. || Fica em @{nevada!}Nevada, || no Parque Nacional do Vale da Morte. ||
+      @{s03!}O peixe tem em média <2,3 cm.|dois vírgula três centímetros.> || O nome @{diabo!}científico || é <Cyprinodon diabolis.|Ciprinódon diabólis.> ||
+      @{s04!}A água fica sempre @{quente!}quente, || entre <33 e 34 graus.|trinta e três e trinta e quatro graus.> || A maioria dos peixes || @{morreria!}não aguentaria nem um dia ali. ||
+      @{s05!}Ele come e se reproduz || numa @{plataforma!}plataforma rasa de rocha, || de uns <20 m².|vinte metros quadrados.> || Embaixo dela, || o buraco desce até um @{fundo!}fundo desconhecido. ||
+      @{s06!}No fim dos anos <1960,|mil novecentos e sessenta,> || os poços de irrigação de uma @{fazenda!}fazenda vizinha || começaram a baixar || o @{nivel!}nível da água. ||
+      @{s07!}Se a água descesse abaixo da pedra, || o peixe não teria onde se @{reproduzir!}reproduzir. || O caso foi parar na @{justica!}Justiça. ||
+      @{s08!}Em <1976,|mil novecentos e setenta e seis,> || a @{suprema!}Suprema Corte dos Estados Unidos decidiu || que o governo tinha direito à água || para @{manter!}manter o nível do buraco. ||
+      @{s09!}Terremotos a milhares de quilômetros || fazem a água do buraco @{ondas!}balançar, || com ondas de quase <2 metros.|dois metros.> ||
+      @{s10!}Em <2013,|dois mil e treze,> || a contagem chegou ao menor número já @{recorde!}registrado: || só <35 peixes.|trinta e cinco peixes.> ||
+      @{s11!}Em <2025,|dois mil e vinte e cinco,> || depois de terremotos, || a população @{despencou!}despencou de novo. || Os cientistas soltaram ali || peixes criados em @{cativeiro!}cativeiro. ||
+      @{s12!}Em outubro de <2026,|dois mil e vinte e seis,> || a contagem chegou a <137 peixes.|cento e trinta e sete peixes.> || Você @{fim!}acha que esse peixe vai escapar da extinção? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

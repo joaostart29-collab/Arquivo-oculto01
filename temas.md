@@ -36,17 +36,20 @@
 | 031 | Explosao de Halifax (1917), 16/12 12h | hypit/productions/031-explosao-de-halifax |
 | 032 | Chuva de peixes de Yoro (Honduras), 16/12 18h | hypit/productions/032-chuva-de-peixes |
 | 033 | Fordlandia (Para, 1928), 16/12 21h | hypit/productions/033-fordlandia |
+| 034 | Vila de Paranapiacaba e a neblina (SP), 17/12 12h | hypit/productions/034-paranapiacaba |
+| 035 | Peixe do Buraco do Diabo (Nevada), 17/12 18h | hypit/productions/035-peixe-do-buraco-do-diabo |
+| 036 | Voo 19 e o Triangulo das Bermudas (1945), 17/12 21h | hypit/productions/036-voo-19 |
 
 ## Ideias na fila
 - Faraos e a maldicao de Tutancamon (1922)
-- Triangulo das Bermudas e o Voo 19 (1945)
 - Luzes de Marfa (Texas)
 - O zumbido de Taos (Novo México)
 - Ilha de Poveglia (Veneza)
 - Cidade submersa de Pavlopetri (Grecia)
 - Ponte dos cachorros de Overtoun (Escocia)
 - Pedra de Roseta e a decifracao dos hieroglifos (1799)
-- Peixe-diabo do buraco do Diabo (Nevada)
 - Ilha da Trindade (ES) e o tesouro pirata
-- Vila de Paranapiacaba e a neblina (SP)
 - Cidade de Pripyat depois de Chernobyl (1986)
+- Faroleiros sumidos das Ilhas Flannan (Escocia, 1900)
+- A baleia de 52 hertz (Pacifico Norte)
+- Pororoca, a onda que sobe o rio (Amapa e Para)
