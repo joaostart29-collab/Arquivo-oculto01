@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em alguns rios da Amazônia, || duas vezes por dia, || a água @{contra!}corre ao contrário || e vira uma @{onda!}onda que sobe o rio. ||
+      @{s02!}O nome é @{pororoca!}pororoca. || Vem do tupi || e quer dizer algo como @{estrondo!}grande estrondo, || por causa do barulho. ||
+      @{s03!}Ela nasce quando a @{mare!}maré do oceano || entra pela foz || e vence, por um tempo, || a @{correnteza!}correnteza do rio. ||
+      @{s04!}Na lua @{lua!}cheia e na lua nova || as marés ficam mais fortes. || Entre @{marco!}março e abril, || a onda costuma ser maior. ||
+      @{s05!}Há relatos de ondas de até <4 metros.|quatro metros.> || E ela pode avançar @{km!}mais de <30 km|trinta quilômetros> || rio acima. ||
+      @{s06!}Os @{surfistas!}surfistas descobriram essa onda. || No rio @{araguari!}Araguari, no Amapá, || o paranaense Serginho Laus || surfou <10,1 km|dez vírgula um quilômetros> em <2005.|dois mil e cinco.> ||
+      @{s07!}A marca entrou para o @{guinness!}Guinness Book. || Depois, || ele mesmo bateu o próprio recorde, || com quase <12 km|doze quilômetros> na @{mesma!}mesma onda. ||
+      @{s08!}Só que o Araguari mudou. || Por anos, || @{bufalos!}búfalos criados soltos || abriram canais nas margens || e foram @{drenando!}drenando o rio. ||
+      @{s09!}Rio acima, || três @{hidreletricas!}hidrelétricas || diminuíram a força da água. || A foz foi ficando @{assoreada!}assoreada, || cheia de sedimento. ||
+      @{s10!}Por volta de <2015,|dois mil e quinze,> || a pororoca do Araguari @{sumiu!}sumiu. || O rio deixou de chegar ao @{oceano!}oceano || e virou afluente do Amazonas. ||
+      @{s11!}A onda ainda aparece em outros rios. || Em São Domingos do @{capim!}Capim, no Pará, || tem campeonato de @{surfe!}surfe na pororoca || há mais de <25 anos.|vinte e cinco anos.> ||
+      @{s12!}Em <2019,|dois mil e dezenove,> || esse surfe virou @{patrimonio!}patrimônio imaterial do Pará. || Você @{fim!}teria coragem de surfar uma onda de rio? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

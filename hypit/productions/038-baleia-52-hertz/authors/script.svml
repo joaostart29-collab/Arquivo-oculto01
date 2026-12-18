@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Desde <1989,|mil novecentos e oitenta e nove,> || cientistas escutam no Pacífico || uma @{baleia!}baleia que canta || num tom que @{nenhuma!}nenhuma outra usa. ||
+      @{s02!}O som foi captado pelos @{hidrofones!}hidrofones da Marinha americana, || microfones debaixo d'água || feitos para @{submarinos!}caçar submarinos. ||
+      @{s03!}Depois da Guerra Fria, || a Marinha liberou parte das gravações || para a @{ciencia!}ciência. || E o biólogo William @{watkins!}Watkins || pegou o caso. ||
+      @{s04!}Baleias-azuis e baleias-fin || cantam por volta de <15 a 25 hertz.|quinze a vinte e cinco hertz.> || Essa @{hertz!}cantava em <52.|cinquenta e dois.> ||
+      @{s05!}O canto tem o @{padrao!}padrão de uma baleia, || grave e repetido. || Mas o tom é @{alto!}alto demais || para qualquer espécie conhecida. ||
+      @{s06!}A equipe de Watkins, || em @{woods!}Woods Hole, || seguiu o som || por mais de @{doze!}doze anos. ||
+      @{s07!}Ela aparecia todo ano || entre @{agosto!}agosto e dezembro, || e saía do alcance || entre @{janeiro!}janeiro e fevereiro. ||
+      @{s08!}O estudo saiu em <2004.|dois mil e quatro.> || Os jornais deram a ela um apelido: || a @{solitaria!}baleia mais solitária do mundo. ||
+      @{s09!}A ideia era que nenhuma outra baleia || @{entende!}entendesse o canto dela. || Mas ninguém sabe se isso é @{verdade!}verdade. ||
+      @{s10!}Até hoje, || ninguém @{viu!}viu essa baleia. || A espécie é @{desconhecida!}desconhecida. || Uma teoria fala num @{hibrido!}híbrido de duas espécies. ||
+      @{s11!}Em <2010,|dois mil e dez,> || sensores na @{california!}Califórnia || captaram o mesmo tom || em pontos @{distantes!}distantes entre si. || Pode haver mais de uma. ||
+      @{s12!}Pode ser uma baleia sozinha, || ou um @{grupo!}pequeno grupo que ninguém encontrou. || Você @{fim!}acha que ela está mesmo sozinha? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

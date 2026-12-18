@@ -39,6 +39,9 @@
 | 034 | Vila de Paranapiacaba e a neblina (SP), 17/12 12h | hypit/productions/034-paranapiacaba |
 | 035 | Peixe do Buraco do Diabo (Nevada), 17/12 18h | hypit/productions/035-peixe-do-buraco-do-diabo |
 | 036 | Voo 19 e o Triangulo das Bermudas (1945), 17/12 21h | hypit/productions/036-voo-19 |
+| 037 | Pororoca, a onda que sobe o rio (Amapa e Para), 18/12 12h | hypit/productions/037-pororoca |
+| 038 | A baleia de 52 hertz (Pacifico Norte), 18/12 18h | hypit/productions/038-baleia-52-hertz |
+| 039 | Faroleiros sumidos das Ilhas Flannan (Escocia, 1900), 18/12 21h | hypit/productions/039-ilhas-flannan |
 
 ## Ideias na fila
 - Faraos e a maldicao de Tutancamon (1922)
@@ -50,6 +53,5 @@
 - Pedra de Roseta e a decifracao dos hieroglifos (1799)
 - Ilha da Trindade (ES) e o tesouro pirata
 - Cidade de Pripyat depois de Chernobyl (1986)
-- Faroleiros sumidos das Ilhas Flannan (Escocia, 1900)
-- A baleia de 52 hertz (Pacifico Norte)
-- Pororoca, a onda que sobe o rio (Amapa e Para)
+- Caverna dos Cristais de Naica (Mexico)
+- Relampago do Catatumbo (Venezuela)

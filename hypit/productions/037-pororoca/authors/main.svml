@@ -1,0 +1,246 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import as="media" from="@hypit/media@1"/>
+  <import as="copy" source="./script.svml"/>
+  <import as="mediaop" from="@hypit/media-operations@1"/>
+  <import as="whisperx" from="@hypit/whisperx@1"/>
+  <import as="semantic" from="@hypit/narrative-temporal@1"/>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="spatial" from="@hypit/spatial@1"/>
+  <import as="fontsource" from="@hypit/fontsource@1"/>
+  <import as="audio" from="@hypit/audio-track@1"/>
+  <import as="narrative-caption" from="@hypit/narrative-caption@1"/>
+  <import as="caption-fine" from="@hypit/caption-fine@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="html" from="@hypit/html-video@1"/>
+  <import as="dossie" from="@arquivo/dossie@1"/>
+  <import as="look" source="../../../recipes/look.svs"/>
+
+  <!-- Gerado por hypit/tools/montar.py: edite o roteiro, o caso ou sons.json e rode de novo. -->
+  <time:Clock id="clock" frame-rate="30"/>
+  <spatial:Canvas id="canvas" width="1080" height="1920"/>
+  <fontsource:Face id="display-font" package="@fontsource-variable/oswald" weight="700" style="normal"/>
+  <fontsource:Face id="mono-font" package="@fontsource/special-elite" weight="400" style="normal"/>
+  <fontsource:Face id="serif-font" package="@fontsource-variable/eb-garamond" weight="500" style="italic"/>
+
+  <media:Audio id="voz-src" src="../assets/narracao.wav"/>
+  <mediaop:Normalize id="voz-media" source={voz-src} clock={clock} video="none" audio="default" span-authority="audio"/>
+  <whisperx:Alignment id="voz" narrative={copy.story} segment={copy.story.segment.narracao}
+    media={voz-media.media} domain={voz-media.domain} language="pt"/>
+
+  <time:Timeline id="program" clock={clock} end="fala.end+1.5s">
+    <time:Window id="fala" from="start" for={voz-media.extent}/>
+  </time:Timeline>
+  <semantic:Projection id="story-time" narrative={copy.story} timeline={program.timeline}>
+    <semantic:Map alignment={voz.alignment} domain={voz-media.domain} window={program.fala}/>
+  </semantic:Projection>
+  <semantic:Instant id="b-s01" projection={story-time} at={copy.story.moment.s01}/>
+  <semantic:Instant id="b-contra" projection={story-time} at={copy.story.moment.contra}/>
+  <semantic:Instant id="b-onda" projection={story-time} at={copy.story.moment.onda}/>
+  <semantic:Instant id="b-s02" projection={story-time} at={copy.story.moment.s02}/>
+  <semantic:Instant id="b-pororoca" projection={story-time} at={copy.story.moment.pororoca}/>
+  <semantic:Instant id="b-estrondo" projection={story-time} at={copy.story.moment.estrondo}/>
+  <semantic:Instant id="b-s03" projection={story-time} at={copy.story.moment.s03}/>
+  <semantic:Instant id="b-mare" projection={story-time} at={copy.story.moment.mare}/>
+  <semantic:Instant id="b-correnteza" projection={story-time} at={copy.story.moment.correnteza}/>
+  <semantic:Instant id="b-s04" projection={story-time} at={copy.story.moment.s04}/>
+  <semantic:Instant id="b-lua" projection={story-time} at={copy.story.moment.lua}/>
+  <semantic:Instant id="b-marco" projection={story-time} at={copy.story.moment.marco}/>
+  <semantic:Instant id="b-s05" projection={story-time} at={copy.story.moment.s05}/>
+  <semantic:Instant id="b-km" projection={story-time} at={copy.story.moment.km}/>
+  <semantic:Instant id="b-s06" projection={story-time} at={copy.story.moment.s06}/>
+  <semantic:Instant id="b-surfistas" projection={story-time} at={copy.story.moment.surfistas}/>
+  <semantic:Instant id="b-araguari" projection={story-time} at={copy.story.moment.araguari}/>
+  <semantic:Instant id="b-s07" projection={story-time} at={copy.story.moment.s07}/>
+  <semantic:Instant id="b-guinness" projection={story-time} at={copy.story.moment.guinness}/>
+  <semantic:Instant id="b-mesma" projection={story-time} at={copy.story.moment.mesma}/>
+  <semantic:Instant id="b-s08" projection={story-time} at={copy.story.moment.s08}/>
+  <semantic:Instant id="b-bufalos" projection={story-time} at={copy.story.moment.bufalos}/>
+  <semantic:Instant id="b-drenando" projection={story-time} at={copy.story.moment.drenando}/>
+  <semantic:Instant id="b-s09" projection={story-time} at={copy.story.moment.s09}/>
+  <semantic:Instant id="b-hidreletricas" projection={story-time} at={copy.story.moment.hidreletricas}/>
+  <semantic:Instant id="b-assoreada" projection={story-time} at={copy.story.moment.assoreada}/>
+  <semantic:Instant id="b-s10" projection={story-time} at={copy.story.moment.s10}/>
+  <semantic:Instant id="b-sumiu" projection={story-time} at={copy.story.moment.sumiu}/>
+  <semantic:Instant id="b-oceano" projection={story-time} at={copy.story.moment.oceano}/>
+  <semantic:Instant id="b-s11" projection={story-time} at={copy.story.moment.s11}/>
+  <semantic:Instant id="b-capim" projection={story-time} at={copy.story.moment.capim}/>
+  <semantic:Instant id="b-surfe" projection={story-time} at={copy.story.moment.surfe}/>
+  <semantic:Instant id="b-s12" projection={story-time} at={copy.story.moment.s12}/>
+  <semantic:Instant id="b-patrimonio" projection={story-time} at={copy.story.moment.patrimonio}/>
+  <semantic:Instant id="b-fim" projection={story-time} at={copy.story.moment.fim}/>
+
+  <dossie:Dossie id="dossie" timeline={program.timeline} within={canvas.bounds} during={program.window}
+    font={display-font} mono={mono-font} serif={serif-font} caso="037">
+    <dossie:Beat name="s01" at={b-s01}/>
+    <dossie:Beat name="contra" at={b-contra}/>
+    <dossie:Beat name="onda" at={b-onda}/>
+    <dossie:Beat name="s02" at={b-s02}/>
+    <dossie:Beat name="pororoca" at={b-pororoca}/>
+    <dossie:Beat name="estrondo" at={b-estrondo}/>
+    <dossie:Beat name="s03" at={b-s03}/>
+    <dossie:Beat name="mare" at={b-mare}/>
+    <dossie:Beat name="correnteza" at={b-correnteza}/>
+    <dossie:Beat name="s04" at={b-s04}/>
+    <dossie:Beat name="lua" at={b-lua}/>
+    <dossie:Beat name="marco" at={b-marco}/>
+    <dossie:Beat name="s05" at={b-s05}/>
+    <dossie:Beat name="km" at={b-km}/>
+    <dossie:Beat name="s06" at={b-s06}/>
+    <dossie:Beat name="surfistas" at={b-surfistas}/>
+    <dossie:Beat name="araguari" at={b-araguari}/>
+    <dossie:Beat name="s07" at={b-s07}/>
+    <dossie:Beat name="guinness" at={b-guinness}/>
+    <dossie:Beat name="mesma" at={b-mesma}/>
+    <dossie:Beat name="s08" at={b-s08}/>
+    <dossie:Beat name="bufalos" at={b-bufalos}/>
+    <dossie:Beat name="drenando" at={b-drenando}/>
+    <dossie:Beat name="s09" at={b-s09}/>
+    <dossie:Beat name="hidreletricas" at={b-hidreletricas}/>
+    <dossie:Beat name="assoreada" at={b-assoreada}/>
+    <dossie:Beat name="s10" at={b-s10}/>
+    <dossie:Beat name="sumiu" at={b-sumiu}/>
+    <dossie:Beat name="oceano" at={b-oceano}/>
+    <dossie:Beat name="s11" at={b-s11}/>
+    <dossie:Beat name="capim" at={b-capim}/>
+    <dossie:Beat name="surfe" at={b-surfe}/>
+    <dossie:Beat name="s12" at={b-s12}/>
+    <dossie:Beat name="patrimonio" at={b-patrimonio}/>
+    <dossie:Beat name="fim" at={b-fim}/>
+  </dossie:Dossie>
+
+  <narrative-caption:Timing id="caption-timing" document={copy.story.caption}
+    binding={copy.story.caption-binding} projection={story-time}/>
+  <caption-fine:Style id="caption-main" recipe={look.caption.main} font={display-font}/>
+  <caption-fine:Caption id="captions" document={copy.story.caption} timing={caption-timing}
+    timeline={program.timeline} within={canvas.bounds}>
+    <caption-fine:Use style={caption-main}/>
+  </caption-fine:Caption>
+
+  <media:Audio id="boom-src" src="../../../packages/dossie/sons/boom.wav"/>
+  <mediaop:Normalize id="boom-media" source={boom-src} clock={clock} video="none" audio="default" span-authority="audio"/>
+  <media:Audio id="chime-src" src="../../../packages/dossie/sons/chime.wav"/>
+  <mediaop:Normalize id="chime-media" source={chime-src} clock={clock} video="none" audio="default" span-authority="audio"/>
+  <media:Audio id="drone-src" src="../../../packages/dossie/sons/drone.wav"/>
+  <mediaop:Normalize id="drone-media" source={drone-src} clock={clock} video="none" audio="default" span-authority="audio"/>
+  <media:Audio id="riser-src" src="../../../packages/dossie/sons/riser.wav"/>
+  <mediaop:Normalize id="riser-media" source={riser-src} clock={clock} video="none" audio="default" span-authority="audio"/>
+  <media:Audio id="stamp-src" src="../../../packages/dossie/sons/stamp.wav"/>
+  <mediaop:Normalize id="stamp-media" source={stamp-src} clock={clock} video="none" audio="default" span-authority="audio"/>
+  <media:Audio id="typing-short-src" src="../../../packages/dossie/sons/typing-short.wav"/>
+  <mediaop:Normalize id="typing-short-media" source={typing-short-src} clock={clock} video="none" audio="default" span-authority="audio"/>
+  <media:Audio id="whoosh-src" src="../../../packages/dossie/sons/whoosh.wav"/>
+  <mediaop:Normalize id="whoosh-media" source={whoosh-src} clock={clock} video="none" audio="default" span-authority="audio"/>
+  <time:Window id="w-open-boom" timeline={program.timeline} from={b-s01} for="60f"/>
+  <time:Instant id="i-cut-s02" timeline={program.timeline} at={b-s02} offset="-5f"/>
+  <time:Window id="w-cut-s02" timeline={program.timeline} from={i-cut-s02} for="16f"/>
+  <time:Instant id="i-cut-s03" timeline={program.timeline} at={b-s03} offset="-5f"/>
+  <time:Window id="w-cut-s03" timeline={program.timeline} from={i-cut-s03} for="16f"/>
+  <time:Instant id="i-cut-s04" timeline={program.timeline} at={b-s04} offset="-5f"/>
+  <time:Window id="w-cut-s04" timeline={program.timeline} from={i-cut-s04} for="16f"/>
+  <time:Instant id="i-cut-s05" timeline={program.timeline} at={b-s05} offset="-5f"/>
+  <time:Window id="w-cut-s05" timeline={program.timeline} from={i-cut-s05} for="16f"/>
+  <time:Instant id="i-cut-s06" timeline={program.timeline} at={b-s06} offset="-5f"/>
+  <time:Window id="w-cut-s06" timeline={program.timeline} from={i-cut-s06} for="16f"/>
+  <time:Instant id="i-cut-s07" timeline={program.timeline} at={b-s07} offset="-5f"/>
+  <time:Window id="w-cut-s07" timeline={program.timeline} from={i-cut-s07} for="16f"/>
+  <time:Instant id="i-cut-s08" timeline={program.timeline} at={b-s08} offset="-5f"/>
+  <time:Window id="w-cut-s08" timeline={program.timeline} from={i-cut-s08} for="16f"/>
+  <time:Instant id="i-cut-s09" timeline={program.timeline} at={b-s09} offset="-5f"/>
+  <time:Window id="w-cut-s09" timeline={program.timeline} from={i-cut-s09} for="16f"/>
+  <time:Instant id="i-cut-s10" timeline={program.timeline} at={b-s10} offset="-5f"/>
+  <time:Window id="w-cut-s10" timeline={program.timeline} from={i-cut-s10} for="16f"/>
+  <time:Instant id="i-cut-s11" timeline={program.timeline} at={b-s11} offset="-5f"/>
+  <time:Window id="w-cut-s11" timeline={program.timeline} from={i-cut-s11} for="16f"/>
+  <time:Instant id="i-cut-s12" timeline={program.timeline} at={b-s12} offset="-5f"/>
+  <time:Window id="w-cut-s12" timeline={program.timeline} from={i-cut-s12} for="16f"/>
+  <time:Instant id="i-type-pororoca-6" timeline={program.timeline} at={b-pororoca} offset="+6f"/>
+  <time:Window id="w-type-pororoca-6" timeline={program.timeline} from={i-type-pororoca-6} for="10f"/>
+  <time:Instant id="i-type-s02-40" timeline={program.timeline} at={b-s02} offset="+40f"/>
+  <time:Window id="w-type-s02-40" timeline={program.timeline} from={i-type-s02-40} for="6f"/>
+  <time:Window id="w-type-estrondo-0" timeline={program.timeline} from={b-estrondo} for="10f"/>
+  <time:Instant id="i-type-s03-60" timeline={program.timeline} at={b-s03} offset="+60f"/>
+  <time:Window id="w-type-s03-60" timeline={program.timeline} from={i-type-s03-60} for="8f"/>
+  <time:Window id="w-stamp-marco-0" timeline={program.timeline} from={b-marco} for="14f"/>
+  <time:Instant id="i-type-s05-20" timeline={program.timeline} at={b-s05} offset="+20f"/>
+  <time:Window id="w-type-s05-20" timeline={program.timeline} from={i-type-s05-20} for="8f"/>
+  <time:Window id="w-type-km-0" timeline={program.timeline} from={b-km} for="10f"/>
+  <time:Instant id="i-type-s06-150" timeline={program.timeline} at={b-s06} offset="+150f"/>
+  <time:Window id="w-type-s06-150" timeline={program.timeline} from={i-type-s06-150} for="8f"/>
+  <time:Window id="w-stamp-guinness-0" timeline={program.timeline} from={b-guinness} for="14f"/>
+  <time:Window id="w-type-mesma-0" timeline={program.timeline} from={b-mesma} for="8f"/>
+  <time:Window id="w-stamp-drenando-0" timeline={program.timeline} from={b-drenando} for="14f"/>
+  <time:Window id="w-type-hidreletricas-0" timeline={program.timeline} from={b-hidreletricas} for="8f"/>
+  <time:Window id="w-stamp-assoreada-0" timeline={program.timeline} from={b-assoreada} for="14f"/>
+  <time:Instant id="i-type-s10-10" timeline={program.timeline} at={b-s10} offset="+10f"/>
+  <time:Window id="w-type-s10-10" timeline={program.timeline} from={i-type-s10-10} for="8f"/>
+  <time:Instant id="i-stamp-sumiu-10" timeline={program.timeline} at={b-sumiu} offset="+10f"/>
+  <time:Window id="w-stamp-sumiu-10" timeline={program.timeline} from={i-stamp-sumiu-10} for="14f"/>
+  <time:Instant id="i-type-capim-6" timeline={program.timeline} at={b-capim} offset="+6f"/>
+  <time:Window id="w-type-capim-6" timeline={program.timeline} from={i-type-capim-6} for="10f"/>
+  <time:Instant id="i-type-capim-20" timeline={program.timeline} at={b-capim} offset="+20f"/>
+  <time:Window id="w-type-capim-20" timeline={program.timeline} from={i-type-capim-20} for="4f"/>
+  <time:Window id="w-type-surfe-0" timeline={program.timeline} from={b-surfe} for="10f"/>
+  <time:Window id="w-clue-pororoca" timeline={program.timeline} from={b-pororoca} for="42f"/>
+  <time:Window id="w-clue-mare" timeline={program.timeline} from={b-mare} for="42f"/>
+  <time:Window id="w-clue-araguari" timeline={program.timeline} from={b-araguari} for="42f"/>
+  <time:Window id="w-clue-bufalos" timeline={program.timeline} from={b-bufalos} for="42f"/>
+  <time:Window id="w-clue-capim" timeline={program.timeline} from={b-capim} for="42f"/>
+  <time:Window id="w-boom-sumiu" timeline={program.timeline} from={b-sumiu} for="60f"/>
+  <time:Instant id="i-riser-sumiu" timeline={program.timeline} at={b-sumiu} offset="-48f"/>
+  <time:Window id="w-riser-sumiu" timeline={program.timeline} from={i-riser-sumiu} for="48f"/>
+  <audio:Track id="voice" timeline={program.timeline}>
+    <audio:Clip id="narracao" source={voz-media.media} during={program.fala} gain="0.9"/>
+  </audio:Track>
+  <audio:Track id="bed" timeline={program.timeline}>
+    <audio:Clip id="drone" source={drone-media.media} during={program.window} gain="0.2" fade-out="1s"/>
+  </audio:Track>
+  <audio:Track id="sfx" timeline={program.timeline}>
+    <audio:Clip id="open-boom" source={boom-media.media} during={w-open-boom} gain="0.55" fade-out="2f"/>
+    <audio:Clip id="cut-s02" source={whoosh-media.media} during={w-cut-s02} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s03" source={whoosh-media.media} during={w-cut-s03} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s04" source={whoosh-media.media} during={w-cut-s04} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s05" source={whoosh-media.media} during={w-cut-s05} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s06" source={whoosh-media.media} during={w-cut-s06} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s07" source={whoosh-media.media} during={w-cut-s07} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s08" source={whoosh-media.media} during={w-cut-s08} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s09" source={whoosh-media.media} during={w-cut-s09} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s10" source={whoosh-media.media} during={w-cut-s10} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s11" source={whoosh-media.media} during={w-cut-s11} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="cut-s12" source={whoosh-media.media} during={w-cut-s12} gain="0.32" fade-out="2f"/>
+    <audio:Clip id="type-pororoca-6" source={typing-short-media.media} during={w-type-pororoca-6} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="type-s02-40" source={typing-short-media.media} during={w-type-s02-40} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="type-estrondo-0" source={typing-short-media.media} during={w-type-estrondo-0} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="type-s03-60" source={typing-short-media.media} during={w-type-s03-60} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="stamp-marco-0" source={stamp-media.media} during={w-stamp-marco-0} gain="0.6" fade-out="2f"/>
+    <audio:Clip id="type-s05-20" source={typing-short-media.media} during={w-type-s05-20} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="type-km-0" source={typing-short-media.media} during={w-type-km-0} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="type-s06-150" source={typing-short-media.media} during={w-type-s06-150} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="stamp-guinness-0" source={stamp-media.media} during={w-stamp-guinness-0} gain="0.6" fade-out="2f"/>
+    <audio:Clip id="type-mesma-0" source={typing-short-media.media} during={w-type-mesma-0} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="stamp-drenando-0" source={stamp-media.media} during={w-stamp-drenando-0} gain="0.6" fade-out="2f"/>
+    <audio:Clip id="type-hidreletricas-0" source={typing-short-media.media} during={w-type-hidreletricas-0} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="stamp-assoreada-0" source={stamp-media.media} during={w-stamp-assoreada-0} gain="0.6" fade-out="2f"/>
+    <audio:Clip id="type-s10-10" source={typing-short-media.media} during={w-type-s10-10} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="stamp-sumiu-10" source={stamp-media.media} during={w-stamp-sumiu-10} gain="0.6" fade-out="2f"/>
+    <audio:Clip id="type-capim-6" source={typing-short-media.media} during={w-type-capim-6} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="type-capim-20" source={typing-short-media.media} during={w-type-capim-20} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="type-surfe-0" source={typing-short-media.media} during={w-type-surfe-0} gain="0.28" fade-out="2f"/>
+    <audio:Clip id="clue-pororoca" source={chime-media.media} during={w-clue-pororoca} gain="0.22" fade-out="2f"/>
+    <audio:Clip id="clue-mare" source={chime-media.media} during={w-clue-mare} gain="0.22" fade-out="2f"/>
+    <audio:Clip id="clue-araguari" source={chime-media.media} during={w-clue-araguari} gain="0.22" fade-out="2f"/>
+    <audio:Clip id="clue-bufalos" source={chime-media.media} during={w-clue-bufalos} gain="0.22" fade-out="2f"/>
+    <audio:Clip id="clue-capim" source={chime-media.media} during={w-clue-capim} gain="0.22" fade-out="2f"/>
+    <audio:Clip id="boom-sumiu" source={boom-media.media} during={w-boom-sumiu} gain="0.5" fade-out="2f"/>
+    <audio:Clip id="riser-sumiu" source={riser-media.media} during={w-riser-sumiu} gain="0.3"/>
+  </audio:Track>
+
+  <film:Film id="main" canvas={canvas.canvas} timeline={program.timeline} appearance={look.film.main}>
+    <film:Track source={dossie.visual}/>
+    <film:Track source={captions.visual}/>
+    <film:Track source={voice.audio}/>
+    <film:Track source={bed.audio}/>
+    <film:Track source={sfx.audio}/>
+  </film:Film>
+  <html:Video id="final" composition={main.composition} timeline={program.timeline}/>
+</svml>

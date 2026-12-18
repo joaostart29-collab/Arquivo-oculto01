@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em dezembro de <1900,|mil e novecentos,> || três homens cuidavam de um @{farol!}farol numa ilha da Escócia. || Quando o barco chegou, || não @{ninguem!}havia ninguém. ||
+      @{s02!}A ilha é <Eilean Mòr,|Ílan Mór,> || nas Ilhas @{flannan!}Flannan, || a oeste das @{hebridas!}Hébridas. || O farol tinha sido aceso || um ano antes. ||
+      @{s03!}Os faroleiros eram James @{ducat!}Ducat, || Thomas @{marshall!}Marshall || e Donald @{macarthur!}MacArthur. || Eram as únicas pessoas na ilha. ||
+      @{s04!}Na noite de <15 de dezembro,|quinze de dezembro,> || o navio @{archtor!}Archtor passou perto || e viu o farol @{apagado!}apagado. || O aviso não foi repassado. ||
+      @{s05!}O barco de abastecimento, o @{hesperus!}Hesperus, || tentou chegar no dia <20,|vinte,> || mas o @{tempo!}mau tempo não deixou. || Só conseguiu no dia <26.|vinte e seis.> ||
+      @{s06!}O capitão tocou o @{apito!}apito || e soltou um sinalizador. || Ninguém @{cais!}apareceu no cais. ||
+      @{s07!}O faroleiro substituto, Joseph @{moore!}Moore, || desembarcou sozinho || e subiu até o farol. || Estava @{vazio!}vazio. || Procuraram pela ilha inteira. ||
+      @{s08!}O superintendente Robert @{muirhead!}Muirhead investigou. || No cais do lado @{oeste!}oeste, || achou um guindaste @{quebrado!}quebrado || e equipamento arrancado do lugar. ||
+      @{s09!}A conclusão dele: || os homens foram ao cais || prender as @{cordas!}cordas e a caixa de suprimentos, || e o @{mar!}mar levou todos. ||
+      @{s10!}Os @{corpos!}corpos nunca foram encontrados. || O que aconteceu de verdade || até hoje @{sabe!}ninguém sabe. ||
+      @{s11!}Anos depois, || surgiu um @{diario!}diário do farol || com frases estranhas. || O pesquisador Mike Dash concluiu || que essas anotações foram @{inventado!}inventadas depois. ||
+      @{s12!}O farol continua lá, || hoje @{automatico!}automático, || sem ninguém morando. || Para você, || foi o @{fim!}mar ou tem outra explicação? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
