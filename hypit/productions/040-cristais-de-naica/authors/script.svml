@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No norte do México, || a uns <300 metros|trezentos metros> debaixo da terra, || existe uma caverna cheia de @{cristais!}cristais gigantes, || alguns do tamanho de um @{poste!}poste. ||
+      @{s02!}Ela fica na mina de @{naica!}Naica, || no estado de @{chihuahua!}Chihuahua. || A mina tira chumbo, zinco e prata da rocha. ||
+      @{s03!}Em <2000,|dois mil,> || mineiros abriam um túnel novo || quando furaram a parede de uma câmara escondida. || Do outro lado estava a @{caverna!}caverna. ||
+      @{s04!}Os cristais são de gipsita, || o mesmo mineral do @{gesso!}gesso. || O maior tem cerca de <11 metros|onze metros> || e um @{grossura!}metro de grossura. ||
+      @{s05!}Lá dentro, || a temperatura @{graus!}chega perto de <58 graus.|cinquenta e oito graus.> || E a umidade passa dos <90%.|noventa por cento.> ||
+      @{s06!}Sem uma @{roupa!}roupa resfriada, || ninguém aguenta muito tempo ali. || Os cientistas entravam em @{turnos!}turnos curtos. ||
+      @{s07!}Por que cresceram tanto? || Durante muito tempo, || a caverna ficou @{agua!}cheia de água quente, || rica em minerais. ||
+      @{s08!}Essa água ficou quase na mesma @{temperatura!}temperatura || por um tempo enorme. || Assim, os cristais foram crescendo @{devagar!}devagar, || sem parar. ||
+      @{s09!}O geólogo espanhol Juan Manuel @{garcia!}García-Ruiz || calculou que os maiores @{levaram!}levaram cerca de <500 mil anos|quinhentos mil anos> || para chegar a esse tamanho. ||
+      @{s10!}A caverna só estava seca || porque a mina bombeava a água sem parar. || Em <2015,|dois mil e quinze,> || a empresa parou a mina por causa das @{inundacao!}inundações. ||
+      @{s11!}Sem as bombas, || a água voltou a subir. || Desde então, || a caverna está @{submersa!}debaixo d'água || e fora do alcance de quem queria estudar. ||
+      @{s12!}Os cristais estão lá, || no escuro, || cobertos de água quente de novo. || Você @{fim!}teria coragem de entrar numa caverna tão quente? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

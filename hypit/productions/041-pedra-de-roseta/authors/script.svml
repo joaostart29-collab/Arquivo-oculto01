@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1799,|mil setecentos e noventa e nove,> || soldados franceses no Egito || acharam uma @{pedra!}pedra quebrada || com o mesmo texto escrito de @{tres!}três jeitos diferentes. ||
+      @{s02!}Eles faziam obras num forte || perto da cidade de @{roseta!}Roseta, || hoje Rashid, || no @{nilo!}delta do Nilo. ||
+      @{s03!}O oficial Pierre-François @{bouchard!}Bouchard || costuma levar o crédito. || Mas há relatos de que quem viu primeiro || foi um @{trabalhador!}trabalhador egípcio, || sem nome nos registros. ||
+      @{s04!}A pedra é de granodiorito, || uma rocha escura. || O texto é um @{decreto!}decreto de sacerdotes, || do ano <196 antes de Cristo,|cento e noventa e seis antes de Cristo,> || em honra do rei @{ptolomeu!}Ptolomeu Quinto. ||
+      @{s05!}Em cima, @{hieroglifos!}hieróglifos. || No meio, @{demotico!}demótico, || a escrita do dia a dia. || Embaixo, @{grego!}grego antigo. ||
+      @{s06!}Fazia mais de mil anos || que ninguém sabia @{ler!}ler hieróglifos. || Mas o grego, os estudiosos sabiam. || A pedra virou uma @{chave!}chave. ||
+      @{s07!}Em <1801,|mil oitocentos e um,> || os ingleses venceram os franceses no Egito || e levaram a pedra. || Desde <1802,|mil oitocentos e dois,> || ela está no @{museu!}Museu Britânico, em Londres. ||
+      @{s08!}Cópias da pedra rodaram a Europa. || O inglês Thomas @{young!}Young || percebeu que alguns hieróglifos || eram @{nomes!}nomes de reis, || dentro de uma moldura oval. ||
+      @{s09!}Mas quem decifrou foi o francês Jean-François @{champollion!}Champollion. || Ele entendeu que os hieróglifos || misturavam @{sons!}sons e ideias. ||
+      @{s10!}Em <27 de setembro de 1822,|vinte e sete de setembro de mil oitocentos e vinte e dois,> || Champollion apresentou a @{descoberta!}descoberta || na Academia, em Paris. ||
+      @{s11!}A partir daí, || templos, túmulos e papiros || começaram a ser @{lidos!}lidos. || Dava para ler o que os @{egipcios!}próprios egípcios escreveram. ||
+      @{s12!}Hoje, || o Egito pede a @{volta!}volta da pedra. || Você @{fim!}acha que ela deveria voltar para o Egito? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

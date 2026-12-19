@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}A mais de mil quilômetros do litoral do Espírito Santo || existe uma @{ilha!}ilha brasileira || onde, segundo uma lenda, || piratas enterraram um @{tesouro!}tesouro. ||
+      @{s02!}É a Ilha da @{trindade!}Trindade. || Ela é vulcânica, || cheia de morros e penhascos, || e quase não tem @{lugar!}lugar bom para desembarcar. ||
+      @{s03!}A lenda fala do tesouro de @{lima!}Lima, no Peru. || Em <1820,|mil oitocentos e vinte,> || riquezas da cidade teriam sido @{levadas!}tiradas de lá || e nunca mais apareceram. ||
+      @{s04!}Segundo a história, || piratas teriam escondido parte disso || numa ilha do Atlântico Sul. || E a ilha @{trindade2!}apontada era a Trindade. ||
+      @{s05!}Em <1889,|mil oitocentos e oitenta e nove,> || o jornalista inglês Edward @{knight!}Knight || partiu num veleiro, o @{alerte!}Alerte, || para procurar o tesouro. ||
+      @{s06!}Ele não foi o primeiro. || Antes dele, || uma expedição no navio @{aurea!}Aurea || já tinha tentado, || sem sucesso. ||
+      @{s07!}Knight e a tripulação cavaram por @{meses!}três meses || num barranco onde o tesouro estaria, || coberto por um @{deslizamento!}deslizamento de terra. ||
+      @{s08!}Tiraram milhares de toneladas de @{terra!}terra e pedra. || Não acharam @{nada!}nada. || Ele contou a viagem inteira num livro. ||
+      @{s09!}Em <1895,|mil oitocentos e noventa e cinco,> || a Inglaterra @{ocupou!}ocupou a ilha. || O interesse tinha a ver com cabos de @{telegrafo!}telégrafo no fundo do mar. ||
+      @{s10!}O Brasil protestou. || Em <1896,|mil oitocentos e noventa e seis,> || pela @{diplomacia!}diplomacia, sem um tiro, || os ingleses reconheceram que a ilha @{era!}era brasileira. ||
+      @{s11!}Desde <1957,|mil novecentos e cinquenta e sete,> || a @{marinha!}Marinha do Brasil mantém gente na ilha. || Hoje lá tem um posto oceanográfico || e pesquisa científica. ||
+      @{s12!}O tesouro nunca @{apareceu!}apareceu, || se é que existiu. || Você @{fim!}acha que ele ainda está enterrado lá? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

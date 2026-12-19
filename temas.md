@@ -42,6 +42,9 @@
 | 037 | Pororoca, a onda que sobe o rio (Amapa e Para), 18/12 12h | hypit/productions/037-pororoca |
 | 038 | A baleia de 52 hertz (Pacifico Norte), 18/12 18h | hypit/productions/038-baleia-52-hertz |
 | 039 | Faroleiros sumidos das Ilhas Flannan (Escocia, 1900), 18/12 21h | hypit/productions/039-ilhas-flannan |
+| 040 | Caverna dos Cristais de Naica (Mexico), 19/12 12h | hypit/productions/040-cristais-de-naica |
+| 041 | Pedra de Roseta e a decifracao dos hieroglifos (1799), 19/12 18h | hypit/productions/041-pedra-de-roseta |
+| 042 | Ilha da Trindade (ES) e o tesouro pirata, 19/12 21h | hypit/productions/042-ilha-da-trindade |
 
 ## Ideias na fila
 - Faraos e a maldicao de Tutancamon (1922)
@@ -50,8 +53,7 @@
 - Ilha de Poveglia (Veneza)
 - Cidade submersa de Pavlopetri (Grecia)
 - Ponte dos cachorros de Overtoun (Escocia)
-- Pedra de Roseta e a decifracao dos hieroglifos (1799)
-- Ilha da Trindade (ES) e o tesouro pirata
 - Cidade de Pripyat depois de Chernobyl (1986)
-- Caverna dos Cristais de Naica (Mexico)
 - Relampago do Catatumbo (Venezuela)
+- Linhas de Nazca (Peru)
+- Moais da Ilha de Pascoa (Chile)
