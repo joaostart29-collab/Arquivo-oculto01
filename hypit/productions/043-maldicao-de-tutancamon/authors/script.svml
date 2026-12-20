@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1922,|mil novecentos e vinte e dois,> || um túmulo fechado havia mais de três mil anos || foi aberto no @{egito!}Egito. || Meses depois, || o homem que pagou a escavação @{morreu!}estava morto. ||
+      @{s02!}O túmulo era do faraó @{tut!}Tutancâmon, || que morreu ainda jovem, || com uns @{idade!}dezoito ou dezenove anos. ||
+      @{s03!}Quem achou foi o arqueólogo inglês Howard @{carter!}Carter. || Em <26 de novembro,|vinte e seis de novembro,> || ele espiou lá dentro || com uma @{vela!}vela na mão. ||
+      @{s04!}Atrás dele, || Lorde @{carnarvon!}Carnarvon, que bancava tudo, || perguntou se ele via alguma coisa. || A resposta ficou famosa: || @{maravilhosas!}coisas maravilhosas. ||
+      @{s05!}Em <5 de abril de 1923,|cinco de abril de mil novecentos e vinte e três,> || Carnarvon morreu no @{cairo!}Cairo. || Uma picada de @{mosquito!}mosquito no rosto || tinha infeccionado. ||
+      @{s06!}Ele cortou a picada fazendo a @{barba!}barba. || A infecção se espalhou || e virou @{pneumonia!}pneumonia. || Foi isso que o matou. ||
+      @{s07!}Os jornais preferiram outra versão. || Começaram a falar na @{maldicao!}maldição do faraó, || um castigo para quem @{perturbasse!}mexesse com o rei. ||
+      @{s08!}Semanas antes, || a escritora Marie @{corelli!}Corelli || tinha escrito que haveria @{castigo!}castigo || para quem violasse o túmulo. || Cada morte ligada à expedição || virava manchete. ||
+      @{s09!}Só que a conta não fecha. || Howard @{carter2!}Carter, o primeiro a entrar, || só morreu em <1939,|mil novecentos e trinta e nove,> || @{dezesseis!}dezesseis anos depois. ||
+      @{s10!}Em <2002,|dois mil e dois,> || o pesquisador Mark @{nelson!}Nelson || comparou quem esteve no túmulo || com quem @{nao!}não esteve. ||
+      @{s11!}Eram @{vinte!}vinte e cinco pessoas expostas. || Ele não achou @{relacao!}relação || entre entrar no túmulo || e morrer mais cedo. ||
+      @{s12!}Mesmo assim, || a maldição virou @{filme!}filme, livro e lenda. || @{fim!}Você entraria num túmulo desses? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

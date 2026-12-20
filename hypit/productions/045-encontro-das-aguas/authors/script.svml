@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Perto de @{manaus!}Manaus, || dois rios se encontram || e seguem @{lado!}lado a lado || sem se misturar. ||
+      @{s02!}De um lado, o Rio @{negro!}Negro, || de água escura, cor de chá forte. || Do outro, o @{solimoes!}Solimões, || de água barrenta e amarelada. ||
+      @{s03!}A linha entre os dois || aparece até em fotos de @{satelite!}satélite. || De barco, dá para ver a divisa || bem de @{perto!}perto. ||
+      @{s04!}As duas águas correm juntas || por mais de @{seis!}seis quilômetros || antes de começar a se misturar. ||
+      @{s05!}Por que isso acontece? || Primeiro, a @{temperatura!}temperatura. || O Negro fica perto de <28|vinte e oito> graus. || O Solimões, perto de <22|vinte e dois>. ||
+      @{s06!}Depois, a @{velocidade!}velocidade. || O Negro corre a uns dois quilômetros por hora. || O Solimões, de @{quatro!}quatro a seis. ||
+      @{s07!}E a @{densidade!}densidade. || O Solimões carrega muita @{terra!}terra e areia || que descem dos Andes. ||
+      @{s08!}Já o Negro é escuro por causa de restos de @{folhas!}folhas e plantas || dissolvidos na água, || e leva pouco sedimento. ||
+      @{s09!}Com tanta diferença, || a água de um rio demora a entrar na do outro. || Aos poucos, || a @{mistura!}mistura acontece. ||
+      @{s10!}Depois do encontro, || o rio ganha outro nome. || No Brasil, || dali em diante ele se chama @{amazonas!}Amazonas. ||
+      @{s11!}Em <2010,|dois mil e dez,> || o @{iphan!}Iphan aprovou o tombamento do Encontro das Águas || como patrimônio @{nacional!}nacional. ||
+      @{s12!}Hoje é um dos @{passeio!}passeios mais procurados || por quem visita Manaus. || @{fim!}Você já viu esse encontro de perto? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

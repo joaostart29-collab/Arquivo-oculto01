@@ -45,15 +45,19 @@
 | 040 | Caverna dos Cristais de Naica (Mexico), 19/12 12h | hypit/productions/040-cristais-de-naica |
 | 041 | Pedra de Roseta e a decifracao dos hieroglifos (1799), 19/12 18h | hypit/productions/041-pedra-de-roseta |
 | 042 | Ilha da Trindade (ES) e o tesouro pirata, 19/12 21h | hypit/productions/042-ilha-da-trindade |
+| 043 | A maldicao de Tutancamon (1922), 20/12 12h | hypit/productions/043-maldicao-de-tutancamon |
+| 044 | Relampago do Catatumbo (Venezuela), 20/12 18h | hypit/productions/044-relampago-do-catatumbo |
+| 045 | Encontro das Aguas (Manaus), 20/12 21h | hypit/productions/045-encontro-das-aguas |
 
 ## Ideias na fila
-- Faraos e a maldicao de Tutancamon (1922)
 - Luzes de Marfa (Texas)
 - O zumbido de Taos (Novo México)
 - Ilha de Poveglia (Veneza)
 - Cidade submersa de Pavlopetri (Grecia)
 - Ponte dos cachorros de Overtoun (Escocia)
 - Cidade de Pripyat depois de Chernobyl (1986)
-- Relampago do Catatumbo (Venezuela)
 - Linhas de Nazca (Peru)
 - Moais da Ilha de Pascoa (Chile)
+- Lencois Maranhenses e as lagoas no deserto (MA)
+- Fogo de Santelmo nos mastros dos navios
+- Cidade de Ani, a capital abandonada (Turquia)

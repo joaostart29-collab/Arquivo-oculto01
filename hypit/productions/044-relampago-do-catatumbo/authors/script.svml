@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Existe um lugar na @{venezuela!}Venezuela || onde, em boa parte das noites do ano, || o céu se acende em @{raios!}relâmpagos || por horas seguidas. ||
+      @{s02!}É o Relâmpago do @{catatumbo!}Catatumbo, || onde o rio Catatumbo deságua || no Lago de @{maracaibo!}Maracaibo. ||
+      @{s03!}Em algumas noites, || as tempestades soltam até @{hora!}<280|duzentos e oitenta> raios por hora. || Os clarões são vistos || de muito @{longe!}longe. ||
+      @{s04!}Por isso ganhou o apelido de @{farol!}Farol de Maracaibo. || Navegantes usavam a luz || para se @{orientar!}orientar no escuro. ||
+      @{s05!}Satélites da @{nasa!}NASA mediram os raios do planeta inteiro. || Em <2016,|dois mil e dezesseis,> || o lago apareceu em @{primeiro!}primeiro lugar. ||
+      @{s06!}São cerca de @{media!}<232|duzentos e trinta e dois> raios || por quilômetro quadrado, || todo ano. ||
+      @{s07!}A explicação mais aceita começa no relevo. || O lago é @{quente!}quente || e fica cercado por @{montanhas!}montanhas: || os Andes e a serra de Perijá. ||
+      @{s08!}À noite, || o vento frio desce das montanhas || e encontra o ar @{umido!}úmido e quente do lago. || Esse ar sobe, || e a tempestade se forma. ||
+      @{s09!}Em <2013,|dois mil e treze,> || o fenômeno entrou no livro dos recordes, || o @{guinness!}Guinness. ||
+      @{s10!}Mas em <2010,|dois mil e dez,> || uma @{seca!}seca forte atingiu a Venezuela, || e o relâmpago @{sumiu!}sumiu || por alguns meses. ||
+      @{s11!}Teve gente com medo de que ele não voltasse. || Ele @{voltou!}voltou. || Hoje, @{turistas!}turistas passam a noite perto do lago || só para assistir. ||
+      @{s12!}Uma tempestade que se repete quase toda noite, || no mesmo @{lugar!}lugar. || @{fim!}Você ficaria num barco ali para ver? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
