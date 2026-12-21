@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No @{maranhao!}Maranhão, || existe um lugar que parece um deserto, || mas fica cheio de @{lagoas!}lagoas || de água doce. ||
+      @{s02!}São os Lençóis @{lencois!}Maranhenses. || Dunas brancas de areia || até onde a @{vista!}vista alcança, || no litoral, || perto da cidade de Barreirinhas. ||
+      @{s03!}Só que não é um deserto de verdade. || Ali chove @{muito!}muito, || principalmente no primeiro semestre. ||
+      @{s04!}A água da chuva escorre entre as dunas || e se junta nas partes mais @{baixas!}baixas. || A água guardada embaixo das dunas || também sobe por ali. ||
+      @{s05!}Embaixo da areia existe uma camada de solo || que segura a @{agua!}água. || Sem ela, || a chuva sumiria no chão. ||
+      @{s06!}Assim aparecem milhares de lagoas, || verdes e @{azuis!}azuis, || entre as dunas. ||
+      @{s07!}Depois que as chuvas param, || o sol e o vento @{secam!}secam boa parte delas. || No ano seguinte, || tudo começa de @{novo!}novo. ||
+      @{s08!}Algumas lagoas || não secam por completo, || e nelas dá para encontrar até @{peixes!}peixes. ||
+      @{s09!}A área virou parque nacional em <1981,|mil novecentos e oitenta e um,> || com cerca de @{hectares!}cento e cinquenta e cinco mil hectares. ||
+      @{s10!}Em julho de <2024,|dois mil e vinte e quatro,> || a @{unesco!}Unesco declarou os Lençóis || Patrimônio @{mundial!}Mundial. ||
+      @{s11!}Naquele ano, || o parque recebeu cerca de @{visitantes!}quatrocentos e quarenta mil visitantes || e ficou entre os parques nacionais || mais visitados do Brasil. ||
+      @{s12!}Um deserto que enche de lagoas || e depois some com elas. || @{fim!}Você já nadou numa dessas lagoas? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

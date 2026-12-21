@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No meio de uma tempestade, || marinheiros viam a ponta do @{mastro!}mastro || começar a brilhar, || com uma luz @{azul!}azulada. ||
+      @{s02!}Esse brilho tem nome: || fogo de @{santelmo!}Santelmo. || E apesar do nome, || não é @{fogo!}fogo e não queima nada. ||
+      @{s03!}O nome vem de Santo @{erasmo!}Erasmo, || também chamado de São Elmo, || o padroeiro dos @{marinheiros!}marinheiros. ||
+      @{s04!}Para muitos deles, || a luz no mastro era um bom @{sinal!}sinal, || a prova de que o santo || estava protegendo o navio. ||
+      @{s05!}Na viagem de @{magalhaes!}Fernão de Magalhães, || o cronista Antonio @{pigafetta!}Pigafetta || registrou essa luz várias vezes, || perto da costa da América do Sul. ||
+      @{s06!}Hoje a ciência explica. || Numa tempestade, || o ar fica carregado de @{eletricidade!}eletricidade. ||
+      @{s07!}Objetos altos e pontudos, || como mastros, torres e @{chifres!}até chifres de boi, || concentram essa carga na ponta. ||
+      @{s08!}O ar em volta da ponta || vira @{plasma!}plasma, || e o nitrogênio e o oxigênio || brilham em azul e @{violeta!}violeta. ||
+      @{s09!}É parecido com o que acontece || dentro de uma luz de @{neon!}neon. ||
+      @{s10!}O fenômeno também aparece em @{avioes!}aviões. || Em <1982,|mil novecentos e oitenta e dois,> || os pilotos de um voo da British Airways || viram um brilho azul no @{parabrisa!}para-brisa. ||
+      @{s11!}Naquele voo, || os quatro motores pararam || por causa de cinza de um @{vulcao!}vulcão. || Eles religaram || e pousaram sem mortes. ||
+      @{s12!}Para os marinheiros, || era um santo. || Para a física, || é @{fisica!}eletricidade no ar. || @{fim!}Você já viu esse brilho? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

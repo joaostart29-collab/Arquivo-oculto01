@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No deserto do sul do @{peru!}Peru, || há desenhos tão grandes no chão || que só dá para entender a forma || olhando lá de @{cima!}cima. ||
+      @{s02!}São as Linhas de @{nazca!}Nazca. || Foram feitas pelo povo nazca, || mais ou menos @{anos!}dois mil anos atrás. ||
+      @{s03!}Tem linhas retas de quilômetros, || triângulos, || e figuras de animais, || como um @{beija!}beija-flor, || um macaco e uma aranha. ||
+      @{s04!}A técnica era @{simples!}simples. || Eles tiravam as pedras escuras da superfície || e deixavam à mostra o @{claro!}chão mais claro || que fica embaixo. ||
+      @{s05!}O deserto quase não tem @{chuva!}chuva nem vento forte. || Por isso os desenhos || duraram tantos @{seculos!}séculos. ||
+      @{s06!}Em <1994,|mil novecentos e noventa e quatro,> || a Unesco declarou as linhas @{patrimonio!}Patrimônio Mundial. ||
+      @{s07!}A pergunta que todo mundo faz: || para que serviam? || Uma das teorias mais aceitas || liga as linhas a @{rituais!}rituais, || e à busca por água. ||
+      @{s08!}Outra ideia é que algumas linhas || eram @{caminhos!}caminhos, || percorridos a pé durante cerimônias. ||
+      @{s09!}Em <2024,|dois mil e vinte e quatro,> || pesquisadores da Universidade de @{yamagata!}Yamagata, no Japão, || usaram inteligência artificial || em imagens aéreas. ||
+      @{s10!}Em seis meses de trabalho, || encontraram @{trezentos!}<303|trezentas e três> figuras novas. || Quase o dobro do que se conhecia. ||
+      @{s11!}As linhas também correm risco. || Em <2014,|dois mil e catorze,> || ativistas entraram numa área @{proibida!}proibida || ao lado do beija-flor, || e o Peru denunciou o caso. ||
+      @{s12!}Ainda deve haver desenhos @{escondidos!}escondidos nesse deserto. || @{fim!}Para você, essas linhas serviam para quê? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

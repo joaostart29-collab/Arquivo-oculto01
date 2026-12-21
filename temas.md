@@ -48,6 +48,9 @@
 | 043 | A maldicao de Tutancamon (1922), 20/12 12h | hypit/productions/043-maldicao-de-tutancamon |
 | 044 | Relampago do Catatumbo (Venezuela), 20/12 18h | hypit/productions/044-relampago-do-catatumbo |
 | 045 | Encontro das Aguas (Manaus), 20/12 21h | hypit/productions/045-encontro-das-aguas |
+| 046 | Linhas de Nazca (Peru), 21/12 12h | hypit/productions/046-linhas-de-nazca |
+| 047 | Fogo de Santelmo nos mastros, 21/12 18h | hypit/productions/047-fogo-de-santelmo |
+| 048 | Lencois Maranhenses (MA), 21/12 21h | hypit/productions/048-lencois-maranhenses |
 
 ## Ideias na fila
 - Luzes de Marfa (Texas)
@@ -56,8 +59,8 @@
 - Cidade submersa de Pavlopetri (Grecia)
 - Ponte dos cachorros de Overtoun (Escocia)
 - Cidade de Pripyat depois de Chernobyl (1986)
-- Linhas de Nazca (Peru)
 - Moais da Ilha de Pascoa (Chile)
-- Lencois Maranhenses e as lagoas no deserto (MA)
-- Fogo de Santelmo nos mastros dos navios
 - Cidade de Ani, a capital abandonada (Turquia)
+- Gruta do Lago Azul (Bonito, MS)
+- Aurora boreal e a tempestade solar de 1859 (Evento Carrington)
+- Cidade perdida de Petra (Jordania)
