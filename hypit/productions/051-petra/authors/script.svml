@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No deserto do sul da @{jordania!}Jordânia, || existe uma cidade inteira || @{pedra!}esculpida na pedra. ||
+      @{s02!}É @{petra!}Petra. || Foi construída pelos @{nabateus!}nabateus, || um povo de comerciantes || que controlava rotas de caravanas no deserto. ||
+      @{s03!}Para chegar lá, você passa pelo @{siq!}Siq, || um desfiladeiro estreito || de @{quilometro!}<1,2 km|um quilômetro e duzentos metros.> || E no fim dele aparece o Tesouro. ||
+      @{s04!}O Tesouro, ou @{khazneh!}Al-Khazneh, || tem quase @{quarenta!}quarenta metros de altura. || Foi talhado direto || num paredão de arenito rosado. ||
+      @{s05!}O nome vem de uma @{lenda!}lenda. || Diziam que a urna de pedra lá no alto || guardava um tesouro. || Ela é @{macica!}maciça, || pedra pura. ||
+      @{s06!}Ninguém sabe ao certo para que o prédio servia. || Uma das teorias mais aceitas || diz que era o @{tumulo!}túmulo de um rei, || talvez <Aretas IV.|Aretas Quarto.> ||
+      @{s07!}O que mais impressiona é a @{agua!}água. || Os nabateus fizeram canais, || cisternas e @{represas!}represas || para guardar a chuva do deserto. ||
+      @{s08!}Com isso, a cidade chegou a ter || cerca de @{trinta!}trinta mil moradores || no meio do nada. ||
+      @{s09!}Em <363,|trezentos e sessenta e três,> || um @{terremoto!}terremoto destruiu boa parte da cidade, || incluindo o sistema de água. ||
+      @{s10!}Petra foi se esvaziando || e passou séculos @{esquecida!}esquecida pelos europeus. ||
+      @{s11!}Em <1812,|mil oitocentos e doze,> || o suíço Johann Ludwig @{burckhardt!}Burckhardt || chegou lá disfarçado de viajante árabe || e contou ao mundo o que viu. ||
+      @{s12!}Em <1985,|mil novecentos e oitenta e cinco,> || Petra virou @{unesco!}Patrimônio da Unesco. || @{fim!}O que você acha que tinha dentro do Tesouro? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

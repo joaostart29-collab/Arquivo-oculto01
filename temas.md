@@ -51,6 +51,9 @@
 | 046 | Linhas de Nazca (Peru), 21/12 12h | hypit/productions/046-linhas-de-nazca |
 | 047 | Fogo de Santelmo nos mastros, 21/12 18h | hypit/productions/047-fogo-de-santelmo |
 | 048 | Lencois Maranhenses (MA), 21/12 21h | hypit/productions/048-lencois-maranhenses |
+| 049 | Evento Carrington (1859), 22/12 12h | hypit/productions/049-evento-carrington |
+| 050 | Gruta do Lago Azul (Bonito, MS), 22/12 18h | hypit/productions/050-gruta-do-lago-azul |
+| 051 | Petra (Jordania), 22/12 21h | hypit/productions/051-petra |
 
 ## Ideias na fila
 - Luzes de Marfa (Texas)
@@ -61,6 +64,6 @@
 - Cidade de Pripyat depois de Chernobyl (1986)
 - Moais da Ilha de Pascoa (Chile)
 - Cidade de Ani, a capital abandonada (Turquia)
-- Gruta do Lago Azul (Bonito, MS)
-- Aurora boreal e a tempestade solar de 1859 (Evento Carrington)
-- Cidade perdida de Petra (Jordania)
+- Cidade subterranea de Derinkuyu (Turquia)
+- Mapa de Piri Reis (1513)
+- Pororoca do rio Amazonas

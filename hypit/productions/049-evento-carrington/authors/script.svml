@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em setembro de <1859,|mil oitocentos e cinquenta e nove,> || a aurora boreal apareceu || no céu de @{cuba!}Cuba || e do Havaí. ||
+      @{s02!}Tudo começou no dia primeiro de setembro, || pouco antes do meio-dia, na Inglaterra. || O astrônomo amador Richard @{carrington!}Carrington || desenhava as manchas do Sol. ||
+      @{s03!}De repente, || dois pontos de @{luz!}luz branca muito forte || surgiram no meio das manchas. || Em poucos minutos, sumiram. ||
+      @{s04!}Outro inglês, Richard @{hodgson!}Hodgson, || viu a mesma coisa sozinho. || Foi o primeiro registro || de uma @{erupcao!}erupção solar. ||
+      @{s05!}Só que o Sol tinha soltado || uma nuvem gigante de @{particulas!}partículas, || e ela chegou à Terra || em menos de um dia. ||
+      @{s06!}Veio a maior tempestade @{magnetica!}magnética já registrada. || E a rede de @{telegrafo!}telégrafo || ficou doida. ||
+      @{s07!}Na América do Norte e na Europa, || operadores levaram @{choques!}choques dos aparelhos. || Em alguns lugares, || faíscas puseram @{fogo!}fogo no papel. ||
+      @{s08!}Entre Boston e Portland, nos Estados Unidos, || os operadores @{desligaram!}desligaram as baterias. || E continuaram mandando mensagens. ||
+      @{s09!}Por quase @{duas!}duas horas, || a linha funcionou só com a corrente || que a própria @{aurora!}tempestade criou nos fios. ||
+      @{s10!}Hoje, uma tempestade igual || atingiria satélites, GPS || e @{energia!}redes de energia. || Em <2012,|dois mil e doze,> || uma explosão desse tamanho || cruzou a @{orbita!}órbita da Terra. ||
+      @{s11!}Quem mediu foi a sonda @{stereo!}Stereo A, da Nasa. || Se tivesse saído do Sol || uns @{nove!}nove dias antes, || teria vindo na nossa direção. ||
+      @{s12!}O Sol não avisa quando vai fazer isso de novo. || @{fim!}Se acontecesse amanhã, || o que você acha que pararia primeiro? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

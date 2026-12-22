@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em Bonito, no Mato Grosso do @{sul!}Sul, || existe um lago @{caverna!}dentro de uma caverna. ||
+      @{s02!}É a Gruta do Lago @{azul!}Azul. || E o nome não é exagero. || Em certas épocas, a água fica de um @{tom!}azul tão forte || que parece de mentira. ||
+      @{s03!}Não é tinta nem truque. || Entre setembro e fevereiro, || em certos horários, || a luz do @{sol!}Sol entra pela boca da caverna || e bate direto na água. ||
+      @{s04!}A água é muito @{limpa!}limpa, || e a luz desce fundo. || É isso que acende o azul. ||
+      @{s05!}E esse fundo é longe. || Há medições de quase @{noventa!}noventa metros de profundidade. || É como um prédio de trinta andares, || só que de água. ||
+      @{s06!}Em <1978,|mil novecentos e setenta e oito,> || o Iphan @{tombou!}tombou a gruta || como monumento natural. ||
+      @{s07!}Mas a maior surpresa || estava @{fundo!}lá embaixo. || Em <1992,|mil novecentos e noventa e dois,> || uma expedição de franceses e brasileiros || mergulhou no lago. ||
+      @{s08!}No fundo, encontraram @{ossos!}ossos de animais da Era do Gelo. || Preguiças-gigantes, || tatus antigos || e até @{tigre!}tigre-dentes-de-sabre. ||
+      @{s09!}Uma dessas @{preguica!}preguiças passava dos três metros de altura. || Os fósseis têm mais de @{doze!}doze mil anos. ||
+      @{s10!}Até hoje não se sabe ao certo || como tantos bichos || @{parar!}foram parar lá dentro. || Pesquisadores do Museu Nacional, no Rio, || ainda estudam esse material. ||
+      @{s11!}Desde a descoberta, mergulhar ali || só com @{autorizacao!}autorização do Iphan. || O turista desce a escadaria, || olha o lago || e não pode entrar na água. ||
+      @{s12!}Lá embaixo ainda pode ter muita coisa guardada. || @{fim!}Você teria coragem de descer até esse lago? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
