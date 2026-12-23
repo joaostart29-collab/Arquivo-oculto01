@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Perto de uma cidadezinha no oeste do @{texas!}Texas, || tem gente que passa a noite || olhando para um campo vazio. ||
+      @{s02!}A cidade é @{marfa!}Marfa. || E o que eles esperam são @{luzes!}luzes. || Bolas brilhantes || que aparecem no horizonte, || piscam, se dividem e somem. ||
+      @{s03!}A história mais contada || começa em <1883.|mil oitocentos e oitenta e três.> || Um jovem vaqueiro, Robert @{ellison!}Ellison, || teria visto as luzes || e achado que eram fogueiras. ||
+      @{s04!}Só que não existe nenhum relato escrito por ele. || A história chegou por meio da @{familia!}família. ||
+      @{s05!}As luzes aparecem sobre uma planície chamada Mitchell @{flat!}Flat, || perto da rodovia <US 67.|U S sessenta e sete.> || O lugar ganhou até um @{mirante!}mirante para turistas. ||
+      @{s06!}Teorias não faltam. || Gás do pântano, || eletricidade nas rochas, || e claro, @{ovni!}óvnis. ||
+      @{s07!}Em <2004,|dois mil e quatro,> || estudantes de física da @{texas2!}Universidade do Texas em Dallas || passaram quatro noites no local. ||
+      @{s08!}Eles levaram um contador de tráfego, || rádios e um @{carro!}carro de apoio. ||
+      @{s09!}A conclusão: || todas as luzes que eles viram || eram @{farois!}faróis de carros || na rodovia entre Marfa e Presidio. ||
+      @{s10!}Para provar, || pararam um carro na estrada || e @{piscaram!}piscaram os faróis. || Do mirante, parecia mais uma luz de Marfa. ||
+      @{s11!}Em <2011,|dois mil e onze,> || outra equipe usou @{espectrometro!}espectrômetros || e chegou ao mesmo resultado. || Mesmo assim, || alguns observadores dizem que viram luzes que não batem com essa explicação. ||
+      @{s12!}E toda noite || ainda aparece gente no mirante || para conferir. || @{fim!}Para você, são só faróis ou tem mais coisa ali? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

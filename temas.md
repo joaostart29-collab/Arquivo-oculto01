@@ -54,9 +54,11 @@
 | 049 | Evento Carrington (1859), 22/12 12h | hypit/productions/049-evento-carrington |
 | 050 | Gruta do Lago Azul (Bonito, MS), 22/12 18h | hypit/productions/050-gruta-do-lago-azul |
 | 051 | Petra (Jordania), 22/12 21h | hypit/productions/051-petra |
+| 052 | Pororoca (Amazonia), 23/12 12h | hypit/productions/052-pororoca |
+| 053 | Luzes de Marfa (Texas), 23/12 18h | hypit/productions/053-luzes-de-marfa |
+| 054 | Derinkuyu (Turquia), 23/12 21h | hypit/productions/054-derinkuyu |
 
 ## Ideias na fila
-- Luzes de Marfa (Texas)
 - O zumbido de Taos (Novo México)
 - Ilha de Poveglia (Veneza)
 - Cidade submersa de Pavlopetri (Grecia)
@@ -64,6 +66,7 @@
 - Cidade de Pripyat depois de Chernobyl (1986)
 - Moais da Ilha de Pascoa (Chile)
 - Cidade de Ani, a capital abandonada (Turquia)
-- Cidade subterranea de Derinkuyu (Turquia)
 - Mapa de Piri Reis (1513)
-- Pororoca do rio Amazonas
+- Cratera de Vargeao (SC)
+- Ilha da Trindade (ES)
+- Ilha de Surtsey (Islandia, 1963)

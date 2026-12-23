@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Na Amazônia, || duas vezes por dia, || o mar tenta entrar @{rio!}rio adentro. || Em certas épocas, ele consegue. ||
+      @{s02!}O resultado é uma @{onda!}onda que sobe o rio || contra a correnteza, || às vezes por vários minutos. ||
+      @{s03!}É a @{pororoca!}pororoca. || O nome vem do tupi || e quer dizer algo como @{estrondo!}estrondo. || Quem ouve de perto entende. ||
+      @{s04!}Ela acontece quando a @{mare!}maré alta || encontra a água do rio descendo. || O mar empurra, || o rio resiste, || e a água forma uma parede. ||
+      @{s05!}A onda fica mais forte || nos dias depois da @{lua!}lua cheia || e da lua nova, || principalmente entre março e abril. ||
+      @{s06!}No rio @{araguari!}Araguari, no Amapá, || havia relatos de ondas de até @{seis!}seis metros. || Era a pororoca mais famosa do Brasil. ||
+      @{s07!}Só que ela @{sumiu!}sumiu. || Um canal novo desviou a água do Araguari || para o rio Amazonas, || e a foz secou. ||
+      @{s08!}Onde antes passava a onda, || hoje tem @{terra!}terra firme. ||
+      @{s09!}A pororoca continua em outros rios, || como o @{capim!}Capim, no Pará. || Em São Domingos do Capim, || tem campeonato de @{surfe!}surfe na pororoca desde <1999.|mil novecentos e noventa e nove.> ||
+      @{s10!}Ali, as ondas já chegaram a @{quatro!}quatro metros. || O surfista não pega uma onda e volta. || Ele vai junto com ela, rio acima. ||
+      @{s11!}Mas os moradores notaram uma mudança. || Desde <2020,|dois mil e vinte,> || com menos @{chuva!}chuva, || a onda tem vindo mais baixa || e mais curta. ||
+      @{s12!}Um fenômeno que dependia só da Lua || agora depende também do clima. || @{fim!}Você teria coragem de surfar uma onda dentro de um rio? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
