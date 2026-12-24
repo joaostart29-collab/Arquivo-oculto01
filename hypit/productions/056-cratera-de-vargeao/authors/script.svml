@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No oeste de @{sc!}Santa Catarina, || tem uma cidade @{cratera!}construída dentro de uma cratera. ||
+      @{s02!}A cidade é @{vargeao!}Vargeão. || A cratera tem cerca de @{doze!}doze quilômetros de uma borda à outra, || e o desnível chega a @{cento!}cento e cinquenta metros. ||
+      @{s03!}A explicação estava na rocha. || Os geólogos acharam ali @{cones!}cones de estilhaçamento, || marcas que só um impacto muito forte deixa na pedra. ||
+      @{s04!}Também acharam grãos de @{quartzo!}quartzo com microfraturas || que só se formam num choque violento. ||
+      @{s05!}A conclusão: || um @{asteroide!}asteroide caiu ali. ||
+      @{s06!}E o lugar é raro. || A cratera se abriu em cima de @{basalto!}basalto, || uma rocha que nasceu de lava. || Crateras de impacto em basalto são poucas no mundo. ||
+      @{s07!}Essa lava esfriou há uns @{lava!}cento e trinta e quatro milhões de anos. || @{depois!}Então o impacto veio depois disso. ||
+      @{s08!}Quanto tempo depois, || ainda está em @{debate!}debate. || Um estudo com cristais de zircão || apontou cerca de @{zircao!}<123 milhões|cento e vinte e três milhões> de anos. ||
+      @{s09!}Outras estimativas falam em algo entre @{setenta!}setenta e cento e dez milhões de anos. ||
+      @{s10!}De todo jeito, || foi na época dos @{dinossauros!}dinossauros, || muito antes de existir gente no planeta. ||
+      @{s11!}Hoje, || a @{prefeitura!}prefeitura de Vargeão fica dentro da cratera, || perto da borda sul. || Os moradores conhecem bem essa história. || O apelido da cidade é @{meteoro!}Cidade do Meteoro. ||
+      @{s12!}E tem lavoura crescendo onde caiu um asteroide. || @{fim!}Você moraria dentro de uma cratera? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

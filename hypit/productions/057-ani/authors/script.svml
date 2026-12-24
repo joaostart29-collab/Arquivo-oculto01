@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Na fronteira da Turquia com a @{armenia!}Armênia, || existe uma cidade inteira || onde ninguém mora. ||
+      @{s02!}É @{ani!}Ani, || na província de @{kars!}Kars. || Sobraram muralhas, || igrejas || e muita pedra no chão. ||
+      @{s03!}Em <961,|novecentos e sessenta e um,> || o rei Ashot Terceiro || fez de Ani a @{capital!}capital do reino armênio. ||
+      @{s04!}A cidade cresceu rápido. || Algumas estimativas falam em até @{cem!}cem mil moradores no auge. || O número é discutido, || mas era uma cidade grande para a época. ||
+      @{s05!}Ganhou o apelido de @{igrejas!}cidade das mil e uma igrejas. || O número real era bem menor, || mas o apelido ficou. ||
+      @{s06!}A maior era a @{catedral!}catedral, || começada em <989.|novecentos e oitenta e nove.> || O arquiteto se chamava @{trdat!}Trdat. ||
+      @{s07!}No meio da obra, || Trdat foi chamado a @{constantinopla!}Constantinopla. || Um terremoto tinha derrubado parte da cúpula da @{hagia!}Hagia Sofia, || e ele foi o escolhido para consertar. ||
+      @{s08!}Depois voltou para Ani, || e a catedral ficou pronta @{mil!}pouco depois do ano mil. ||
+      @{s09!}Então vieram as conquistas. || @{bizantinos!}Bizantinos em <1045,|mil e quarenta e cinco,> || @{seljucidas!}seljúcidas em <1064.|mil e sessenta e quatro.> || A catedral chegou a virar mesquita. ||
+      @{s10!}Em <1319,|mil trezentos e dezenove,> um @{terremoto!}terremoto derrubou o telhado da catedral. || A cidade foi se esvaziando aos poucos. ||
+      @{s11!}No século dezoito, || Ani já estava @{vazia!}completamente vazia. || @{unesco!}Em <2016,|dois mil e dezesseis,> virou Patrimônio Mundial da Unesco. ||
+      @{s12!}A catedral de Trdat continua de pé, || mesmo sem o telhado. || @{fim!}Você teria coragem de andar sozinho || por uma cidade vazia há séculos? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

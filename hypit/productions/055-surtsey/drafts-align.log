@@ -1,0 +1,19 @@
+✓ Build submitted
+
+  Build   bld_20261224T125037335Z_5526333555
+  Target  voz.alignment
+  Work    4 requests
+
+Following accepted work. Ctrl-C stops watching; the Build continues.
+  · Working · 0/4 steps complete · 0s
+  · Working · 2/4 steps complete · 5s
+  · Working · 3/4 steps complete · 10s
+  · Working · 3/4 steps complete · 41s
+  · Working · 3/4 steps complete · 1 Transcribing and aligning words · 46s
+  · Working · 4/4 steps complete · 1m 09s
+✓ Build complete
+
+  Build  bld_20261224T125037335Z_5526333555
+
+Inspect  hypit inspect bld_20261224T125037335Z_5526333555 --project /home/user/arquivo-oculto01/hypit
+Export   hypit get bld_20261224T125037335Z_5526333555 --output voz.alignment --project /home/user/arquivo-oculto01/hypit --to <path>

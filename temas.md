@@ -57,6 +57,9 @@
 | 052 | Pororoca (Amazonia), 23/12 12h | hypit/productions/052-pororoca |
 | 053 | Luzes de Marfa (Texas), 23/12 18h | hypit/productions/053-luzes-de-marfa |
 | 054 | Derinkuyu (Turquia), 23/12 21h | hypit/productions/054-derinkuyu |
+| 055 | Ilha de Surtsey (Islandia, 1963), 24/12 12h | hypit/productions/055-surtsey |
+| 056 | Cratera de Vargeao (SC), 24/12 18h | hypit/productions/056-cratera-de-vargeao |
+| 057 | Ani, a capital abandonada (Turquia), 24/12 21h | hypit/productions/057-ani |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
@@ -65,8 +68,9 @@
 - Ponte dos cachorros de Overtoun (Escocia)
 - Cidade de Pripyat depois de Chernobyl (1986)
 - Moais da Ilha de Pascoa (Chile)
-- Cidade de Ani, a capital abandonada (Turquia)
-- Mapa de Piri Reis (1513)
-- Cratera de Vargeao (SC)
-- Ilha da Trindade (ES)
-- Ilha de Surtsey (Islandia, 1963)
+- Sino de Kolokol, o Tsar dos sinos (Russia)
+- Ilha de Socotra e as arvores de sangue de dragao (Iemen)
+- Cidade fantasma de Kolmanskop (Namibia)
+- Gruta do Janelão e o Peruaçu (MG)
+- Lago Natron, que deixa animais petrificados (Tanzania)
+- Teatro Amazonas e o ciclo da borracha (AM)

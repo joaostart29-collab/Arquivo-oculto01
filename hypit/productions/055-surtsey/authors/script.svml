@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <14 de novembro de 1963,|catorze de novembro de mil novecentos e sessenta e três,> || pescadores no sul da @{islandia!}Islândia || viram fumaça saindo do mar. ||
+      @{s02!}Não era um barco pegando fogo. || Era um @{vulcao!}vulcão, || acordando embaixo d'água. ||
+      @{s03!}No dia seguinte, || uma @{ilha!}ilha nova || já estava acima das ondas. || @{surtsey!}Ganhou o nome de Surtsey. ||
+      @{s04!}A erupção durou @{anos!}mais de três anos e meio, || até junho de <1967.|mil novecentos e sessenta e sete.> ||
+      @{s05!}No fim, a ilha tinha cerca de @{area!}<2,7 km².|dois vírgula sete quilômetros quadrados.> || Terra preta, || quente, || sem nenhum ser vivo. ||
+      @{s06!}Então os cientistas decidiram deixar a ilha @{sozinha!}sozinha. || Em <1965,|mil novecentos e sessenta e cinco,> ela virou reserva, || e até hoje só @{pesquisadores!}pesquisadores podem pisar lá. ||
+      @{s07!}Era a chance de ver a vida chegando || a um pedaço de terra novo, || @{zero!}a partir do zero. ||
+      @{s08!}Em <1964,|mil novecentos e sessenta e quatro,> apareceram @{algas!}algas microscópicas na praia. || No ano seguinte, || a primeira @{planta!}planta, || uma eruca-marinha. ||
+      @{s09!}Nos primeiros vinte anos, || @{vinte!}vinte espécies de plantas foram vistas na ilha. || Só dez conseguiram ficar. ||
+      @{s10!}O primeiro @{arbusto!}arbusto só apareceu em <1998.|mil novecentos e noventa e oito.> || @{unesco!}Em <2008,|dois mil e oito,> Surtsey entrou para o Patrimônio Mundial da Unesco. ||
+      @{s11!}Só que o mar está levando Surtsey de volta. || @{metade!}A erosão já levou metade da ilha. ||
+      @{s12!}Um dia, || talvez só sobre o miolo de rocha mais dura. || @{fim!}Se você pudesse pisar em Surtsey, || o que ia querer ver primeiro? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
