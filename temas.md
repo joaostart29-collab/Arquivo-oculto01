@@ -60,6 +60,9 @@
 | 055 | Ilha de Surtsey (Islandia, 1963), 24/12 12h | hypit/productions/055-surtsey |
 | 056 | Cratera de Vargeao (SC), 24/12 18h | hypit/productions/056-cratera-de-vargeao |
 | 057 | Ani, a capital abandonada (Turquia), 24/12 21h | hypit/productions/057-ani |
+| 058 | Lago Natron (Tanzania), 25/12 12h | hypit/productions/058-lago-natron |
+| 059 | Sino Tsar (Kremlin, 1735), 25/12 18h | hypit/productions/059-sino-tsar |
+| 060 | Gruta do Janelao e a Perna da Bailarina (MG), 25/12 21h | hypit/productions/060-gruta-do-janelao |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
@@ -68,9 +71,9 @@
 - Ponte dos cachorros de Overtoun (Escocia)
 - Cidade de Pripyat depois de Chernobyl (1986)
 - Moais da Ilha de Pascoa (Chile)
-- Sino de Kolokol, o Tsar dos sinos (Russia)
 - Ilha de Socotra e as arvores de sangue de dragao (Iemen)
 - Cidade fantasma de Kolmanskop (Namibia)
-- Gruta do Janelão e o Peruaçu (MG)
-- Lago Natron, que deixa animais petrificados (Tanzania)
 - Teatro Amazonas e o ciclo da borracha (AM)
+- Cachoeira de Sangue (Blood Falls, Antartida)
+- Centralia, a cidade com fogo embaixo do chao (EUA)
+- Poco Encantado (Chapada Diamantina, BA)

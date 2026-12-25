@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Na @{tanzania!}Tanzânia, || perto da fronteira com o Quênia, || existe um lago onde aves mortas || parecem @{pedra!}estátuas de pedra. ||
+      @{s02!}É o lago @{natron!}Natron. || A água pode chegar a @{ph!}<pH 10,5,|pê agá dez e meio,> || quase tão alcalina quanto amônia. ||
+      @{s03!}O lago é raso. || Nas épocas mais quentes, || a água pode chegar a @{sessenta!}<60 graus.|sessenta graus.> ||
+      @{s04!}E tem a cor. || Em partes do lago, || a água fica @{vermelha!}vermelha. || Quem pinta são micróbios que gostam de sal, || com pigmentos dentro das células. ||
+      @{s05!}O sal vem de um vulcão. || O <Ol Doinyo Lengai,|@{vulcao!}Ól Doínho Lengái,> || a uns <20 quilômetros|vinte quilômetros> ao sul, || solta carbonato de sódio, || que chega ao lago por fontes quentes. ||
+      @{s06!}Esse sal é o @{natrao!}natrão, || o mesmo que os egípcios usavam || para secar as @{mumias!}múmias. ||
+      @{s07!}Na margem, o fotógrafo <Nick Brandt|@{brandt!}Nik Brént> || encontrou aves e morcegos mortos, || secos e duros. ||
+      @{s08!}Ele colocou os bichos @{pose!}em pose, || em galhos e pedras, || e fotografou. || As fotos saíram num livro de @{livro!}<2013.|dois mil e treze.> ||
+      @{s09!}As imagens rodaram a internet || como o lago que @{transforma!}transforma animais em pedra. || Não é bem assim. ||
+      @{s10!}O sal não mata na hora. || Ele @{seca!}seca e conserva o corpo || depois da morte, || sem deixar apodrecer. || <Brandt|Brént> acha que a água espelhada confunde as aves, || mas é uma hipótese. ||
+      @{s11!}E é ali que nascem os @{flamingos!}flamingos-pequenos. || Mais de <2 milhões|dois milhões> usam o lago para se reproduzir. || A pele grossa das pernas aguenta a água. ||
+      @{s12!}O lago que conserva os mortos || é o berçário de @{vida!}milhões de aves. || @{fim!}Você teria coragem de pôr a mão nessa água? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

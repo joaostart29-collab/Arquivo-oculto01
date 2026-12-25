@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Dentro do @{kremlin!}Kremlin, em Moscou, || fica o maior sino do mundo. || E ele @{nunca!}nunca tocou. ||
+      @{s02!}É o @{tsar!}Sino Tsar. || Pesa cerca de @{peso!}<202 toneladas,|duzentas e duas toneladas,> || tem mais de seis metros de altura || e seis e meio de largura. ||
+      @{s03!}Quem mandou fazer || foi a imperatriz <Anna Ivanovna|@{anna!}Ana Ivánovna>, || em <1730.|mil setecentos e trinta.> ||
+      @{s04!}O trabalho ficou com o fundidor <Ivan Motorin|@{ivan!}Ivan Motôrin> || e o filho, @{mikhail!}Mikhail. || Cavaram um poço fundo || e fundiram o sino ali dentro, || no chão do Kremlin. ||
+      @{s05!}Ivan morreu em <1735,|mil setecentos e trinta e cinco,> || antes de ver a obra pronta. || Mikhail continuou. || Em @{novembro!}novembro daquele ano, || o sino ficou pronto. ||
+      @{s06!}Ainda faltava o acabamento. || O sino seguia no poço, || cercado por uma estrutura de @{madeira!}madeira. ||
+      @{s07!}Em maio de @{incendio!}<1737,|mil setecentos e trinta e sete,> || um incêndio enorme tomou o Kremlin. || A madeira em volta do sino @{fogo!}pegou fogo. ||
+      @{s08!}Segundo o relato mais conhecido, || jogaram @{agua!}água fria para apagar. || O metal quente levou um choque de temperatura || e @{rachou!}rachou. ||
+      @{s09!}Um pedaço de cerca de @{pedaco!}<11,5 toneladas|onze toneladas e meia> || se soltou. || Com isso, o sino nunca pôde ser pendurado. ||
+      @{s10!}Ficou quase @{cem!}cem anos no fundo do poço. || Só em <1836,|mil oitocentos e trinta e seis,> || o arquiteto <Auguste de Montferrand|@{montferrand!}Ogúste de Monferrã> || conseguiu tirar o sino de lá. ||
+      @{s11!}Ele foi posto num @{pedestal!}pedestal, || com o pedaço quebrado ao lado. || Está assim até hoje. ||
+      @{s12!}Duzentas toneladas de bronze || que @{silencio!}nunca fizeram um som. || @{fim!}Você consertaria o sino || ou deixaria como está? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

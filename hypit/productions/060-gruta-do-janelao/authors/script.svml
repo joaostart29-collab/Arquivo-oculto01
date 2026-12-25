@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No norte de @{minas!}Minas Gerais, || tem uma caverna com uma pedra pendurada no teto || da altura de um @{predio!}prédio de nove andares. ||
+      @{s02!}É a @{janelao!}Gruta do Janelão, || no @{parque!}Parque Nacional Cavernas do Peruaçu, || em @{januaria!}Januária. ||
+      @{s03!}A pedra tem nome: || @{bailarina!}Perna da Bailarina. || É uma estalactite de cerca de @{vinteoito!}<28 metros.|vinte e oito metros.> ||
+      @{s04!}O nome vem do formato, || que lembra uma @{perna!}perna esticada. || Ela é considerada a maior estalactite do mundo. ||
+      @{s05!}Estalactite é a que desce do teto. || Ela cresce @{gota!}gota a gota, || com o calcário que a água deixa para trás. || Leva milhares de anos. ||
+      @{s06!}E a gruta é gigante. || São <4,7 quilômetros|quatro vírgula sete quilômetros> de caverna, || com galerias de mais de @{cem!}cem metros de altura. ||
+      @{s07!}No teto existem @{claraboias!}buracos enormes, || as claraboias. || Por eles, a @{luz!}luz do sol entra || e ilumina o fundo da caverna. ||
+      @{s08!}Lá embaixo corre o @{rio!}rio Peruaçu, || o mesmo que foi cavando a rocha || ao longo de muito tempo. ||
+      @{s09!}Nas paredes das cavernas do parque || tem @{pinturas!}pinturas rupestres || de milhares de anos. ||
+      @{s10!}Em julho de <2025,|dois mil e vinte e cinco,> || a @{unesco!}Unesco declarou o parque Patrimônio Mundial Natural. || A votação foi @{unanime!}unânime. ||
+      @{s11!}Dá para visitar, || mas só com @{guia!}guia credenciado. || Cerca de um quilômetro e meio da gruta tem luz natural || e fica aberto ao público. ||
+      @{s12!}O resto da caverna || continua no @{escuro!}escuro total. || @{fim!}Você entraria na parte escura || da Gruta do Janelão? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
