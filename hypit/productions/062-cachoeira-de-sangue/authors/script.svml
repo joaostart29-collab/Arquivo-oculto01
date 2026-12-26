@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Na @{antartida!}Antártida, || uma geleira solta uma água @{vermelha!}vermelha como sangue. ||
+      @{s02!}O lugar ganhou o nome de @{blood!}Cachoeira de Sangue. || Fica na ponta da geleira @{taylor!}<Taylor,|Têilor,> || nos Vales Secos. ||
+      @{s03!}Quem viu primeiro foi o geólogo australiano || @{griffith!}<Griffith Taylor,|Grífit Têilor,> || em <1911.|mil novecentos e onze.> ||
+      @{s04!}Ele achou que a cor vinha de @{algas!}algas vermelhas. || A explicação parecia boa, || mas @{errada!}estava errada. ||
+      @{s05!}Embaixo da geleira, || sob uns @{quatrocentos!}<400 metros|quatrocentos metros> de gelo, || existe um reservatório de água muito salgada, || presa ali há muito tempo. ||
+      @{s06!}Essa água tem o @{dobro!}dobro do sal do mar. || Por isso, || mesmo a <7 graus negativos,|sete graus negativos,> || ela @{congela!}não congela. ||
+      @{s07!}E ela é cheia de @{ferro!}ferro dissolvido. || Enquanto está lá embaixo, longe do ar, || a água não fica vermelha. ||
+      @{s08!}Quando sai pela rachadura e encontra o @{oxigenio!}oxigênio, || o ferro @{enferruja!}enferruja. || É a mesma reação de um prego velho. ||
+      @{s09!}Em <2023,|dois mil e vinte e três,> || pesquisadores da universidade @{hopkins!}<Johns Hopkins|Djons Rópkins> || viram que o vermelho vem de @{nano!}esferas minúsculas de ferro. ||
+      @{s10!}E tem vida ali. || Na água presa embaixo do gelo, || vivem @{microbios!}micróbios || que aguentam o escuro total, || o frio e quase nenhum oxigênio. ||
+      @{s11!}Por isso, || a cachoeira interessa a quem procura @{vida!}vida fora da Terra, || em lugares gelados, || onde a luz do sol nunca chega. ||
+      @{s12!}Uma cachoeira que parece sangue || e é feita de @{ferrugem!}ferrugem. || @{fim!}Você já tinha ouvido falar || da Cachoeira de Sangue? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Na @{bahia!}Bahia, || existe um lago dentro de uma caverna || que fica @{azul!}azul quando o sol entra. ||
+      @{s02!}É o @{poco!}Poço Encantado, || em @{itaete!}Itaetê, || na borda leste da @{chapada!}Chapada Diamantina. ||
+      @{s03!}O lago fica no fundo de uma gruta. || A água tem cerca de @{sessentaum!}<61 metros|sessenta e um metros> de profundidade. ||
+      @{s04!}Na maior parte do tempo, || a gruta fica na @{penumbra!}penumbra, || e o lago parece só uma mancha escura lá embaixo. ||
+      @{s05!}Mas entre @{abril!}abril e setembro, || em dias de sol, || um @{raio!}feixe de luz entra por uma abertura da caverna || e atravessa a água. ||
+      @{s06!}Isso acontece mais ou menos entre as @{dez!}dez da manhã || e uma e meia da tarde. || Se o dia estiver nublado, || não tem raio. ||
+      @{s07!}Quando a luz bate, || a água cristalina fica de um @{forte!}azul forte, || e o fundo aparece. ||
+      @{s08!}Nessa água vive um @{bagre!}bagre cego, || sem cor no corpo, || adaptado à escuridão. ||
+      @{s09!}Por isso, || o @{banho!}banho é proibido. || Ninguém entra na água || e o visitante não chega nem perto da margem. ||
+      @{s10!}Em <2007,|dois mil e sete,> || a gruta chegou a ser @{fechada!}fechada para visitação. || Depois, foi reaberta. ||
+      @{s11!}Hoje o Poço Encantado || é uma das paradas mais conhecidas da Chapada. || Muita gente faz a viagem @{so!}só para ver o raio de luz. ||
+      @{s12!}Um lago que passa quase o ano inteiro escondido || e mostra a cor @{horas!}poucas horas por dia. || @{fim!}Você iria até a Bahia || para ver o Poço Encantado? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

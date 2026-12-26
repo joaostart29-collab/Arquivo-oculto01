@@ -63,6 +63,9 @@
 | 058 | Lago Natron (Tanzania), 25/12 12h | hypit/productions/058-lago-natron |
 | 059 | Sino Tsar (Kremlin, 1735), 25/12 18h | hypit/productions/059-sino-tsar |
 | 060 | Gruta do Janelao e a Perna da Bailarina (MG), 25/12 21h | hypit/productions/060-gruta-do-janelao |
+| 061 | Kolmanskop, a cidade do diamante (Namibia), 26/12 12h | hypit/productions/061-kolmanskop |
+| 062 | Cachoeira de Sangue (Antartida), 26/12 18h | hypit/productions/062-cachoeira-de-sangue |
+| 063 | Poco Encantado (Chapada Diamantina, BA), 26/12 21h | hypit/productions/063-poco-encantado |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
@@ -72,8 +75,8 @@
 - Cidade de Pripyat depois de Chernobyl (1986)
 - Moais da Ilha de Pascoa (Chile)
 - Ilha de Socotra e as arvores de sangue de dragao (Iemen)
-- Cidade fantasma de Kolmanskop (Namibia)
 - Teatro Amazonas e o ciclo da borracha (AM)
-- Cachoeira de Sangue (Blood Falls, Antartida)
 - Centralia, a cidade com fogo embaixo do chao (EUA)
-- Poco Encantado (Chapada Diamantina, BA)
+- Lago Hillier, o lago cor-de-rosa (Australia)
+- Cidade de Hashima, a ilha de concreto (Japao)
+- Monte Roraima e o Mundo Perdido (RR)

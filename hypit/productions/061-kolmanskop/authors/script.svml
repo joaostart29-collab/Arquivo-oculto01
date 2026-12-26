@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No deserto da @{namibia!}Namíbia, || tem uma cidade onde a areia entra pelas portas || e enche as casas até a @{janela!}metade da parede. ||
+      @{s02!}É @{kolmanskop!}<Kolmanskop,|Kólmanskop,> || perto do porto de @{luderitz!}<Lüderitz.|Lúderits.> || Ninguém mora lá há setenta anos. ||
+      @{s03!}O nome vem de um condutor de carroça, || @{coleman!}<Johnny Coleman.|Djóni Côlman.> || Em <1905,|mil novecentos e cinco,> || numa tempestade de areia, || ele teve que @{abandonar!}abandonar a carroça ali perto. ||
+      @{s04!}Em <1908,|mil novecentos e oito,> || um trabalhador da ferrovia, || @{lewala!}<Zacharias Lewala,|Zacarias Leuála,> || achou uma pedra brilhando no chão. || @{diamante!}Era um diamante. ||
+      @{s05!}Ele mostrou ao chefe, || e a notícia correu. || Em pouco tempo, || aquele pedaço de deserto virou uma @{corrida!}corrida atrás de diamantes. ||
+      @{s06!}Os alemães, que dominavam a região, || ergueram uma @{cidade!}cidade inteira no meio da areia. || No auge, viviam ali cerca de @{mil!}mil pessoas. ||
+      @{s07!}Tinha hospital, || salão de festas, || pista de boliche || e uma @{gelo!}fábrica de gelo, || que entregava uma barra por dia em cada casa. ||
+      @{s08!}O hospital teve um dos primeiros @{raiox!}aparelhos de raio-x da África. || Há quem diga que ele servia || para ver se algum trabalhador tinha engolido diamante. ||
+      @{s09!}Em <1912,|mil novecentos e doze,> || a região tirou da areia cerca de @{milhao!}um milhão de quilates. ||
+      @{s10!}Só que em <1928,|mil novecentos e vinte e oito,> || acharam jazidas muito mais ricas || lá no sul, perto do @{orange!}rio Orange. || As pessoas foram embora aos poucos. ||
+      @{s11!}Em <1956,|mil novecentos e cinquenta e seis,> || os últimos moradores saíram. || Desde então, quem @{areia!}ocupa as casas é a areia. ||
+      @{s12!}Hoje a cidade recebe turistas || que andam por salas @{cheias!}cheias de areia. || @{fim!}Você passaria uma noite || em Kolmanskop? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
