@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Perto de @{nagasaki!}<Nagasaki,|Nagassáqui,> no Japão, || tem uma ilha coberta de @{predios!}prédios de concreto || que, de longe, parece um @{navio!}navio de guerra. ||
+      @{s02!}Por isso ela ganhou o apelido de @{gunkanjima!}<Gunkanjima,|Gunkandjíma,> || a ilha do navio de guerra. || O nome @{hashima!}oficial é <Hashima.|Rachíma.> ||
+      @{s03!}Embaixo do mar, ali, || tinha @{carvao!}carvão. || Em <1890,|mil oitocentos e noventa,> || a empresa @{mitsubishi!}<Mitsubishi|Mitsubíchi> comprou a ilha || e cavou minas por baixo do fundo do mar. ||
+      @{s04!}Para caber mais gente, || a ilha foi aumentada com @{aterro!}aterros || e cercada por @{muros!}muros contra as ondas. ||
+      @{s05!}Em <1916,|mil novecentos e dezesseis,> || a Mitsubishi ergueu ali || o @{primeiro!}primeiro grande prédio de apartamentos || de concreto armado do Japão, || com sete andares. ||
+      @{s06!}O concreto ajudava a aguentar os @{tufoes!}tufões, || que batem forte naquela parte do Japão. || Os prédios foram subindo || um colado no outro. ||
+      @{s07!}Em <1959,|mil novecentos e cinquenta e nove,> || moravam ali @{cincomil!}<5.259 pessoas.|cinco mil, duzentas e cinquenta e nove pessoas.> || Segundo a própria Mitsubishi, || era @{nove!}nove vezes a densidade de Tóquio. ||
+      @{s08!}Tinha @{escola!}escola, || hospital || e moradia para as famílias dos mineiros, || tudo espremido num pedaço de @{rocha!}rocha no meio do mar. ||
+      @{s09!}A ilha também guarda uma história pesada. || Durante a @{guerra!}Segunda Guerra, || trabalhadores coreanos e chineses foram levados para lá || e @{forcados!}obrigados a trabalhar nas minas. ||
+      @{s10!}Depois, o Japão foi trocando o carvão pelo @{petroleo!}petróleo. || Em janeiro de <1974,|mil novecentos e setenta e quatro,> || a mina @{fechou!}fechou, || e em abril a ilha já estava vazia. ||
+      @{s11!}Os prédios ficaram largados ao vento e ao sal. || Em <2009,|dois mil e nove,> || começaram as @{visitas!}visitas de turistas, || e em <2015|dois mil e quinze> || a ilha entrou na lista de @{unesco!}patrimônio mundial da Unesco. ||
+      @{s12!}Ela ainda serviu de modelo para o @{vilao!}esconderijo do vilão || num filme do <007,|zero zero sete,> Operação Skyfall. || @{fim!}Você teria coragem || de andar por Hashima? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

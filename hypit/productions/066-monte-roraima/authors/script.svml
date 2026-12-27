@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No extremo norte do @{brasil!}Brasil, || existe uma montanha com o topo @{plano!}plano, || como uma mesa enorme acima das nuvens. ||
+      @{s02!}É o @{roraima!}Monte Roraima. || Ele tem cerca de @{altura!}<2.810 metros|dois mil, oitocentos e dez metros> de altitude || e fica na @{fronteira!}fronteira entre Brasil, Venezuela e Guiana. ||
+      @{s03!}Esse tipo de montanha se chama @{tepui!}tepui. || As paredes de pedra sobem quase na @{vertical!}vertical, || com centenas de metros de altura. ||
+      @{s04!}As rochas do Roraima se formaram há cerca de @{bilhoes!}dois bilhões de anos. || E o topo, isolado da floresta lá embaixo, || tem @{plantas!}plantas que só existem ali. ||
+      @{s05!}Para os povos indígenas da região, || como os @{pemon!}<Pemon|Pémon> e os Macuxi, || o monte é a @{casa!}casa de <Makunaima,|Macunaíma,> || o herói criador desses povos. ||
+      @{s06!}O nome também vem da língua Pemon. || @{roroi!}<Roroi|Rorói> quer dizer azul-esverdeado, || e @{ma!}ma quer dizer grande. ||
+      @{s07!}Em <1838,|mil oitocentos e trinta e oito,> || o explorador @{schomburgk!}<Robert Schomburgk|Róbert Chômburgue> viu o monte || e escreveu que as paredes eram retas como se tivessem sido @{prumo!}feitas com prumo. ||
+      @{s08!}Só em <1884,|mil oitocentos e oitenta e quatro,> || o botânico @{thurn!}<Everard im Thurn|Éverard im Túrn> || e o agrimensor Harry Perkins || conseguiram @{topo!}chegar ao topo. ||
+      @{s09!}Em <1912,|mil novecentos e doze,> || o escritor @{doyle!}<Arthur Conan Doyle|Ártur Cônan Dóil> || lançou o livro @{mundo!}O Mundo Perdido, || sobre um planalto isolado onde ainda viviam dinossauros. ||
+      @{s10!}Doyle nunca escreveu o nome Roraima no livro. || Mas os relatos sobre o monte @{inspiracao!}estão entre as inspirações mais citadas da história. ||
+      @{s11!}No lado brasileiro, || o monte fica no @{parque!}Parque Nacional do Monte Roraima, || criado em <1989,|mil novecentos e oitenta e nove,> || em terra do povo Ingarikó. ||
+      @{s12!}Quem sobe até o topo || costuma sair da @{venezuela!}Venezuela, || numa caminhada de vários dias. || @{fim!}Você encararia a subida || do Monte Roraima? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

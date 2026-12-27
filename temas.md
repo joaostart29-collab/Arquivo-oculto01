@@ -66,6 +66,9 @@
 | 061 | Kolmanskop, a cidade do diamante (Namibia), 26/12 12h | hypit/productions/061-kolmanskop |
 | 062 | Cachoeira de Sangue (Antartida), 26/12 18h | hypit/productions/062-cachoeira-de-sangue |
 | 063 | Poco Encantado (Chapada Diamantina, BA), 26/12 21h | hypit/productions/063-poco-encantado |
+| 064 | Centralia, a cidade com fogo embaixo do chao (EUA), 27/12 12h | hypit/productions/064-centralia |
+| 065 | Hashima, a ilha de concreto (Japao), 27/12 18h | hypit/productions/065-hashima |
+| 066 | Monte Roraima e o Mundo Perdido (RR), 27/12 21h | hypit/productions/066-monte-roraima |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
@@ -76,7 +79,7 @@
 - Moais da Ilha de Pascoa (Chile)
 - Ilha de Socotra e as arvores de sangue de dragao (Iemen)
 - Teatro Amazonas e o ciclo da borracha (AM)
-- Centralia, a cidade com fogo embaixo do chao (EUA)
 - Lago Hillier, o lago cor-de-rosa (Australia)
-- Cidade de Hashima, a ilha de concreto (Japao)
-- Monte Roraima e o Mundo Perdido (RR)
+- Floresta Hoia-Baciu (Romenia)
+- Vulcao Kawah Ijen e o fogo azul (Indonesia)
+- Escadaria Selaron e o artista que a construiu (RJ)

@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Nos @{eua!}Estados Unidos, || tem uma cidade onde sai fumaça das @{rachaduras!}rachaduras do chão || e o fogo queima embaixo da terra || desde <1962.|mil novecentos e sessenta e dois.> ||
+      @{s02!}É @{centralia!}<Centralia,|Sentrália,> || na @{pensilvania!}<Pensilvânia.|Pensilvânia.> || Ela cresceu em cima de @{carvao!}minas de carvão || e chegou a ter quase três mil moradores. ||
+      @{s03!}Em maio de <1962,|mil novecentos e sessenta e dois,> || a cidade contratou bombeiros voluntários || para limpar o @{lixao!}lixão, || que ficava no buraco de uma mina antiga. || O lixo @{fogo!}pegou fogo. ||
+      @{s04!}O fogo parecia controlado. || Só que ele achou caminho pelas @{galerias!}galerias da mina || e chegou às camadas de @{camadas!}carvão embaixo da cidade. ||
+      @{s05!}Carvão embaixo da terra queima devagar, || por décadas. || Até <1978,|mil novecentos e setenta e oito,> || o governo gastou mais de @{milhoes!}três milhões de dólares || tentando apagar, sem sucesso. ||
+      @{s06!}Com os anos, || começou a sair @{fumaca!}fumaça de buracos no chão, || em quintais e na beira das ruas. ||
+      @{s07!}Em <1981,|mil novecentos e oitenta e um,> || um menino de doze anos, || @{todd!}<Todd Domboski,|Tód Dombósqui,> || estava no quintal da avó || quando o chão @{abriu!}abriu embaixo dele. ||
+      @{s08!}Ele se segurou numa @{raiz!}raiz de árvore, || até o primo puxar ele para fora. || O vapor do buraco tinha @{monoxido!}monóxido de carbono || em nível mortal. ||
+      @{s09!}Depois disso, || o caso chamou a atenção do país. || Em <1983,|mil novecentos e oitenta e três,> || o Congresso americano liberou mais de @{quarentadois!}<42 milhões de dólares|quarenta e dois milhões de dólares> || para tirar os moradores dali. ||
+      @{s10!}Mais de @{milpessoas!}mil pessoas aceitaram sair, || e cerca de @{quinhentas!}<500 construções|quinhentas construções> || foram derrubadas. ||
+      @{s11!}Um trecho da @{rodovia!}rodovia 61 começou a afundar || e foi fechado em <1993.|mil novecentos e noventa e três.> || Depois ficou coberto de @{grafite!}grafite pintado por visitantes. ||
+      @{s12!}Hoje Centralia é a cidade com @{menos!}menos gente da Pensilvânia, || e o governo do estado diz que o fogo @{continua!}continua se espalhando. || @{fim!}Você teria coragem || de visitar Centralia? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
