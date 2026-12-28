@@ -69,17 +69,20 @@
 | 064 | Centralia, a cidade com fogo embaixo do chao (EUA), 27/12 12h | hypit/productions/064-centralia |
 | 065 | Hashima, a ilha de concreto (Japao), 27/12 18h | hypit/productions/065-hashima |
 | 066 | Monte Roraima e o Mundo Perdido (RR), 27/12 21h | hypit/productions/066-monte-roraima |
+| 067 | Pavlopetri, a cidade submersa (Grecia), 28/12 12h | hypit/productions/067-pavlopetri |
+| 068 | Kawah Ijen e o fogo azul (Indonesia), 28/12 18h | hypit/productions/068-kawah-ijen |
+| 069 | Teatro Amazonas e o ciclo da borracha (AM), 28/12 21h | hypit/productions/069-teatro-amazonas |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
 - Ilha de Poveglia (Veneza)
-- Cidade submersa de Pavlopetri (Grecia)
 - Ponte dos cachorros de Overtoun (Escocia)
 - Cidade de Pripyat depois de Chernobyl (1986)
 - Moais da Ilha de Pascoa (Chile)
 - Ilha de Socotra e as arvores de sangue de dragao (Iemen)
-- Teatro Amazonas e o ciclo da borracha (AM)
 - Lago Hillier, o lago cor-de-rosa (Australia)
 - Floresta Hoia-Baciu (Romenia)
-- Vulcao Kawah Ijen e o fogo azul (Indonesia)
 - Escadaria Selaron e o artista que a construiu (RJ)
+- Deserto do Atacama florido (Chile)
+- Catacumbas de Paris (Franca)
+- Pedra Pintada e as pinturas rupestres de Roraima (RR)

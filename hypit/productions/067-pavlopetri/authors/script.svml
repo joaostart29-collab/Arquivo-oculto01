@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No sul da @{grecia!}Grécia, || a uns quatro metros de profundidade, || existe uma cidade com @{ruas!}ruas, casas e túmulos || debaixo do mar. ||
+      @{s02!}É @{pavlopetri!}<Pavlopetri,|Pavlopétri,> || na baía de Vatika, || em frente à ilha de @{elafonisos!}<Elafonisos.|Elafônissos.> || A água ali é rasa e transparente. ||
+      @{s03!}Em <1967,|mil novecentos e sessenta e sete,> || o oceanógrafo @{flemming!}<Nicholas Flemming|Nícolas Fléming> || achou paredes de pedra no fundo da baía. ||
+      @{s04!}No ano seguinte, || uma equipe da universidade de @{cambridge!}<Cambridge|Quêimbridj> || mapeou o lugar só com @{snorkel!}snorkel || e fita métrica. ||
+      @{s05!}Eles acharam pelo menos @{quinze!}quinze construções, || pátios || e ruas que ainda mostram || o desenho da cidade. ||
+      @{s06!}Em <2009,|dois mil e nove,> || o arqueólogo @{henderson!}<Jon Henderson|Djon Rênderson> || foi o primeiro em quarenta anos || a ganhar autorização do governo grego || para estudar o lugar. ||
+      @{s07!}A equipe dele, || da universidade de @{nottingham!}<Nottingham,|Nótingam,> || usou um @{scanner!}scanner acústico || para fazer um mapa digital do fundo. ||
+      @{s08!}E achou @{ceramica!}cerâmica muito mais antiga do que se imaginava. || A cidade tinha gente há cerca de @{cincomil!}cinco mil anos. ||
+      @{s09!}Isso faz de Pavlopetri || a cidade submersa @{antiga!}mais antiga que se conhece no mundo. ||
+      @{s10!}Uma das explicações mais aceitas || é que ela afundou por volta de <1000 antes de Cristo,|mil antes de Cristo,> || depois de um @{terremoto!}terremoto. ||
+      @{s11!}Hoje o lugar é @{protegido!}protegido. || Os mergulhadores não podem mexer em nada, || e as pedras continuam lá, || no fundo da baía. ||
+      @{s12!}Uma cidade inteira, || a poucos metros da @{praia!}praia, || que passou três mil anos esquecida. || @{fim!}Você mergulharia || em Pavlopetri? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

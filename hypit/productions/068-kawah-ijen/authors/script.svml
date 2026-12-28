@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Na @{indonesia!}Indonésia, || tem um vulcão que solta @{azul!}fogo azul || no meio da noite. ||
+      @{s02!}É o @{ijen!}<Kawah Ijen,|Cáua Idjên,> || na ilha de @{java!}<Java.|Djáva.> || E o azul não vem de lava. ||
+      @{s03!}Pelas rachaduras da cratera, || sai @{gas!}gás com enxofre, || muito quente. || Quando ele encontra o ar, || ele @{pega!}pega fogo. ||
+      @{s04!}A temperatura ali pode passar dos @{seiscentos!}<600 graus.|seiscentos graus.> || O enxofre queima com uma chama azul, || que só dá para ver no escuro. ||
+      @{s05!}Parte desse enxofre @{derrete!}derrete || e escorre pelas pedras ainda queimando. || Parece um rio de fogo azul. ||
+      @{s06!}No fundo da cratera, || tem um @{lago!}lago verde-azulado || com quase um quilômetro de largura. ||
+      @{s07!}Só que é um lago de @{acido!}ácido. || Na margem, o pH fica perto de <0,5.|zero vírgula cinco.> || É mais ácido que suco de limão. ||
+      @{s08!}E tem gente que trabalha ali todos os dias. || Há mais de quarenta anos, || @{mineiros!}mineiros tiram enxofre de dentro da cratera, || com as próprias mãos. ||
+      @{s09!}Cada um carrega duas cestas || com cerca de @{setenta!}setenta a noventa quilos de enxofre, || muitas vezes mais do que o próprio peso. ||
+      @{s10!}Eles sobem cerca de @{trezentos!}<300 metros|trezentos metros> até a borda || e depois descem uns @{tres!}três quilômetros || até a balança. ||
+      @{s11!}Os gases são @{venenosos!}venenosos. || Os turistas que vão ver o fogo azul || sobem de madrugada, || usando @{mascara!}máscara de gás. ||
+      @{s12!}Um fogo que parece de outro planeta || e um trabalho que quase ninguém @{aguenta!}aguentaria. || @{fim!}Você subiria || o Kawah Ijen de madrugada? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

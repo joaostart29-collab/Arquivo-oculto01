@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No meio da floresta amazônica, || em @{manaus!}Manaus, || tem um teatro de ópera || feito com materiais trazidos da @{europa!}Europa de navio. ||
+      @{s02!}É o @{teatro!}Teatro Amazonas. || A obra começou em <1884|mil oitocentos e oitenta e quatro> || e levou @{doze!}doze anos. ||
+      @{s03!}O dinheiro veio da @{borracha!}borracha. || No fim do século dezenove, || o mundo queria látex, || e Manaus estava no meio da floresta que produzia. ||
+      @{s04!}A cidade ficou @{rica!}rica de repente, || e os barões da borracha queriam || um teatro à altura da Europa. ||
+      @{s05!}O aço das estruturas veio de @{glasgow!}<Glasgow,|Glásgou,> || na Escócia. || O @{marmore!}mármore veio de Carrara, || na Itália. ||
+      @{s06!}Vieram também @{lustres!}<198 lustres|cento e noventa e oito lustres> italianos, || vidro de Murano || e móveis da França. ||
+      @{s07!}A cúpula é coberta por cerca de @{trintaseis!}<36 mil peças|trinta e seis mil peças> de cerâmica esmaltada, || trazidas da @{alsacia!}Alsácia, || nas cores da bandeira do Brasil. ||
+      @{s08!}A cortina do palco foi pintada pelo artista @{crispim!}Crispim do Amaral. || Ela mostra o @{encontro!}Encontro das Águas, || entre o rio Negro e o Solimões. ||
+      @{s09!}O teatro foi inaugurado em <31|trinta e um> de dezembro de <1896,|mil oitocentos e noventa e seis,> || no auge da @{auge!}riqueza da cidade. ||
+      @{s10!}Só que a borracha também começou a ser plantada na @{asia!}Ásia, || em fazendas organizadas. || O preço caiu, || e Manaus perdeu o dinheiro rápido. ||
+      @{s11!}O teatro @{ficou!}ficou. || Passou por reformas ao longo do século vinte || e continua de pé, || no centro de Manaus. ||
+      @{s12!}Hoje ele recebe @{opera!}óperas e concertos, || a milhares de quilômetros do mar. || @{fim!}Você já visitou || o Teatro Amazonas? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
