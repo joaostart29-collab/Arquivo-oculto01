@@ -1,0 +1,72 @@
+✓ Build submitted
+
+  Build   bld_20261229T130326504Z_003837443C
+  Target  final.video
+  Work    19 requests · 1 Output supplied by Run
+
+Following accepted work. Ctrl-C stops watching; the Build continues.
+  · Working · 0/19 steps complete · 0s
+  · Working · 16/19 steps complete · 6s
+  · Working · 16/19 steps complete · 1 starting browsers · 11s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 36/1992 frames · 16s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 82/1992 frames · 21s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 108/1992 frames · 27s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 145/1992 frames · 32s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 192/1992 frames · 37s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 225/1992 frames · 43s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 244/1992 frames · 48s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 296/1992 frames · 53s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 331/1992 frames · 59s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 344/1992 frames · 1m 05s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 387/1992 frames · 1m 10s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 434/1992 frames · 1m 15s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 465/1992 frames · 1m 21s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 486/1992 frames · 1m 26s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 546/1992 frames · 1m 31s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 573/1992 frames · 1m 37s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 601/1992 frames · 1m 42s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 656/1992 frames · 1m 48s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 703/1992 frames · 1m 54s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 718/1992 frames · 1m 59s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 778/1992 frames · 2m 04s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 813/1992 frames · 2m 10s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 836/1992 frames · 2m 15s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 896/1992 frames · 2m 20s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 931/1992 frames · 2m 25s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 955/1992 frames · 2m 31s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1014/1992 frames · 2m 36s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1050/1992 frames · 2m 42s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1067/1992 frames · 2m 47s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1120/1992 frames · 2m 53s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1164/1992 frames · 2m 58s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1180/1992 frames · 3m 03s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1222/1992 frames · 3m 08s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1270/1992 frames · 3m 13s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1295/1992 frames · 3m 19s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1329/1992 frames · 3m 24s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1387/1992 frames · 3m 30s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1413/1992 frames · 3m 35s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1443/1992 frames · 3m 41s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1497/1992 frames · 3m 46s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1527/1992 frames · 3m 52s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1558/1992 frames · 3m 58s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1618/1992 frames · 4m 03s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1653/1992 frames · 4m 09s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1671/1992 frames · 4m 14s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1731/1992 frames · 4m 19s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1763/1992 frames · 4m 24s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1792/1992 frames · 4m 30s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1851/1992 frames · 4m 35s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1884/1992 frames · 4m 41s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1915/1992 frames · 4m 46s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1955/1992 frames · 4m 52s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 1984/1992 frames · 4m 58s
+  · Working · 17/19 steps complete · 1 encoding video · 5m 04s
+  · Working · 17/19 steps complete · 1 storing output · 5m 13s
+  · Working · 18/19 steps complete · 5m 19s
+✓ Build complete
+
+  Build  bld_20261229T130326504Z_003837443C
+
+Inspect  hypit inspect bld_20261229T130326504Z_003837443C --project /home/user/arquivo-oculto01/hypit
+Export   hypit get bld_20261229T130326504Z_003837443C --output final.video --project /home/user/arquivo-oculto01/hypit --to <path>

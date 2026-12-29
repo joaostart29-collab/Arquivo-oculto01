@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No @{rio!}Rio de Janeiro, || tem uma escada com mais de @{doismil!}<2 mil azulejos|dois mil azulejos> || vindos de mais de @{sessenta!}sessenta países. ||
+      @{s02!}É a @{escadaria!}Escadaria Selarón, || que liga a @{lapa!}Lapa a Santa Teresa. || São <215 degraus|duzentos e quinze degraus> || em cerca de <125 metros.|cento e vinte e cinco metros.> ||
+      @{s03!}Quem fez foi um artista chileno, @{jorge!}<Jorge Selarón,|Rórre Selarón,> || nascido em <1947.|mil novecentos e quarenta e sete.> ||
+      @{s04!}Antes do Rio, || ele viveu e trabalhou em mais de @{cinquenta!}cinquenta países. || Em <1983,|mil novecentos e oitenta e três,> || chegou à cidade e @{ficou!}ficou de vez. ||
+      @{s05!}Em <1990,|mil novecentos e noventa,> || a escada na frente da casa dele || estava @{estragada!}toda estragada. || Ele resolveu reformar. ||
+      @{s06!}Começou com @{cacos!}cacos de azulejo || achados em obras e no lixo da cidade, || nas cores da @{bandeira!}bandeira: || verde, amarelo e azul. ||
+      @{s07!}Ele chamava a obra de @{homenagem!}homenagem ao povo brasileiro. || E pagava tudo vendendo os próprios @{quadros!}quadros. ||
+      @{s08!}Com o tempo, || @{turistas!}turistas começaram a mandar azulejos || do mundo inteiro. || Foi assim que a escada juntou tantos países. ||
+      @{s09!}Uns @{trezentos!}trezentos azulejos foram pintados por ele, || com a mesma figura: || uma mulher africana @{gravida!}grávida. || Ele nunca explicou o motivo. ||
+      @{s10!}A escada apareceu em clipes do @{u2!}<U2|Iú Tú> || e do <Snoop Dogg|Snúp Dóg> || com o <Pharrell.|Férrel.> || Em <2005,|dois mil e cinco,> || Selarón virou @{cidadao!}cidadão honorário do Rio. ||
+      @{s11!}Ele dizia que a obra || nunca ia ficar @{pronta!}pronta. || E trocou azulejos até morrer, || em janeiro de <2013,|dois mil e treze,> || aos <65 anos.|sessenta e cinco anos.> ||
+      @{s12!}Uma escada @{velha!}velha || que virou cartão-postal do Rio. || @{fim!}Que país você ia procurar || nos azulejos? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

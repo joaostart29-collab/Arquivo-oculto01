@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Uns @{vinte!}<20 metros|vinte metros> abaixo das ruas de @{paris!}Paris, || estão os ossos || de mais de @{seis!}seis milhões de pessoas. ||
+      @{s02!}São as @{catacumbas!}Catacumbas de Paris. || Elas ficam em antigas @{pedreiras!}pedreiras, || de onde saiu a pedra || que construiu a cidade. ||
+      @{s03!}Os túneis somam mais de @{trezentos!}<300 quilômetros.|trezentos quilômetros.> || E Paris foi crescendo || bem em cima deles. ||
+      @{s04!}Em <1774,|mil setecentos e setenta e quatro,> || o chão de uma rua chamada @{enfer!}<Rue d'Enfer,|Ri danfér,> || a rua do Inferno, || @{desabou!}desabou e engoliu casas. ||
+      @{s05!}Na mesma época, || os @{cemiterios!}cemitérios da cidade estavam lotados. || No maior deles, o dos @{inocentes!}Inocentes, || os vizinhos reclamavam do cheiro. ||
+      @{s06!}A saída foi levar os ossos || para debaixo da terra. || Em @{abril!}abril de <1786,|mil setecentos e oitenta e seis,> || as pedreiras viraram o @{ossuario!}ossuário de Paris. ||
+      @{s07!}As mudanças eram feitas à @{noite!}noite, || em carroças, || e a maior parte terminou em <1814.|mil oitocentos e catorze.> ||
+      @{s08!}No começo, os ossos eram só @{jogados!}jogados lá dentro. || Por volta de <1810,|mil oitocentos e dez,> || o inspetor @{thury!}<Héricart de Thury|Erricár de Tirí> || montou @{paredes!}paredes de crânios e ossos. ||
+      @{s09!}Na entrada do ossuário, || uma @{placa!}placa avisa: || Pare! || Aqui é o império da Morte. ||
+      @{s10!}Em <1793,|mil setecentos e noventa e três,> || um porteiro chamado @{aspairt!}<Philibert Aspairt|Filiber Asper> || se perdeu nos túneis. || O @{tumulo!}túmulo dele, lá embaixo, || diz que ele foi achado onze anos depois. ||
+      @{s11!}Hoje o passeio aberto ao público || tem cerca de um quilômetro e meio. || Desde <1955,|mil novecentos e cinquenta e cinco,> || entrar no resto dos túneis é @{proibido!}proibido sem autorização. ||
+      @{s12!}Seis milhões de pessoas, || num lugar que virou @{passeio!}passeio turístico. || @{fim!}Você teria coragem || de descer lá? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

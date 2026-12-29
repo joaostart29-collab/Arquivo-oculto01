@@ -72,6 +72,9 @@
 | 067 | Pavlopetri, a cidade submersa (Grecia), 28/12 12h | hypit/productions/067-pavlopetri |
 | 068 | Kawah Ijen e o fogo azul (Indonesia), 28/12 18h | hypit/productions/068-kawah-ijen |
 | 069 | Teatro Amazonas e o ciclo da borracha (AM), 28/12 21h | hypit/productions/069-teatro-amazonas |
+| 070 | Catacumbas de Paris (Franca), 29/12 12h | hypit/productions/070-catacumbas-de-paris |
+| 071 | Lago Hillier, o lago cor-de-rosa (Australia), 29/12 18h | hypit/productions/071-lago-hillier |
+| 072 | Escadaria Selaron e o artista que a construiu (RJ), 29/12 21h | hypit/productions/072-escadaria-selaron |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
@@ -80,9 +83,9 @@
 - Cidade de Pripyat depois de Chernobyl (1986)
 - Moais da Ilha de Pascoa (Chile)
 - Ilha de Socotra e as arvores de sangue de dragao (Iemen)
-- Lago Hillier, o lago cor-de-rosa (Australia)
 - Floresta Hoia-Baciu (Romenia)
-- Escadaria Selaron e o artista que a construiu (RJ)
 - Deserto do Atacama florido (Chile)
-- Catacumbas de Paris (Franca)
 - Pedra Pintada e as pinturas rupestres de Roraima (RR)
+- Salar de Uyuni, o espelho do ceu (Bolivia)
+- Rio Tinto, o rio vermelho (Espanha)
+- Gruta de Maquine e o naturalista Peter Lund (MG)

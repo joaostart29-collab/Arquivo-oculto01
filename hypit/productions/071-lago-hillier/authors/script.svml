@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Numa ilha da @{australia!}Austrália, || tem um lago @{rosa!}cor-de-rosa || do lado de um mar azul. ||
+      @{s02!}É o @{hillier!}<Lago Hillier,|Lago Rílier,> || na @{middle!}<Middle Island,|Mídou Áilend,> || a maior ilha do arquipélago de <Recherche,|Rechérche,> || no sul da Austrália Ocidental. ||
+      @{s03!}Ele tem uns @{seiscentos!}<600 metros|seiscentos metros> de comprimento. || E só uma faixa estreita de @{areia!}areia e mato || separa o lago do oceano. ||
+      @{s04!}O primeiro registro escrito é do navegador inglês @{flinders!}<Matthew Flinders,|Méfiu Flínders,> || em janeiro de <1802.|mil oitocentos e dois.> ||
+      @{s05!}Ele deu ao lago o nome de @{william!}<William Hillier,|Uíliam Rílier,> || um marinheiro do navio dele || que morreu durante a viagem. ||
+      @{s06!}A água é muito mais @{salgada!}salgada que a do mar. || Por muito tempo, || a cor foi explicada por uma @{alga!}alga, || a <Dunaliella salina.|Dunaliéla salína.> ||
+      @{s07!}Em <2015,|dois mil e quinze,> || cientistas tiraram @{amostras!}amostras do lago || e leram o DNA || de tudo o que vivia ali. ||
+      @{s08!}Um terço do DNA era de uma única @{bacteria!}bactéria, || a <Salinibacter ruber.|Salinibácter rúber.> || Ela fabrica um @{pigmento!}pigmento vermelho. ||
+      @{s09!}Hoje se sabe que a cor vem de uma @{mistura!}mistura de micróbios || que aguentam muito sal. || A alga também ajuda. ||
+      @{s10!}Só que em <2025,|dois mil e vinte e cinco,> || o lago @{perdeu!}perdeu boa parte do rosa. || Muita @{chuva!}chuva diluiu o sal da água. ||
+      @{s11!}Os cientistas disseram que a mudança deve ser @{temporaria!}temporária. || Quando a água @{evaporar!}evaporar e o sal subir, || a cor tende a voltar. ||
+      @{s12!}Um lago que @{depende!}depende do sal || para ter a cor que deixou ele famoso. || @{fim!}Você acha que o rosa || volta? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
