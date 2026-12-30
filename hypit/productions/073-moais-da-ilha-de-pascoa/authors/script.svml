@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Numa ilha perdida no @{pacifico!}Pacífico, || há quase @{novecentas!}novecentas estátuas de pedra. || A mais alta que ficou de pé || tem quase @{dez!}dez metros. ||
+      @{s02!}São os @{moais!}moais da Ilha de Páscoa, || ou @{rapanui!}<Rapa Nui,|Rápa Núi,> || como dizem os moradores. || A ilha é do @{chile!}Chile, || a mais de <3.500 quilômetros|três mil e quinhentos quilômetros> || do continente. ||
+      @{s03!}O nome Páscoa veio do holandês @{roggeveen!}<Jacob Roggeveen.|Iácob Rórrevên.> || Ele chegou à ilha || num @{domingo!}domingo de Páscoa, || em <1722.|mil setecentos e vinte e dois.> ||
+      @{s04!}Quase todos saíram de uma só @{pedreira!}pedreira, || a cratera do vulcão @{raraku!}<Rano Raraku.|Râno Rarácu.> || A rocha é @{cinza!}cinza vulcânica endurecida. ||
+      @{s05!}A arqueóloga @{tilburg!}<Jo Anne Van Tilburg|Djôu Én Ven Tílburg> || contou <887|oitocentos e oitenta e sete> moais. || Quase @{metade!}metade || nunca saiu da pedreira. ||
+      @{s06!}Lá ainda está o moai chamado @{gigante!}Gigante, || inacabado, || com uns @{vinte!}<21 metros.|vinte e um metros.> || Ele nunca foi solto da rocha. ||
+      @{s07!}Como levar @{toneladas!}toneladas de pedra || até a beira do mar? || A tradição de Rapa Nui responde: || os moais @{andaram!}andaram até lá. ||
+      @{s08!}Em <2012,|dois mil e doze,> || os arqueólogos @{hunt!}<Terry Hunt|Téri Rânt> || e <Carl Lipo|Cárl Lípou> || testaram a ideia || com uma @{replica!}réplica de cinco toneladas. ||
+      @{s09!}Com @{tres!}três cordas, || @{dezoito!}dezoito pessoas balançavam a estátua || de um lado para o outro. || E ela ia @{andando!}andando para a frente. ||
+      @{s10!}Em @{quarenta!}quarenta minutos, || a réplica andou @{cem!}cem metros. || Em <2025,|dois mil e vinte e cinco,> || eles publicaram um @{estudo!}estudo || sobre a física do movimento. ||
+      @{s11!}Van Tilburg não se convenceu. || Ela chamou o teste de @{exibicao!}número de exibição, || e não de experimento. || A @{discussao!}discussão continua. ||
+      @{s12!}Quase novecentas estátuas, || e a ilha ainda discute || como elas @{chegaram!}chegaram lá. || @{fim!}Você acha que os moais || andaram mesmo? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

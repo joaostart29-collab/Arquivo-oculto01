@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1825,|mil oitocentos e vinte e cinco,> || um fazendeiro de @{minas!}Minas Gerais || procurava @{salitre!}salitre para fazer pólvora || e achou a @{gruta!}entrada de uma gruta. ||
+      @{s02!}O nome dele era @{joaquim!}Joaquim Maria Maquiné. || A gruta ganhou o nome dele: || @{maquine!}Gruta de Maquiné, || em @{cordisburgo!}Cordisburgo, || Minas Gerais. ||
+      @{s03!}Em <1834,|mil oitocentos e trinta e quatro,> || chegou lá um naturalista @{dinamarques!}dinamarquês, || <Peter Wilhelm Lund.|Péter Vílhelm Lúnd.> ||
+      @{s04!}Lund era @{botanico!}botânico e zoólogo. || Na Maquiné, || ele começou a procurar @{fosseis!}fósseis || de animais que não existem mais. ||
+      @{s05!}Um deles era uma @{preguica!}preguiça-gigante. || A espécie ganhou o nome da gruta: || @{nothro!}<Nothrotherium maquinense.|Notrotérium maquinênse.> ||
+      @{s06!}Depois, Lund foi morar em @{lagoasanta!}Lagoa Santa, || também em Minas. || Em @{oito!}oito anos, || estudou mais de @{vinte!}<20 mil ossos|vinte mil ossos> || de espécies extintas. ||
+      @{s07!}Em <1843,|mil oitocentos e quarenta e três,> || numa caverna da região, || ele achou ossos @{humanos!}humanos || misturados com ossos || desses @{animais!}animais extintos. ||
+      @{s08!}Para a época, || isso sugeria que gente vivia ali || desde o tempo dos @{gigantes!}bichos gigantes. || Foi o começo da história || do @{homem!}Homem de Lagoa Santa. ||
+      @{s09!}Lund é chamado de @{pai!}pai da paleontologia brasileira. || Ele morreu em Lagoa Santa, || em @{morte!}<1880,|mil oitocentos e oitenta,> || aos <78 anos.|setenta e oito anos.> ||
+      @{s10!}A coleção dele || foi doada para a @{dinamarca!}Dinamarca. || Hoje ela está em @{copenhague!}<Copenhague,|Copenrrágue,> || no Museu de História Natural. ||
+      @{s11!}A Gruta de Maquiné hoje recebe @{turistas!}turistas || em sete salões iluminados. || E na cidade nasceu @{rosa!}Guimarães Rosa, || que pôs a gruta num conto. ||
+      @{s12!}Um fazendeiro atrás de pólvora || abriu o caminho || para o @{paleo!}pai da paleontologia brasileira. || @{fim!}Você já entrou || numa caverna assim? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

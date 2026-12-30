@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Na @{bolivia!}Bolívia, || existe um deserto de @{sal!}sal || tão plano || que serve para @{calibrar!}calibrar satélites. ||
+      @{s02!}É o @{uyuni!}<Salar de Uyuni,|Salar de Uiúni,> || o maior deserto de sal do mundo. || São mais de @{dezmil!}<10 mil quilômetros quadrados.|dez mil quilômetros quadrados.> ||
+      @{s03!}Ele fica a @{altitude!}<3.656 metros|três mil seiscentos e cinquenta e seis metros> de altitude, || no @{altiplano!}Altiplano dos Andes. ||
+      @{s04!}Há uns @{quinze!}quinze mil anos, || um lago enorme cobria essa região, || o @{tauca!}<Lago Tauca.|Lágo Táuca.> || A água ficava @{cento!}cento e quarenta metros || acima do chão de hoje. ||
+      @{s05!}Quando o clima mudou, || a água @{evaporou!}evaporou. || O que @{sobrou!}sobrou foi o sal. || A estimativa é de uns @{dez!}dez bilhões de toneladas. ||
+      @{s06!}Por ano, || saem de lá @{anual!}menos de <25 mil toneladas.|vinte e cinco mil toneladas.> || Quase nada perto do total. ||
+      @{s07!}Embaixo da crosta || tem uma @{salmoura!}salmoura rica em @{litio!}lítio, || o metal das baterias de celular. || É uma das @{maiores!}maiores reservas do mundo. ||
+      @{s08!}E o chão é tão @{plano!}plano || que a altura varia @{metro!}menos de um metro || em quilômetros e quilômetros. ||
+      @{s09!}Por isso a @{nasa!}NASA usou o salar || para conferir as medidas do satélite @{icesat!}<ICESat.|Áicessat.> || Equipes com @{gps!}GPS no carro || mapearam uma área enorme || do salar. ||
+      @{s10!}Na época de @{chuva!}chuva, || uma lâmina fina de água || cobre parte do sal. || E o salar vira um @{espelho!}espelho do céu. ||
+      @{s11!}Um estudo com @{satelites!}satélites mostrou || que esse espelho não é perfeito. || A água tem, em média, || @{centimetros!}menos de três centímetros, || e o sal ajuda a deixar ela parada. ||
+      @{s12!}Um lago antigo || que virou @{chao!}chão de sal, || e hoje ajuda a medir a Terra. || @{fim!}Você ia querer ver || esse espelho de perto? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

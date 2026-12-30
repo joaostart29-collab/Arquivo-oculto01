@@ -75,17 +75,20 @@
 | 070 | Catacumbas de Paris (Franca), 29/12 12h | hypit/productions/070-catacumbas-de-paris |
 | 071 | Lago Hillier, o lago cor-de-rosa (Australia), 29/12 18h | hypit/productions/071-lago-hillier |
 | 072 | Escadaria Selaron e o artista que a construiu (RJ), 29/12 21h | hypit/productions/072-escadaria-selaron |
+| 073 | Moais da Ilha de Pascoa e a teoria de que andaram (Chile), 30/12 12h | hypit/productions/073-moais-da-ilha-de-pascoa |
+| 074 | Salar de Uyuni, o deserto de sal que calibra satelites (Bolivia), 30/12 18h | hypit/productions/074-salar-de-uyuni |
+| 075 | Gruta de Maquine e o naturalista Peter Lund (MG), 30/12 21h | hypit/productions/075-gruta-de-maquine |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
 - Ilha de Poveglia (Veneza)
 - Ponte dos cachorros de Overtoun (Escocia)
 - Cidade de Pripyat depois de Chernobyl (1986)
-- Moais da Ilha de Pascoa (Chile)
 - Ilha de Socotra e as arvores de sangue de dragao (Iemen)
 - Floresta Hoia-Baciu (Romenia)
 - Deserto do Atacama florido (Chile)
 - Pedra Pintada e as pinturas rupestres de Roraima (RR)
-- Salar de Uyuni, o espelho do ceu (Bolivia)
 - Rio Tinto, o rio vermelho (Espanha)
-- Gruta de Maquine e o naturalista Peter Lund (MG)
+- Vulcao Paricutin, que nasceu numa plantacao de milho (Mexico, 1943)
+- Serra da Capivara e as pinturas rupestres (PI)
+- Canion do Itaimbezinho (RS)
