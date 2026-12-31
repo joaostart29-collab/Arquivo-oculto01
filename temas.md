@@ -78,6 +78,9 @@
 | 073 | Moais da Ilha de Pascoa e a teoria de que andaram (Chile), 30/12 12h | hypit/productions/073-moais-da-ilha-de-pascoa |
 | 074 | Salar de Uyuni, o deserto de sal que calibra satelites (Bolivia), 30/12 18h | hypit/productions/074-salar-de-uyuni |
 | 075 | Gruta de Maquine e o naturalista Peter Lund (MG), 30/12 21h | hypit/productions/075-gruta-de-maquine |
+| 076 | Serra da Capivara e o carvao de 32 mil anos (PI), 31/12 12h | hypit/productions/076-serra-da-capivara |
+| 077 | Rio Tinto, o rio vermelho que ajuda a estudar Marte (Espanha), 31/12 18h | hypit/productions/077-rio-tinto |
+| 078 | Vulcao Paricutin, que nasceu numa plantacao de milho (Mexico, 1943), 31/12 21h | hypit/productions/078-vulcao-paricutin |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
@@ -88,7 +91,7 @@
 - Floresta Hoia-Baciu (Romenia)
 - Deserto do Atacama florido (Chile)
 - Pedra Pintada e as pinturas rupestres de Roraima (RR)
-- Rio Tinto, o rio vermelho (Espanha)
-- Vulcao Paricutin, que nasceu numa plantacao de milho (Mexico, 1943)
-- Serra da Capivara e as pinturas rupestres (PI)
 - Canion do Itaimbezinho (RS)
+- Poco Superprofundo de Kola, o buraco mais fundo ja cavado (Russia)
+- Grande Buraco Azul (Belize)
+- Canion do Xingo e o rio Sao Francisco (SE/AL)

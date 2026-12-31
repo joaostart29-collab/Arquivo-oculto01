@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <20 de fevereiro de 1943,|vinte de fevereiro de mil novecentos e quarenta e três,> || um agricultor do @{mexico!}México || viu o chão da plantação de @{milho!}milho || inchar e rachar. ||
+      @{s02!}O nome dele era @{pulido!}<Dionisio Pulido.|Dionísio Pulído.> || A plantação ficava em @{michoacan!}<Michoacán,|Mitchoacán,> || perto de uma vila || chamada @{vila!}<Paricutín.|Paricutín.> ||
+      @{s03!}Da rachadura saiu @{fumaca!}fumaça, || depois cinza e pedra quente. || Em @{horas!}<24 horas,|vinte e quatro horas,> || já havia ali um morro || de uns @{cinquenta!}<50 metros.|cinquenta metros.> ||
+      @{s04!}Era um @{vulcao!}vulcão nascendo. || Ele ganhou o nome da vila: || @{nome!}Paricutín. || E não parou de crescer. ||
+      @{s05!}Em @{ano!}um ano, || o cone chegou a @{altura!}<336 metros|trezentos e trinta e seis metros> || de altura. || É quase um prédio de cem andares. ||
+      @{s06!}Em junho de <1943,|mil novecentos e quarenta e três,> || a @{lava!}lava chegou à vila de Paricutín. || No ano seguinte, || cobriu uma @{sanjuan!}cidade inteira ali perto. ||
+      @{s07!}Da cidade, sobrou pouca coisa || acima da lava: || as @{torres!}torres da igreja. || Elas continuam lá, || cercadas de pedra preta. ||
+      @{s08!}Ninguém morreu atingido pela lava. || E @{cientistas!}cientistas do México e dos Estados Unidos || foram até lá || para estudar o vulcão || por @{anos!}anos seguidos. ||
+      @{s09!}A erupção durou @{nove!}nove anos || e só parou em <1952.|mil novecentos e cinquenta e dois.> || No fim, o cone tinha @{final!}<424 metros|quatrocentos e vinte e quatro metros> || acima da antiga plantação. ||
+      @{s10!}Foi um caso raro: || um vulcão @{acompanhado!}acompanhado de perto || do primeiro dia || até o fim da erupção. ||
+      @{s11!}E @{dionisio!}Dionísio Pulido? || Ele viu tudo começar. || A plantação dele || ficou @{debaixo!}debaixo do vulcão. ||
+      @{s12!}Um vulcão inteiro || nasceu num @{campo!}campo de milho. || @{fim!}Você teria ficado para ver? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

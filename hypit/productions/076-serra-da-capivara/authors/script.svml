@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1986,|mil novecentos e oitenta e seis,> || a revista @{nature!}<Nature|Nêitchur> publicou || a idade de um @{carvao!}carvão do Piauí: || cerca de @{trinta!}<32 mil anos.|trinta e dois mil anos.> ||
+      @{s02!}Se aquele carvão fosse resto || de uma @{fogueira!}fogueira humana, || a chegada das pessoas às @{americas!}Américas || ficava muito mais antiga. ||
+      @{s03!}A história começa em <1963,|mil novecentos e sessenta e três,> || em @{saopaulo!}São Paulo. || A arqueóloga @{niede!}<Niède Guidon|Niéde Guidôn> || montava uma exposição || de pinturas @{pre!}pré-históricas. ||
+      @{s04!}Um visitante mostrou @{fotos!}fotos || de pinturas nas rochas || da região de @{raimundo!}São Raimundo Nonato, || no sul do Piauí. ||
+      @{s05!}Em <1973,|mil novecentos e setenta e três,> || ela foi até lá || com uma missão @{franco!}franco-brasileira. || Na primeira viagem, || a equipe achou @{sitios!}<55 sítios|cinquenta e cinco sítios> || com pinturas. ||
+      @{s06!}Os desenhos são quase sempre @{vermelhos!}vermelhos. || Mostram cenas de @{caca!}caça || e de @{danca!}dança, || feitas por gente que viveu ali || milhares de anos atrás. ||
+      @{s07!}Em <1979,|mil novecentos e setenta e nove,> || a área virou o @{parque!}Parque Nacional || Serra da Capivara. || As escavações seguiram || num abrigo chamado @{boqueirao!}Boqueirão da Pedra Furada. ||
+      @{s08!}Foi de lá que saiu || o carvão de <1986.|mil novecentos e oitenta e seis.> || Na época, a teoria mais aceita dizia || que os primeiros humanos chegaram às Américas || há uns @{treze!}<13 mil anos.|treze mil anos.> ||
+      @{s09!}Pesquisadores dos @{eua!}Estados Unidos duvidaram. || Para eles, o fogo podia ser @{natural!}natural, || sem ninguém por perto. ||
+      @{s10!}Em <1991,|mil novecentos e noventa e um,> || a @{unesco!}<Unesco|Unésco> declarou o parque || Patrimônio da Humanidade. || Niède Guidon morreu em @{morte!}<2025,|dois mil e vinte e cinco,> || aos <92 anos.|noventa e dois anos.> ||
+      @{s11!}A discussão continua. || Em <2021,|dois mil e vinte e um,> || a equipe do francês @{boeda!}<Eric Boëda|Éric Boêda> || descreveu uma @{ferramenta!}ferramenta de pedra || de cerca de @{vinte!}<24 mil anos,|vinte e quatro mil anos,> || num sítio ali perto. ||
+      @{s12!}Fogueira de gente || ou @{incendio!}incêndio da natureza? || @{fim!}Qual lado convence você? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

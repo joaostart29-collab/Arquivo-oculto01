@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No sul da @{espanha!}Espanha, || existe um rio @{vermelho!}vermelho || com a água quase tão ácida || quanto @{limao!}suco de limão. ||
+      @{s02!}É o @{tinto!}Rio Tinto, || na província de @{huelva!}<Huelva,|Uélva,> || na Andaluzia. || Ele corre por uns @{km!}<92 quilômetros|noventa e dois quilômetros> || até o oceano Atlântico. ||
+      @{s03!}A cor vem do @{ferro!}ferro. || A água é tão ácida || que o ferro fica @{dissolvido!}dissolvido nela || e tinge o rio inteiro. ||
+      @{s04!}Em volta do rio, || há @{minas!}minas exploradas || há milhares de anos. || Os @{romanos!}romanos cavaram galerias ali || atrás de cobre e prata. ||
+      @{s05!}Em <1873,|mil oitocentos e setenta e três,> || um grupo @{britanico!}britânico comprou as minas. || A empresa ganhou o nome do rio: || @{company!}<Rio Tinto Company.|Rio Tinto Cômpani.> || Hoje é uma das maiores mineradoras do mundo. ||
+      @{s06!}Por muito tempo, || a culpa pela acidez || ficou com a @{mineracao!}mineração. || Só que pesquisadores da Espanha || chegaram a outra @{hipotese!}hipótese. ||
+      @{s07!}Para eles, a acidez nasce @{embaixo!}embaixo da terra, || onde @{bacterias!}bactérias tiram energia || do ferro e do enxofre || das rochas. ||
+      @{s08!}Em <2004,|dois mil e quatro,> || o robô @{opportunity!}<Opportunity,|Óportiúniti,> da NASA, || achou em Marte um mineral || chamado @{jarosita!}jarosita. || Ela se forma em água ácida. ||
+      @{s09!}A jarosita também aparece || no @{rio!}Rio Tinto. || Por isso, o rio virou um @{laboratorio!}laboratório || para quem procura sinais || de água antiga em Marte. ||
+      @{s10!}Entre <2003|dois mil e três> e <2006,|dois mil e seis,> || a NASA e o Centro de Astrobiologia da Espanha || testaram ali o projeto @{marte!}MARTE. || Perfuraram uns @{metros!}<150 metros|cento e cinquenta metros> || perto da nascente. ||
+      @{s11!}A ideia era treinar @{sondas!}sondas || para procurar vida || debaixo do chão marciano. || E no rio, || a vida está lá: || @{microbios!}micróbios vivem nessa água. ||
+      @{s12!}Um rio vermelho || que ajuda a estudar @{planeta!}Marte. || @{fim!}Você colocaria a mão nessa água? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
