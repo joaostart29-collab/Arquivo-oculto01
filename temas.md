@@ -81,17 +81,20 @@
 | 076 | Serra da Capivara e o carvao de 32 mil anos (PI), 31/12 12h | hypit/productions/076-serra-da-capivara |
 | 077 | Rio Tinto, o rio vermelho que ajuda a estudar Marte (Espanha), 31/12 18h | hypit/productions/077-rio-tinto |
 | 078 | Vulcao Paricutin, que nasceu numa plantacao de milho (Mexico, 1943), 31/12 21h | hypit/productions/078-vulcao-paricutin |
+| 079 | Ilha de Socotra e a arvore-sangue-de-dragao (Iemen), 01/01 12h | hypit/productions/079-ilha-de-socotra |
+| 080 | Hercule Florence e a palavra photographie (Campinas, 1834), 01/01 18h | hypit/productions/080-hercule-florence |
+| 081 | Poco Superprofundo de Kola, o buraco mais fundo ja cavado (Russia), 01/01 21h | hypit/productions/081-poco-de-kola |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
 - Ilha de Poveglia (Veneza)
 - Ponte dos cachorros de Overtoun (Escocia)
 - Cidade de Pripyat depois de Chernobyl (1986)
-- Ilha de Socotra e as arvores de sangue de dragao (Iemen)
 - Floresta Hoia-Baciu (Romenia)
 - Deserto do Atacama florido (Chile)
 - Pedra Pintada e as pinturas rupestres de Roraima (RR)
 - Canion do Itaimbezinho (RS)
-- Poco Superprofundo de Kola, o buraco mais fundo ja cavado (Russia)
 - Grande Buraco Azul (Belize)
 - Canion do Xingo e o rio Sao Francisco (SE/AL)
+- Grutas de Lascaux e as pinturas encontradas por adolescentes (Franca, 1940)
+- Lago Natron, o lago que petrifica a aparencia dos animais (Tanzania)

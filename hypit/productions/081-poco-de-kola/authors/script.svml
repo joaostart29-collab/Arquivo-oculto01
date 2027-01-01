@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}O buraco mais fundo || já cavado pelo ser humano || tem mais de @{doze!}<12 quilômetros|doze quilômetros> || e uma boca de @{boca!}<23 centímetros.|vinte e três centímetros.> ||
+      @{s02!}Ele fica na @{kola!}Península de Kola, || no norte da @{russia!}Rússia, || perto da fronteira || com a Noruega. ||
+      @{s03!}A perfuração começou em <1970,|mil novecentos e setenta,> || na @{uniao!}União Soviética. || O objetivo era @{ciencia!}científico: || ver como é a crosta da Terra || lá embaixo. ||
+      @{s04!}Em <1989,|mil novecentos e oitenta e nove,> || a broca chegou a @{recorde!}<12.262 metros.|doze mil, duzentos e sessenta e dois metros.> ||
+      @{s05!}Isso é mais fundo || do que o @{everest!}Everest é alto. || E mais fundo || do que o ponto mais profundo || do @{oceano!}oceano. ||
+      @{s06!}Só que lá embaixo || estava quente demais. || A equipe esperava uns @{cem!}<100 graus.|cem graus.> || O termômetro marcou cerca de @{cento!}<180.|cento e oitenta.> ||
+      @{s07!}Com esse calor, || continuar ficou difícil. || E, depois do fim da União Soviética, || faltou @{dinheiro!}dinheiro. || A obra parou de vez || nos anos noventa. ||
+      @{s08!}Mesmo com tudo isso, || o poço chegou só a @{terco!}um terço || da crosta naquela região, || que tem uns @{trinta!}<35 quilômetros.|trinta e cinco quilômetros.> ||
+      @{s09!}Em <1989,|mil novecentos e oitenta e nove,> || uma @{tv!}TV evangélica dos Estados Unidos || espalhou que os perfuradores || tinham ouvido @{gritos!}gritos lá embaixo. ||
+      @{s10!}A história era @{falsa!}falsa. || A tal gravação dos gritos || era um trecho de som || @{loop!}repetido em looping. ||
+      @{s11!}Hoje, o lugar está abandonado. || A boca do poço || foi fechada com uma @{tampa!}tampa de metal soldada, || que hoje está enferrujada. ||
+      @{s12!}Doze quilômetros para baixo || e só um terço do caminho. || @{fim!}Até onde você acha que dá para cavar? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Numa ilha do @{iemen!}Iêmen, || cresce uma árvore || que, quando é cortada, || solta uma @{seiva!}seiva vermelha. ||
+      @{s02!}É a @{arvore!}árvore-sangue-de-dragão. || O nome científico é @{cinnabari!}<Dracaena cinnabari.|Dracéna cinábari.> || Na natureza, || ela só cresce em @{socotra!}Socotra. ||
+      @{s03!}Socotra é a maior ilha || de um @{arquipelago!}arquipélago no Mar da Arábia. || Ela pertence ao Iêmen || e fica isolada do continente || há milhões de anos. ||
+      @{s04!}Esse isolamento || deixou marcas. || A ilha tem mais de @{trezentas!}<300 espécies de plantas|trezentas espécies de plantas> || que não existem || em nenhum outro lugar do mundo. ||
+      @{s05!}A árvore-sangue-de-dragão || é a mais famosa delas. || Os galhos grossos || se abrem para cima || e formam uma copa em forma de @{guarda!}guarda-chuva. ||
+      @{s06!}A resina vermelha || é usada na ilha há muito tempo. || Serve de @{remedio!}remédio, || de tinta para @{ceramica!}cerâmica || e até de esmalte. ||
+      @{s07!}Em <2008,|dois mil e oito,> || a @{unesco!}<Unesco|Unésco> declarou o arquipélago || Patrimônio da Humanidade || por causa dessa natureza única. ||
+      @{s08!}Só que a árvore || está em perigo. || A @{iucn!}<UICN,|u i cê ene,> || que avalia o risco de extinção, || classifica a espécie || como @{vulneravel!}vulnerável. ||
+      @{s09!}Um dos problemas são as @{cabras!}cabras. || Elas comem as mudas novas || antes que as árvores consigam crescer. ||
+      @{s10!}Em novembro de <2015,|dois mil e quinze,> || dois @{ciclones!}ciclones atingiram Socotra || com uma semana de diferença. || Os nomes eram @{chapala!}Chapala e <Megh.|Még.> ||
+      @{s11!}Num planalto da ilha, || chamado <Diksum,|Díksum,> || @{milhares!}milhares de árvores-sangue-de-dragão || foram arrancadas || pelos ventos. ||
+      @{s12!}Uma árvore que sangra vermelho || e só existe numa ilha. || @{fim!}Você iria até Socotra para ver? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

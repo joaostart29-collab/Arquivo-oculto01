@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}Em <1834,|mil oitocentos e trinta e quatro,> || numa vila do interior de @{sp!}São Paulo, || um francês escreveu num caderno || a palavra @{photographie!}<photographie.|fotografí.> ||
+      @{s02!}O nome dele era @{florence!}<Hercule Florence.|Ércule Florênce.> || Ele tinha nascido em @{nice!}<Nice,|Níce,> || na França, || em <1804.|mil oitocentos e quatro.> ||
+      @{s03!}Florence chegou ao Brasil jovem. || De <1825|mil oitocentos e vinte e cinco> a <1829,|mil oitocentos e vinte e nove,> || foi @{desenhista!}desenhista || da expedição @{langsdorff!}<Langsdorff,|Lângsdórf,> || que cruzou o interior do país. ||
+      @{s04!}Depois, ele foi morar na @{vila!}Vila de São Carlos. || Hoje, essa vila || se chama @{campinas!}Campinas. ||
+      @{s05!}Lá, a partir de <1833,|mil oitocentos e trinta e três,> || Florence fez experiências || com uma @{camara!}câmara escura || e produtos que mudam com a @{luz!}luz. ||
+      @{s06!}Ele queria um jeito de fixar imagens || usando só a luz do sol. || E foi nas anotações dessas experiências || que apareceu a palavra @{palavra!}fotografia. ||
+      @{s07!}Só que essas experiências || não chegaram à Europa. || Florence trabalhava @{sozinho!}sozinho, || longe dos grandes centros. ||
+      @{s08!}Em <1839,|mil oitocentos e trinta e nove,> || o francês @{daguerre!}<Daguerre|Daguérre> || apresentou em Paris || o @{daguerreotipo!}daguerreótipo. || E é esse ano que os livros costumam dar || como o nascimento da fotografia. ||
+      @{s09!}Florence morreu em Campinas, || em @{morte!}<1879.|mil oitocentos e setenta e nove.> || Os cadernos ficaram com a família. || Um bisneto, || Arnaldo Machado Florence, || guardava os manuscritos. ||
+      @{s10!}Em <1972,|mil novecentos e setenta e dois,> || o historiador da fotografia @{kossoy!}<Boris Kossoy|Bóris Kóssoi> || começou a estudar || essas anotações. ||
+      @{s11!}Em <1976,|mil novecentos e setenta e seis,> || um instituto de tecnologia || em @{rochester!}<Rochester,|Róchester,> nos Estados Unidos, || repetiu as experiências a pedido dele || e @{confirmou!}confirmou que funcionavam. ||
+      @{s12!}A fotografia também nasceu || numa vila do interior paulista. || @{fim!}Você já tinha ouvido falar desse francês? || Comenta aí.
+    </narracao>
+  </script>
+</svml>
