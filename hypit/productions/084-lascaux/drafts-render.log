@@ -1,9 +1,12 @@
 ✓ Build submitted
 
-  Build   bld_20270102T130908838Z_8BA4787458
+  Build   bld_20270102T131204210Z_71F8FD6232
   Target  final.video
   Work    19 requests · 1 Output supplied by Run
 
 Following accepted work. Ctrl-C stops watching; the Build continues.
   · Working · 0/19 steps complete · 0s
-  · Working · 16/19 steps complete · 5s
+  · Working · 16/19 steps complete · 6s
+  · Working · 17/19 steps complete · 1 starting browsers · 15s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 11/2427 frames · 20s
+  · Working · 17/19 steps complete · 1 rasterizing frames · 75/2427 frames · 25s
