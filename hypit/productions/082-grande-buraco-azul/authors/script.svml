@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No mar do Caribe || existe um círculo azul-escuro || com uns @{largura!}<300 metros|trezentos metros> de largura || e mais de @{fundo!}<120 metros|cento e vinte metros> de fundo. ||
+      @{s02!}É o @{nome!}Grande Buraco Azul, || no meio de um atol, || o @{atol!}<Lighthouse Reef,|Láitrausse Rif,> || a uns @{setenta!}<70 quilômetros|setenta quilômetros> da costa de Belize. ||
+      @{s03!}Na última era do gelo, || o mar estava @{baixo!}bem mais baixo. || Aquele ponto era @{terra!}terra firme, || e embaixo dele || havia uma caverna de calcário. ||
+      @{s04!}O teto da caverna @{desabou!}desabou. || Depois, quando o gelo derreteu || e o mar @{subiu!}subiu, || a água entrou || e encheu o buraco. ||
+      @{s05!}Em <1971,|mil novecentos e setenta e um,> || o francês @{cousteau!}<Jacques Cousteau|Jáque Custô> || chegou lá com o navio @{calypso!}<Calypso|Calipso> || e mandou descer mergulhadores. ||
+      @{s06!}Lá embaixo, || eles viram @{estalac!}estalactites, || pontas de pedra || que descem do teto. || Só que estalactite || só se forma @{fora!}fora da água. ||
+      @{s07!}Era a prova || de que a caverna || já tinha ficado @{seca!}seca. || A mais antiga das pedras || começou a se formar || há @{anos!}<153 mil anos.|cento e cinquenta e três mil anos.> ||
+      @{s08!}E várias estavam @{tortas!}tortas. || Isso sugere que o terreno || se @{mexeu!}mexeu || em algum momento. ||
+      @{s09!}Perto dos @{noventa!}<90 metros|noventa metros> de fundo, || a água muda. || Tem uma camada de @{gas!}gás sulfídrico, || e dali para baixo || não há oxigênio @{vida!}nem vida. ||
+      @{s10!}Em <2025,|dois mil e vinte e cinco,> || cientistas da Universidade de @{frankfurt!}<Frankfurt|Frânkfurt> || estudaram um cilindro de @{lama!}lama || de <30 metros|trinta metros> tirado do fundo. ||
+      @{s11!}Cada @{camada!}camada de areia || é uma tempestade antiga. || Eles contaram @{tempest!}<574|quinhentas e setenta e quatro> || em <5.700 anos.|cinco mil e setecentos anos.> ||
+      @{s12!}Antes, eram de <4 a 16|quatro a dezesseis> por século. || Nos últimos <20 anos,|vinte anos,> || foram @{nove!}nove. || @{fim!}Você desceria nesse buraco? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

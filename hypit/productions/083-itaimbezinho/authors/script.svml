@@ -1,0 +1,23 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+
+  <!-- Narração com a voz aprovada (Faber, 0.9), gerada por hypit/tools/tts.py.
+       Lado exibido alimenta a legenda; lado falado é o que a voz diz. -->
+  <script id="story">
+    <narracao>
+      @{s01!}No sul do Brasil || existe uma fenda na terra || com paredões de até @{altura!}<720 metros|setecentos e vinte metros> de altura. ||
+      @{s02!}É o cânion @{itaimbe!}Itaimbezinho, || na divisa do @{rs!}Rio Grande do Sul || com @{sc!}Santa Catarina. ||
+      @{s03!}São quase @{seis!}<6 quilômetros|seis quilômetros> de comprimento. || No ponto mais largo, || de uma borda à outra || dá uns @{dois!}<2 quilômetros.|dois quilômetros.> ||
+      @{s04!}O nome vem do tupi. || @{ita!}<Ita|Itá> quer dizer pedra, || e @{aimbe!}<aimbé,|aimbé,> afiada. || Pedra cortada. ||
+      @{s05!}O parque em volta || se chama @{aparados!}Aparados da Serra, || porque as bordas da serra || parecem @{faca!}cortadas a faca. ||
+      @{s06!}E a rocha do paredão || já foi @{lava!}lava. || Há uns <130 milhões de anos,|cento e trinta milhões de anos,> || camadas e camadas de lava || @{cobriram!}cobriram essa região. ||
+      @{s07!}A lava esfriou || e virou @{basalto!}basalto. || Depois, a chuva e os rios || foram @{cavando!}cavando essa rocha || durante milhões de anos. ||
+      @{s08!}Pela borda, || a trilha do @{vertice!}Vértice || sai do centro de visitantes, || é curta e plana || e passa por três @{mirantes!}mirantes. ||
+      @{s09!}De um deles || dá para ver a cascata @{veu!}Véu da Noiva, || caindo do paredão. || De outro, || a cascata das @{andorinhas!}Andorinhas. || No último, || aparecem as duas || e o @{comeco!}começo do cânion. ||
+      @{s10!}Lá embaixo || corre o @{rio!}Rio do Boi. || A trilha por dentro do cânion || sai de @{praia!}Praia Grande, || em Santa Catarina, || e só pode ser feita com guia. ||
+      @{s11!}O parque nacional || foi criado em <17 de dezembro|dezessete de dezembro> || de @{ano!}<1959.|mil novecentos e cinquenta e nove.> || O Itaimbezinho || fica a uns @{dezoito!}<18 quilômetros|dezoito quilômetros> || do centro de Cambará do Sul. ||
+      @{s12!}Setecentos metros de pedra || que um dia foi lava. || @{fim!}Você teria coragem de olhar lá de cima? || Comenta aí.
+    </narracao>
+  </script>
+</svml>

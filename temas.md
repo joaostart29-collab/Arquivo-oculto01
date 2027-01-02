@@ -84,6 +84,9 @@
 | 079 | Ilha de Socotra e a arvore-sangue-de-dragao (Iemen), 01/01 12h | hypit/productions/079-ilha-de-socotra |
 | 080 | Hercule Florence e a palavra photographie (Campinas, 1834), 01/01 18h | hypit/productions/080-hercule-florence |
 | 081 | Poco Superprofundo de Kola, o buraco mais fundo ja cavado (Russia), 01/01 21h | hypit/productions/081-poco-de-kola |
+| 082 | Grande Buraco Azul e as estalactites debaixo d'agua (Belize), 02/01 12h | hypit/productions/082-grande-buraco-azul |
+| 083 | Canion Itaimbezinho e os paredoes de lava (RS/SC), 02/01 18h | hypit/productions/083-itaimbezinho |
+| 084 | Caverna de Lascaux, achada por quatro adolescentes (Franca, 1940), 02/01 21h | hypit/productions/084-lascaux |
 
 ## Ideias na fila
 - O zumbido de Taos (Novo México)
@@ -93,8 +96,9 @@
 - Floresta Hoia-Baciu (Romenia)
 - Deserto do Atacama florido (Chile)
 - Pedra Pintada e as pinturas rupestres de Roraima (RR)
-- Canion do Itaimbezinho (RS)
-- Grande Buraco Azul (Belize)
 - Canion do Xingo e o rio Sao Francisco (SE/AL)
-- Grutas de Lascaux e as pinturas encontradas por adolescentes (Franca, 1940)
-- Lago Natron, o lago que petrifica a aparencia dos animais (Tanzania)
+- Salto Angel, a cachoeira mais alta do mundo (Venezuela)
+- Lago Baikal, o lago mais fundo do mundo (Russia)
+- Cratera de Chicxulub e o fim dos dinossauros (Mexico)
+- Caminho do Peabiru, a trilha indigena que cruzava a America do Sul
+- Machu Picchu e a expedicao de Hiram Bingham (Peru, 1911)
